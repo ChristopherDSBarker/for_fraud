@@ -1,0 +1,60 @@
+{
+  "state": "LOCKED_RETROSPECTIVE_SNAPSHOT",
+  "locked_utc": "2026-11-18T03:58:29.825759+00:00",
+  "authorization": "User requested blind-test prediction on November 17, 2026; no teammate/faculty approval invented.",
+  "target": "Supplied AAER_related firm-year affected-period/control association",
+  "design": "As-supplied retrospective snapshot classification; not a future forecast or verified historical deployment.",
+  "selection": "Preserve both existing models, four workshop features, preprocessing and training-selected thresholds. No model selection uses blind data.",
+  "features": [
+    "accounts_receivable",
+    "asset_growth",
+    "roa",
+    "accruals"
+  ],
+  "models": {
+    "model1": {
+      "best_params": {
+        "model__C": 0.01,
+        "model__class_weight": null
+      },
+      "threshold": 0.19,
+      "threshold_rule": "Maximize training OOF F1 on 0.05..0.95 grid; exact ties higher threshold",
+      "threshold_limitation": "Hyperparameters were selected on the same training CV; OOF threshold evidence is development-only, not an unbiased performance estimate",
+      "model_sha256": "5e499e5bc7dcbe37dce2809a5684dbfc108af58aa1187b183741efd1dfe370f1"
+    },
+    "model2": {
+      "best_params": {
+        "model__min_samples_leaf": 10,
+        "model__max_features": "sqrt",
+        "model__max_depth": 6,
+        "model__class_weight": null
+      },
+      "threshold": 0.16999999999999998,
+      "threshold_rule": "Maximize training OOF F1 on 0.05..0.95 grid; exact ties higher threshold",
+      "threshold_limitation": "Hyperparameters were selected on the same training CV; OOF threshold evidence is development-only, not an unbiased performance estimate",
+      "model_sha256": "821cb799e335603e46c088f9a44d030b733a7266bebda8a0c6f75b494306e9aa"
+    }
+  },
+  "source_hashes": {
+    "train.csv": "75a6c92670ec336dc8509e81e670daebeebbe6d7d06c2ce9920a3843fd611441",
+    "validation.csv": "22be9aa3f61bb12642bb77d043e6d305141cc14588afdc62429d76c2d3b470b1",
+    "sec_filing_reference.csv": "9e532d57695b27aff5485c479b43cfd15280719bd0d5c6dd3ac5c3402ba97722"
+  },
+  "threshold_policy": "Existing training OOF maximum-F1 rule; logistic 0.19 and forest 0.17. No blind adaptation.",
+  "known_limitations": [
+    "Actual feature versions and historical availability are unverified.",
+    "Team formula descriptions conflict with some supplied values; source fields are preserved.",
+    "Current validation alert precision is weak; scores do not prove fraud.",
+    "Training CV also selected hyperparameters, limiting unbiased OOF threshold evidence.",
+    "This artifact lock does not establish completion of all M5 reading/collaboration/timing requirements."
+  ],
+  "blind_data_read_at_lock": false,
+  "file_hashes": {
+    "risk_workflow.py": "03fe135cf1702e2c2a7c2ddc40285661051c9ad30fb5cae6b42b2596003e09b8",
+    "requirements-continuation.txt": "89ca5c4a0176ca136d849251569220074168373fdea25ab19eaaf1bb0f65f1a5",
+    "model2.joblib": "821cb799e335603e46c088f9a44d030b733a7266bebda8a0c6f75b494306e9aa",
+    "model1.joblib": "5e499e5bc7dcbe37dce2809a5684dbfc108af58aa1187b183741efd1dfe370f1",
+    "snapshot_blind_workflow.py": "bdc6cbfc738c172097626ad39086d463f48ae9544f3a44625f394d75bbef8c68",
+    "original_development_manifest.json": "e77d1d5e4dcfcbec45c0d5d3986119bd3f9a81a01b6535cea50d2628e09ed5d9"
+  }
+}
