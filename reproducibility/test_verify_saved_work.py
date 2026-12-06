@@ -15,6 +15,37 @@ import verify_saved_work as audit
 
 
 class PreservedEvidenceTests(unittest.TestCase):
+    def test_external_handout_keeps_provenance_without_bundling(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / 'submission').mkdir()
+            name = 'reference/CS_Accounting_Project_Handoutv2.pdf'
+            digest = 'a' * 64
+            (root / 'submission/Repository_Manifest.json').write_text(json.dumps({
+                'requirements_sha256': digest,
+                'external_references': {name: digest},
+            }))
+            audit.verify_protected_file(root, name, digest)
+            with self.assertRaisesRegex(ValueError, 'Handout fingerprint differs'):
+                audit.verify_protected_file(root, name, 'b' * 64)
+            self.assertTrue(audit.is_handout_pdf(name))
+            self.assertFalse(audit.is_handout_pdf('reproducibility/Handout_72_Criterion_Evidence.csv'))
+
+    def test_protected_research_does_not_depend_on_finder_cache(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            cache = root / '.DS_Store'
+            audit.verify_protected_file(root, cache.name, 'historical fingerprint')
+            cache.write_bytes(b'updated folder view')
+            audit.verify_protected_file(root, cache.name, 'historical fingerprint')
+            evidence = root / 'predictions.csv'
+            evidence.write_bytes(b'preserved predictions')
+            expected = audit.sha(evidence)
+            audit.verify_protected_file(root, evidence.name, expected)
+            evidence.write_bytes(b'altered predictions')
+            with self.assertRaisesRegex(ValueError, 'Protected evidence changed'):
+                audit.verify_protected_file(root, evidence.name, expected)
+
     def test_aggregate_reveal_rejects_invented_confusion_counts(self):
         project = Path(__file__).resolve().parents[1]
         relative = Path('competition_submission/top5_20261203')

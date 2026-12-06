@@ -21,6 +21,13 @@ import pandas as pd
 from sklearn.metrics import (average_precision_score, confusion_matrix, f1_score,
                              precision_score, recall_score, roc_auc_score)
 
+try:
+    from reproducibility.handout_policy import HANDOUT_COPIES, handout_digest, is_handout_pdf
+except ModuleNotFoundError as error:
+    if error.name != 'reproducibility':
+        raise
+    from handout_policy import HANDOUT_COPIES, handout_digest, is_handout_pdf
+
 PROJECT = Path(__file__).resolve().parents[1]
 FEATURES = ['accounts_receivable', 'asset_growth', 'roa', 'accruals']
 RELEASES = [
@@ -42,7 +49,13 @@ def require(condition, message):
 
 
 def verify_protected_file(project, name, expected):
-    """Preserve the historical manifest hash while verifying its current release link."""
+    """Verify research files in the historical inventory and their release links."""
+    # Finder can rewrite this directory-view cache without changing research evidence.
+    if Path(name).name == '.DS_Store':
+        return
+    if name in HANDOUT_COPIES:
+        require(handout_digest(project, name) == expected, 'Handout fingerprint differs: ' + name)
+        return
     path = project / name
     if name != 'artifacts/m5_development/development_manifest.json' or sha(path) == expected:
         require(sha(path) == expected, 'Protected evidence changed: ' + name)
@@ -168,6 +181,8 @@ def check_packages(project):
             require(archive.testzip() is None, f'ZIP corruption: {filename}')
             names = archive.namelist()
             require(len(names) == len(set(names)), f'Duplicate ZIP entries: {filename}')
+            require(not any(is_handout_pdf(name) for name in names),
+                    f'Course handout PDF is bundled in {filename}')
             expected_members = manifest['archive_members'][filename]
             require(set(names) == set(expected_members), f'Archive membership differs: {filename}')
             for name in names:
@@ -583,6 +598,7 @@ def verify_requirement_map(project):
     require(len(rows) == 72 and {r['criterion_id'] for r in rows} == expected,
             'Rubric inventory must contain each R01-R72 exactly once')
     totals = Counter()
+    external_paths = set()
     for row in rows:
         require(row['course'] in {'Accounting', 'CS330'}, 'Unknown rubric course')
         require(row['requirement'].strip() and row['evidence_scope'].strip(),
@@ -594,12 +610,19 @@ def verify_requirement_map(project):
         names = [name.strip() for name in row['evidence_paths'].split(';')]
         for name in names:
             target = (project / name).resolve()
-            require(name and project in target.parents and target.is_file(),
+            require(name and project in target.parents,
                     row['criterion_id'] + ': missing or unsafe evidence path: ' + name)
+            if name in HANDOUT_COPIES and not target.is_file():
+                handout_digest(project, name)
+                external_paths.add(name)
+            else:
+                require(target.is_file(),
+                        row['criterion_id'] + ': missing or unsafe evidence path: ' + name)
     require(dict(totals) == {'Accounting': 98, 'CS330': 100},
             'Printed rubric totals differ from the reviewed handout')
     return {'rows': len(rows), 'status_counts': dict(Counter(r['status'] for r in rows)),
-            'printed_points': dict(totals), 'evidence_paths_exist': True,
+            'printed_points': dict(totals), 'evidence_paths_exist': not external_paths,
+            'external_reference_paths': sorted(external_paths),
             'scope': 'Inventory and links only. EVIDENCED may be partial; no grade or completion inferred.',
             'authority_discrepancy': 'Accounting feature rows total 23 under a 25-point heading; preserve printed values.'}
 

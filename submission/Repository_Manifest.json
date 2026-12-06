@@ -21,8 +21,8 @@
   "package_sha256": {
     "Integrated_Project_Report.pdf": "66acedc663e728c0d0d88d0590a967d833fd040bc70d6e9b5e259a810581473f",
     "Final_Presentation.pptx": "5ee81667416606232e06b18585587d8fae8c5fc5320cf724949a022352ea6a58",
-    "Source_Code.zip": "26848a4e609c564965ecd4efe74e6daa8ef48f53edefa1c70f75a095c232ff35",
-    "Supporting_Artifacts.zip": "0cecf72e26991dbcd2cf63cf9febcbfeff5f9d402b4e07f5579a5be18a5c84f5"
+    "Source_Code.zip": "6aac5f4a91e1cd42ea92372ebfb1d5105d02ea75be2b8600859ed4a55b55990a",
+    "Supporting_Artifacts.zip": "972cf96439baaa828cf58d6651acd4af0ead3873828961f6bb7fc54ff259e78e"
   },
   "package_roles": {
     "Source_Code.zip": "Notebooks, executable source, tests and environment/configuration files",
@@ -30,7 +30,7 @@
   },
   "archive_members": {
     "Source_Code.zip": {
-      "README.md": "a453fb3284389183ca78b5d8914511c083412b1ea14c25df28da1dd05a5df33a",
+      "README.md": "10f89757f4ce0670b9b900d1af4bf56c579c31ebc095ae302c388b02db182f53",
       "competition_submission/top5_20261203/prepare_top5.py": "3a249e43d80e3ad7ea2470040a84d2d9c09516540d1c633c9adc707dfe90c3ad",
       "continuation_config.json": "8d5906ad3d16e400052a3e3d4745f7a8c602c7a6305dbaf04ce41090592d2426",
       "development_diagnostics/cloud_trials_20261203/legacy_predict.py": "dc72aecc1dfc594efd890bbaf4a4900d45d3980f26c1fb56c90acb67424217e1",
@@ -57,7 +57,7 @@
       "reproducibility/Feature_Missingness_Audit.json": "cf8cd6ada8109f7c4672946adb2e1e7780b5dc775da6848bab932954900dd61c",
       "reproducibility/Handout_72_Criterion_Evidence.csv": "60872e10dbc68213bbfd3516029753e3078848f733230197d39982627d1471eb",
       "reproducibility/audit_feature_missingness.py": "431fb6983b30dd00d242aa2f0c694b5c721129364592241bc16768b8e56fa46b",
-      "reproducibility/audit_notebook_structure.py": "cf42b13a70d6c896a4b730c25c1aba8310b20ad47bd6f7fdd07c81969bf5396a",
+      "reproducibility/audit_notebook_structure.py": "d441dad7226b7791d1ff530a5eec2b046577d0e1db8165846e6ec9ca4190f67a",
       "reproducibility/check_environment.py": "5c81d46ea51514f3d1ccf912cf36c5ac3adc910547f715990b455b9d69d7b710",
       "reproducibility/competition_predict.py": "39e54ba9483a372f887f32a711ba779487dd208269eabe97695d22dddd7da719",
       "reproducibility/diagnose_performance.py": "68228475dcd172b840585531281edddda22f8f94bbee7148164eca66d4fd64ca",
@@ -65,12 +65,13 @@
       "reproducibility/export_competition.py": "0e8e0a1e65f46c39506821c8f923aeffb2382ef87d9d134a5001ee67a39774f7",
       "reproducibility/export_frozen_logistic.py": "b13a9006779ba71641f051430e0db83e8143f5c490d20e8d551bd0ca1ced2c3f",
       "reproducibility/export_m7_report.py": "0948e6ab6167ef57fe08396a9681f63444d0fe503e1698386bb5d728792bffa7",
-      "reproducibility/refresh_submission.py": "dfda2c0c6d8d7f3410c29740a67adae4e0e092c9a787ab5846d877f6ed7869d4",
+      "reproducibility/handout_policy.py": "bad96fe05434c05e6dbb29132582fd88bda0a79c13160260391eccda747d6626",
+      "reproducibility/refresh_submission.py": "f5a8cc643e887164c3db0f4ea16e312542fda9a3351bf6aa3f1ade917ee8c8ec",
       "reproducibility/requirements-diagnostics.txt": "8da3710faa711154d66501064c99cdadda35d44f70f92f7860cecb5d8f9d536d",
       "reproducibility/test_diagnose_performance.py": "568266771b62ede76cb8519d88f4997f6ecaee9fede100692e0ba68995d088d7",
       "reproducibility/test_evaluate_preserved_blind.py": "54330e4ca603428edd3d82fffe7ea9c97d7ce44b9c7004bab328d7df91d96876",
-      "reproducibility/test_verify_saved_work.py": "e43a613cc8ca8bc454c184b5afafc1b41847c3aa0ed4107d412bc3f241373465",
-      "reproducibility/verify_saved_work.py": "1cc749ea2f1860bf9fd7b2e0acb35395d03d06e231f8f80a7398b7d026aff48b",
+      "reproducibility/test_verify_saved_work.py": "02e3c708606baccb54f58baa4fffe8b0033421d503e70fea42aefc4641a8d03d",
+      "reproducibility/verify_saved_work.py": "c877ae230f078a51f17d46d483a1a0c1ab9d431a4b55d5d67046ecf8eedf8b2d",
       "requirements-continuation.txt": "89ca5c4a0176ca136d849251569220074168373fdea25ab19eaaf1bb0f65f1a5",
       "revision_20261117/business_models.py": "c693c711a0d74f5c2d76788a60b545c43c12c2e242750e1ca81f39a1a1a9dd79",
       "revision_20261117/capacity_analysis.py": "e41cae46d9ab76d46b5d30270cec6fc35d6bb7abab9850529ea0fb55afac8db0",
@@ -85,12 +86,12 @@
       "revision_20261117/test_finish_results.py": "90a2ca3a56ec59f970cc2dbc803408e337746ee4fec5f13a697f2079dccf261d",
       "risk_workflow.py": "98792dcd5a8eed7b26ad7cb31576bc236ac289f193834b9cb98e5b839747667f",
       "test_risk_workflow.py": "f62c98c467286720240fd25874b51e5137ded0778fac0b0440b2164dc4e26daa",
-      "write_up/Milestone_1.ipynb": "8c7362266917f9c6192c2a2dbafa91ca425b45ff54643810f3e31055e0638d47",
-      "write_up/Milestone_2_Outcome_Label_Design.ipynb": "9be39eca76256d1327bfac4640003116b0629c9ab2189c05dbc10259cf067f69",
-      "write_up/Milestone_3_Feature_Design_Profiling.ipynb": "d549ae04d9012781b76f9771b650373fb467f09c1faab7caa23235fb9aab669f",
-      "write_up/Milestone_4_Data_Time_Audit.ipynb": "e7d7fbff02fa3cbeb3bf8299a437030c4e3c889928d3720efc6b0c65b7aa8e60",
-      "write_up/Milestone_5_Model_Development.ipynb": "af5d86db70e60f6fd2e330b83bbcac8db33a12f94578438239f3b0508dd4db4b",
-      "write_up/Milestone_6_Blind_Test_and_Reveal.ipynb": "1a56854ca87b8cf989886f760984311c3c26002f99c814fa2be49cba0015b4b8",
+      "write_up/Milestone_1.ipynb": "06756df081aa26f82fad9f3314508d1908f93632e35d1e10829fadc79c2aa987",
+      "write_up/Milestone_2_Outcome_Label_Design.ipynb": "811cb54c10d868c2240606701215f1556d6b6af19c41f0bc06f5a4a269b622af",
+      "write_up/Milestone_3_Feature_Design_Profiling.ipynb": "9c7b97d39411eee4bef524fc6e5d0606cffed5b8cb282e100ea97a412b9d6ef0",
+      "write_up/Milestone_4_Data_Time_Audit.ipynb": "892ed3253eb655bd3ea2993a7a5ec8637d01aea92af26c31807ff011ba4f8650",
+      "write_up/Milestone_5_Model_Development.ipynb": "53265d0464eee1fbac5e7d9ae6b845f6afaacc2158003e5429438adec496771a",
+      "write_up/Milestone_6_Blind_Test_and_Reveal.ipynb": "f08165a1eec532365f6fa6050b6e84efb3a76c71fe39517a72740f2909b7566a",
       "write_up/Milestone_7_Integrated_Defense.ipynb": "74fe26efa79df2ddb734fe4d43334ed33c9615457979750c7666d5c4216d891f",
       "write_up/milestone_all.ipynb": "bef93fe91797664248b30985b8a0a4248aa69fe7f56163cad5e5c9fc9fea5c95"
     },
@@ -100,7 +101,6 @@
       "Account_CS_data/sec_filing_reference.csv": "9e532d57695b27aff5485c479b43cfd15280719bd0d5c6dd3ac5c3402ba97722",
       "Account_CS_data/train.csv": "75a6c92670ec336dc8509e81e670daebeebbe6d7d06c2ce9920a3843fd611441",
       "Account_CS_data/validation.csv": "22be9aa3f61bb12642bb77d043e6d305141cc14588afdc62429d76c2d3b470b1",
-      "artifacts/.DS_Store": "c4eb6c05c117e14fc10b50072837bfe379648b3a45473b5e57427977e3ae35c1",
       "artifacts/candidate_features.json": "7acf3438967c8fd0afbd45948f18e37ee21c3195b034330aea5797ca55d8064e",
       "artifacts/continuation_test_log.txt": "e5e41f3431067b79314cf3d50be38df56e3c1fb1bd964300bf3ba639a6a63434",
       "artifacts/continuation_test_results.json": "ee6a4b11fd2a0716f895f89e652dccb81639ab11ffc503d13f272e8f97465a62",
@@ -654,7 +654,6 @@
       "diagrams/diagram3.jpeg": "ffcb67e7b597e8e4b9bbb7c83e32ed3f33efd0a3977cd185515a3c43648f58c4",
       "read-only/Accounting_M2_M3_Homework.pdf": "08fe3b39b694dfbdf990711bb3f1875c4d3deaef80fd38b9c02de0f64629f2f2",
       "read-only/Accounting_M3_Feature_Decision_Matrix.pdf": "ebe8288d7615778f066008460a2d0f1b58774137a5e93af4f5c1c35981118304",
-      "read-only/CS_Accounting_Project_Handoutv2.pdf": "25dafa5ceec186529587a89a36ca2c59ec51671cc8d85d860cebcb089ddfd1bd",
       "read-only/Group 5_M2_3 Pre-Thursday Discussion.pdf": "d21887ac1c7d229cf0c19d0c0b175ca53f75938c9febdd83f6c7d008ac147e48",
       "read-only/IMG_3012.jpg": "93e546ef2e0406ba418fd1efb93d4e5b9e0843bfa1d3ba654213fd48a0c77bf6",
       "read-only/example_submission/README.md": "b9a3c3d6377f7cc2cdabbcad5ec500ed26a9638fe784a2dfd7ab4ed233b8e474",
@@ -675,7 +674,6 @@
       "reference/CS330_Day21_Lab3_Cloud_SVM.pdf": "21e319819349b373cc238f922b985ff3d3400e369d1ee6e3bf0206295982ead4",
       "reference/CS330_Final_presentation_guide.pdf": "3312d5d4b2af771082c9a345ded993caf744f3637b023d6f39c517957486c78f",
       "reference/CSCI330_Day23_Compact.pdf": "d3014ca553bb1b2d64f51da4fa23fa3b74deefba3723ff902ba626a759e53f75",
-      "reference/CS_Accounting_Project_Handoutv2.pdf": "25dafa5ceec186529587a89a36ca2c59ec51671cc8d85d860cebcb089ddfd1bd",
       "release_approvals.json": "6a6cd7db0d06eaf5bdc74d4c905ab1df41c47f965841cb5198c937bf3830bf2b",
       "revision_20261117/Contribution_Log.csv": "3b523827eacbb1301acf4f138afd8a3e62456f5b4789452c88b9973f4a561fb7",
       "revision_20261117/Feature_Decision_Matrix.csv": "2700d8f08b557cf6f413d8e6febdc316a200b19bf283309b9f4bdf3f8231f107",
@@ -735,5 +733,9 @@
   "blind_performance_known": false,
   "aggregate_competition_performance_known": true,
   "aggregate_reveal_scope": "Both original models and separate P5_10 scored on 302 public rows; no aligned labels for the 339 project-cutoff decisions",
-  "diagnostics_are_frozen_submission": false
+  "diagnostics_are_frozen_submission": false,
+  "external_references": {
+    "read-only/CS_Accounting_Project_Handoutv2.pdf": "25dafa5ceec186529587a89a36ca2c59ec51671cc8d85d860cebcb089ddfd1bd",
+    "reference/CS_Accounting_Project_Handoutv2.pdf": "25dafa5ceec186529587a89a36ca2c59ec51671cc8d85d860cebcb089ddfd1bd"
+  }
 }

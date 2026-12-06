@@ -1,6 +1,10 @@
 """Package seven milestones, their supporting overview and preserved support; never fit a model."""
 import argparse,csv,hashlib,json,shutil,zipfile
 from pathlib import Path
+if __package__:
+ from .handout_policy import HANDOUT_COPIES, handout_digest, is_handout_pdf
+else:
+ from handout_policy import HANDOUT_COPIES, handout_digest, is_handout_pdf
 PROJECT=Path(__file__).resolve().parents[1]
 def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def refresh(preserve_final_exports=False):
@@ -63,9 +67,10 @@ def refresh(preserve_final_exports=False):
  for name in ['vm_metric_audit.json','all_150_trial_metrics.csv','execution_start.json','execution_result.json','protected_baseline.json','Experiment_Review.txt','Challenger_Source.zip','local_checks.json','verification_receipt.json','recomputed_metrics.csv','score_export_verification.json','all_oof_scores.csv.gz','download_receipt.json','CS330_Challenger_Results_20261203.tar.gz']:
   supporting.add(str((challenger/name).relative_to(PROJECT)))
  supporting.update(str(p.relative_to(PROJECT)) for p in (challenger/'vm_evidence').rglob('*') if p.is_file() and '__pycache__' not in p.parts)
- # The preservation receipt covers 65 original files, including filesystem
- # metadata. Ship every named byte so clean extraction can run the same check.
- supporting.update(json.loads((challenger/'protected_baseline.json').read_text()))
+ # Ship the research files in the historical inventory. Finder caches are
+ # machine-local metadata and the verifier does not require them.
+ supporting.update(name for name in json.loads((challenger/'protected_baseline.json').read_text())
+                   if Path(name).name != '.DS_Store')
  supporting.add('write_up/Integrated_Project_Report.docx')
  # Include the completed diversified run without scratch renders or duplicate inputs.
  diverse=PROJECT/'development_diagnostics/diverse_search_20261203'
@@ -74,6 +79,11 @@ def refresh(preserve_final_exports=False):
  supporting.update(str(p.relative_to(PROJECT)) for p in (diverse/'vm_evidence').rglob('*') if p.is_file() and '__pycache__' not in p.parts)
  supporting.discard('revision_20261117/Extension_Claim_Verification.csv')
  supporting.discard('revision_20261117/content_revision_20261118/joint_extension_judgment_20261203.json')
+ handout_references={name:handout_digest(PROJECT,name) for name in sorted(HANDOUT_COPIES)}
+ if len(set(handout_references.values()))!=1:
+  raise ValueError('Local copies of the handout have different fingerprints')
+ source={name for name in source if not is_handout_pdf(name)}
+ supporting={name for name in supporting if not is_handout_pdf(name)}
  supporting-=source
  members={'Source_Code.zip':source,'Supporting_Artifacts.zip':supporting}
  # Milestone refinement can refresh supporting snapshots while leaving the
@@ -88,7 +98,8 @@ def refresh(preserve_final_exports=False):
     if PROJECT not in p.parents or not p.is_file():raise ValueError('Invalid package input: '+name)
     z.write(p,name)
   temp.replace(submission/filename)
- manifest={'scope':'Integrated report and 28-slide defense, seven milestone notebooks, overview, December 1/3 VM evidence and five completed December 3 competition evaluations with construction comparison; December 4 original-pair public receipts; frozen releases preserved','requirements_authority':'reference/CS_Accounting_Project_Handoutv2.pdf','requirements_sha256':sha(PROJECT/'reference/CS_Accounting_Project_Handoutv2.pdf'),'canonical_notebooks':sorted(n for n in source if n.endswith('.ipynb') and Path(n).name.startswith('Milestone_')),'supporting_overviews':['write_up/milestone_all.ipynb'],'final_deliverables':['Integrated_Project_Report.pdf','Final_Presentation.pptx'],'package_sha256':{n:sha(submission/n) for n in ['Integrated_Project_Report.pdf','Final_Presentation.pptx','Source_Code.zip','Supporting_Artifacts.zip']},'package_roles':{'Source_Code.zip':'Notebooks, executable source, tests and environment/configuration files','Supporting_Artifacts.zip':'Data, references, team records, saved evidence, frozen releases and predictions; extract both archives together'},'archive_members':{f:{n:sha(PROJECT/n) for n in sorted(ns)} for f,ns in members.items()},'reporting_release_policy':json.loads((PROJECT/'continuation_config.json').read_text()).get('reporting_release_policy',{}),'auxiliary_exports':{n:sha(PROJECT/n) for n in ['competition_submission/Original_Forest_Submission.zip','competition_submission/Adapter_Verification.json'] if (PROJECT/n).is_file()},'blind_performance_known':False,'aggregate_competition_performance_known':True,'aggregate_reveal_scope':'Both original models and separate P5_10 scored on 302 public rows; no aligned labels for the 339 project-cutoff decisions','diagnostics_are_frozen_submission':False}
+ manifest={'scope':'Integrated report and 28-slide defense, seven milestone notebooks, overview, December 1/3 VM evidence and five completed December 3 competition evaluations with construction comparison; December 4 original-pair public receipts; frozen releases preserved','requirements_authority':'reference/CS_Accounting_Project_Handoutv2.pdf','requirements_sha256':handout_references['reference/CS_Accounting_Project_Handoutv2.pdf'],'canonical_notebooks':sorted(n for n in source if n.endswith('.ipynb') and Path(n).name.startswith('Milestone_')),'supporting_overviews':['write_up/milestone_all.ipynb'],'final_deliverables':['Integrated_Project_Report.pdf','Final_Presentation.pptx'],'package_sha256':{n:sha(submission/n) for n in ['Integrated_Project_Report.pdf','Final_Presentation.pptx','Source_Code.zip','Supporting_Artifacts.zip']},'package_roles':{'Source_Code.zip':'Notebooks, executable source, tests and environment/configuration files','Supporting_Artifacts.zip':'Data, references, team records, saved evidence, frozen releases and predictions; extract both archives together'},'archive_members':{f:{n:sha(PROJECT/n) for n in sorted(ns)} for f,ns in members.items()},'reporting_release_policy':json.loads((PROJECT/'continuation_config.json').read_text()).get('reporting_release_policy',{}),'auxiliary_exports':{n:sha(PROJECT/n) for n in ['competition_submission/Original_Forest_Submission.zip','competition_submission/Adapter_Verification.json'] if (PROJECT/n).is_file()},'blind_performance_known':False,'aggregate_competition_performance_known':True,'aggregate_reveal_scope':'Both original models and separate P5_10 scored on 302 public rows; no aligned labels for the 339 project-cutoff decisions','diagnostics_are_frozen_submission':False}
+ manifest['external_references']=handout_references
  (submission/'Repository_Manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
  print('Packaged seven milestones, the supporting overview and preserved evidence, including the original example instructions; no working Markdown guides or history shipped.')
 if __name__=='__main__':

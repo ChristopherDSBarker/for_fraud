@@ -2,10 +2,14 @@
 import ast,hashlib,json
 from pathlib import Path
 import nbformat
+if __package__:
+ from .handout_policy import HANDOUT_COPIES, handout_digest
+else:
+ from handout_policy import HANDOUT_COPIES, handout_digest
 PROJECT=Path(__file__).resolve().parents[1]
 def inspect(project=PROJECT,executed=False):
  project=Path(project)
- expected=hashlib.sha256((project/'reference/CS_Accounting_Project_Handoutv2.pdf').read_bytes()).hexdigest()
+ expected=handout_digest(project)
  files=sorted(p for p in (project/'write_up').glob('*.ipynb') if p.name.startswith('Milestone_'))
  if len(files)!=7:raise ValueError('Expected exactly seven canonical milestone notebooks')
  rows=[]
@@ -14,7 +18,8 @@ def inspect(project=PROJECT,executed=False):
   index=nbformat.read(overview,4);nbformat.validate(index)
   if index.metadata.notebook_role!='index_and_tldr_not_an_additional_milestone_or_final_deliverable':raise ValueError('Overview role is not explicit')
   for name,expected_hash in index.metadata.saved_source_hashes.items():
-   if hashlib.sha256((project/name).read_bytes()).hexdigest()!=expected_hash:raise ValueError('Overview saved source changed: '+name)
+   actual=handout_digest(project,name) if name in HANDOUT_COPIES else hashlib.sha256((project/name).read_bytes()).hexdigest()
+   if actual!=expected_hash:raise ValueError('Overview saved source changed: '+name)
   plots=0
   for cell in index.cells:
    if cell.cell_type!='code':continue
