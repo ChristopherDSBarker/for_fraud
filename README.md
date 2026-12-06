@@ -1,8 +1,12 @@
 # Financial reporting risk project
 
-For the final defense, open [Final_Presentation.pptx](submission/Final_Presentation.pptx). Its visible slides explain the study, results, definitions and limitations without requiring Notes view. Speaker notes contain the speaking script. The timed slide order and 16 Q&A answers are inside [Milestone_7_Integrated_Defense.ipynb](write_up/Milestone_7_Integrated_Defense.ipynb). No separate script file is needed.
+## Group 5 project summary
 
-Start the supporting study overview with [milestone_all.ipynb](write_up/milestone_all.ipynb). It contains the study's findings, full candidate-decision table, validation metrics and confusion counts, worked validation cases, contribution record, confirmed group recommendation and embedded figures. Reading it does not require opening another notebook or evidence file.
+Group 5 compared logistic regression and a random forest for screening financial-reporting risk. Both models used accounts receivable, asset growth, return on assets, and accruals. On labeled validation data, average precision was 0.3840 for logistic regression and 0.4555 for the random forest. Average precision measures how well a model ranks positive cases across score thresholds. The forest ranked validation cases better by this measure.
+
+The public Reveal results cover 302 hidden rows at the service cutoff of 0.50. Logistic regression detected one of 76 positive cases and the forest detected zero. The 339 original-cutoff predictions show how many cases each model would flag for review. Outcomes for those rows are unavailable. The team uses labeled validation cases to explain individual errors in the defense.
+
+The integrated report and joint presentation are ready for submission. The defense schedule and full Reveal comparison appear below. [Integrated report](submission/Integrated_Project_Report.pdf) · [Final presentation](submission/Final_Presentation.pptx) · [Study overview](write_up/milestone_all.ipynb) · [Defense script and 16 Q&A answers](write_up/Milestone_7_Integrated_Defense.ipynb)
 
 The faculty handout at reference/CS_Accounting_Project_Handoutv2.pdf is the requirements authority. The original handout is supplied separately. The archive manifest records its fingerprint and the notebooks retain the page references. It specifies one integrated report package and one joint presentation. The seven detailed milestone notebooks retain the underlying work; they are checkpoints and supporting analysis, not seven additional final submissions.
 
