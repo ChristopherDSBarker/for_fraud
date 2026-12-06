@@ -1,10 +1,10 @@
 # Financial reporting risk project
 
-For the final defense, open [Final_Presentation.pptx](submission/Final_Presentation.pptx). Its visible slides explain the study, results, definitions and limitations without requiring Notes view. Speaker notes add the complete MEAL speaking script for rehearsal. The same script, rehearsal sequence and 16 Q&A answers are inside [Milestone_7_Integrated_Defense.ipynb](write_up/Milestone_7_Integrated_Defense.ipynb). No separate script file is needed.
+For the final defense, open [Final_Presentation.pptx](submission/Final_Presentation.pptx). Its visible slides explain the study, results, definitions and limitations without requiring Notes view. Speaker notes contain the speaking script. The timed slide order and 16 Q&A answers are inside [Milestone_7_Integrated_Defense.ipynb](write_up/Milestone_7_Integrated_Defense.ipynb). No separate script file is needed.
 
 Start the supporting study overview with [milestone_all.ipynb](write_up/milestone_all.ipynb). It contains the study's findings, full candidate-decision table, validation metrics and confusion counts, worked validation cases, contribution record, confirmed group recommendation and embedded figures. Reading it does not require opening another notebook or evidence file.
 
-The faculty handout at reference/CS_Accounting_Project_Handoutv2.pdf is the requirements authority. It specifies one integrated report package and one joint presentation. The seven detailed milestone notebooks retain the underlying work; they are checkpoints and supporting analysis, not seven additional final submissions.
+The faculty handout at reference/CS_Accounting_Project_Handoutv2.pdf is the requirements authority. The original handout is supplied separately. The archive manifest records its fingerprint and the notebooks retain the page references. It specifies one integrated report package and one joint presentation. The seven detailed milestone notebooks retain the underlying work; they are checkpoints and supporting analysis, not seven additional final submissions.
 
 ## Current scope
 
@@ -66,47 +66,64 @@ The overview, M5 and integrated report explain how P5_10 differs from December 1
 
 ## One error explanation per student
 
-The opening group-members blocks in write_up define Student 1–4. The overview, M6 and M7 now assign each student a distinct actual false-positive or false-negative validation case, with the fixed score/cutoff, accounting explanation, legitimate alternative and evidence limits stated inline. Slides 14–17 carry case-preparation coverage; slide 22 summarizes it. M7 now contains a prepared speaking allocation for all four students; actual rehearsal and defense remain unverified. Correct TP/TN examples remain supplementary. This is preparation, not evidence of completed speaking or genuine blind-case analysis. Group names remain in opening attribution blocks, with the named slide 22 speaking table added under the latest instruction; other body assignments use student labels.
+The opening group-members blocks in write_up define Student 1–4. The overview, M6 and M7 now assign each student a distinct actual false-positive or false-negative validation case, with the fixed score/cutoff, accounting explanation, legitimate alternative and evidence limits stated inline. Slides 14–17 carry case-preparation coverage; slide 22 summarizes it. M7 includes a timed speaking allocation for all four students. Correct TP/TN examples remain supplementary. This is preparation, not evidence of completed speaking or genuine blind-case analysis. Group names remain in opening attribution blocks, with the named slide 22 speaking table added under the latest instruction; other body assignments use student labels.
 
-## Aggregate reveal and Day 23 update
+## Milestone 6 Reveal
 
-The leaderboard provides a genuine aggregate blind reveal for the competition candidate P5_10. Its completed December 3 evaluation reports AP 0.3515, AUROC 0.6425, precision 0.2692, recall 0.0921 and F1 0.1373 on 302 hidden public rows, using the service cutoff 0.5 for classification metrics. The execution processed 606 inputs. The supplied blind files contain 339 and 267 rows, which sum to 606; matching counts alone do not establish the server's exact row membership. This external result supports aggregate evaluation while row identities and private-subset outcomes remain unavailable.
+The competition page named Reveal evaluated both unchanged original models on December 4. Each processed 606 inputs, with public metrics for 302 hidden rows. At the service cutoff of 0.50, logistic flagged three rows and detected one of 76 positives. Forest flagged six rows and detected zero.
 
-M6 now contains the completed blind scoring and its aggregate leaderboard reveal, with explicit model and population limits. P5_10 is a separate boosted-tree candidate, so these metrics cannot be assigned to the sealed logistic/forest pair or its 339 preserved predictions. Row-level blind TP/FP/FN/TN examples and a direct blind comparison of those two frozen classifiers remain unverified. The four assigned validation errors remain labeled validation illustrations. The aggregate reveal therefore supplies partial M6B evidence without inventing row labels, claiming full rubric completion or changing any frozen model after reveal.
+| Model | AP | AUROC | Precision | Recall | F1 | TP | FP | FN | TN |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Logistic | 0.3063 | 0.5641 | 0.3333 | 0.0132 | 0.0253 | 1 | 2 | 75 | 224 |
+| Random forest | 0.3025 | 0.5959 | 0.0000 | 0.0000 | 0.0000 | 0 | 6 | 76 | 220 |
 
-The later December 3 diversified VM experiment compared 12 fixed model configurations and six fixed blends on the combined 1,586-row train/validation population (400 positives, 1,028 companies). Two repeats of five outer company-separated folds evaluated selection using three inner folds. Every transform learned from fitting rows only. The best fixed outer arm, prob_bag, averaged P5_10 with five whole-company bootstrap HGB fits and achieved mean pooled AP 0.4177 versus matched P5_10 0.4089. Its post-hoc paired interval for the +0.0089 difference was [-0.0013, 0.0180], so improvement remains unestablished. This development AP is not a public score and this blend has not been submitted or adopted.
+The 339 local decisions use the project cutoffs of 0.19 and 0.17. Confusion metrics at those cutoffs and individual blind cases require aligned outcomes. The public counts come from rounded service metrics. The four assigned FP/FN cases in the report use labeled validation observations. [Original-pair public receipts](competition_submission/Frozen_Pair_Public_Evaluation.json)
 
-Day 23 reinforces the handout's evidence-based defense: keep companies separate, fit preprocessing only on fitting rows, compare candidates on the same folds, retain unsuccessful experiments, and distinguish AP from trapezoidal PR-AUC. Its neural-network notebook is an optional project resource, not a requirement to replace the frozen models or claim an unrun neural network. The presentation guidance allocates 12 minutes to the talk and 3 minutes to Q&A, with every member participating. The prepared route uses slides 1, 2, 5, 8, 10, 14, 15, 16, 17, 21, 22 and 23; the other slides support Q&A. A prepared speaking allocation is recorded; live rehearsal and delivery remain group actions. The competition freeze is December 7, 2026 at 11:59 PM PST, distinct from the handout's provisional milestone schedule.
+P5_10 scored 0.3515 public AP as a separate exploratory candidate. CompanyBag1586 and Ratio26 later scored 0.3285 and 0.3211, respectively. The diversified development experiment’s paired interval included zero. The frozen comparison uses the original snapshot, with the capacity release as a sensitivity analysis. [P5_10 receipt](competition_submission/top5_20261203/Aggregate_Reveal_Verification.json) · [December 4 exploratory receipts](competition_submission/dec4_20261204/Submission_Results.json)
 
-The public metric derivation is recorded in competition_submission/top5_20261203/Aggregate_Reveal_Verification.json. The complete confusion table and interpretation appear in M6, the overview, and the report. Run python3 -B reproducibility/verify_saved_work.py to verify saved evidence.
+The 28-slide deck includes a twelve-minute route and three minutes of shared Q&A. The team’s delivery and course handoff still need completion evidence. The review ledger maps all 72 detailed rubric rows. The printed Accounting feature items sum to 23 under a 25-point heading. Reading #4 is omitted per User.md. [Evidence ledger](reproducibility/Handout_72_Criterion_Evidence.csv)
 
-The protected artifacts/milestone_status.json remains a historical preservation snapshot. Read the current aggregate-reveal section above and its verification receipt for the updated interpretation.
+The dated audit and milestone JSONs under artifacts/ record the state at the time they were written. The notebooks and evidence ledger explain subsequent results and the remaining source limits.
 
-## Missing-value and frozen-forest readiness check
+## Defense run order and open requirements
 
-Missing financial information remains missing at the source and feature-construction stages. An absent exact prior year cannot be substituted with a different year, and a zero prior-year denominator makes the change ratio undefined. Neither case is filled with a literal zero. A genuinely observed zero numerator may still produce a valid zero ratio with a valid denominator. The frozen pair subsequently reuses its training-fitted medians and four missing indicators; this documented model step does not rewrite source values. The read-only audit found all expected financial columns in both supplied blind files and no financial field that was complete in both train and validation but newly missing in blind inputs. It inspected schema and missing counts only, without using blind labels or selecting a model.
+The presentation uses 12 speaking slides from the full deck. The four speakers can follow this order in presentation view. The slide notes contain each speaker’s script.
 
-The unchanged competition_submission/Original_Forest_Submission.zip again matched all 277 saved forest validation scores exactly. The live upload page showed 0 of 5 rolling-day slots remaining on December 3, with the next slot December 4 at 10:18 AM PST. The package remains ready for that slot; no server evaluation of this forest has occurred. Even a completed forest evaluation would cover one frozen classifier on the public subset, not both classifiers or individual blind errors.
+| Clock | Speaker | Slides |
+| --- | --- | --- |
+| 0:00–2:00 | Christopher | 1–2 |
+| 2:00–3:00 | Lydia | 5 |
+| 3:00–4:00 | Christopher | 8 |
+| 4:00–5:00 | Sam | 10 |
+| 5:00–6:00 | Paige | 14 |
+| 6:00–7:00 | Lydia | 15 |
+| 7:00–8:00 | Sam | 16 |
+| 8:00–9:00 | Christopher | 17 |
+| 9:00–10:00 | Christopher | 21 |
+| 10:00–11:00 | Paige | 22 |
+| 11:00–12:00 | Christopher | 23 |
+| 12:00–15:00 | All four | Q&A |
 
-The companion competition_submission/Original_Logistic_Submission.zip exports the other unchanged frozen model; Logistic_Adapter_Verification.json records validation parity within 1.11e-16. These require separate server evaluations. Server cutoff 0.5 differs from project cutoffs 0.19/0.17, so public classification metrics must retain that qualification.
+If asked about the difference between the project cutoffs and Reveal, use this answer.
+
+> “Reveal evaluated both frozen models on 302 public rows at the service cutoff of 0.50. In TP, FP, FN, TN order, logistic returned 1, 2, 75, 224 and forest returned 0, 6, 76, 220. The 339 preserved project decisions use cutoffs of 0.19 and 0.17. The Reveal page gives aggregate metrics, so we can report public blind performance and review workload. The labeled examples we explain are from validation.”
+
+The saved Reveal receipts are the blind evaluation evidence for this submission. The 339 preserved decisions show review workload at the original cutoffs. Original-cutoff error rates and individual blind outcomes remain unobservable from the available records. The defense uses the labeled validation cases to demonstrate case-level accounting interpretation.
+
+The report and deck are prepared. The team still has to upload them through Sakai and deliver the presentation and Q&A. The presentation guide also requires each student to submit their own feedback after each other team's presentation.
+
+## Missing-value handling and adapter parity
+
+Missing financial data stay missing at source. An absent exact prior-year observation or a zero denominator leaves a change ratio undefined. The frozen pair uses training-fitted medians and missing indicators when generating scores. The schema audit found no expected financial column absent from the supplied blind files.
+
+Across the 277 saved validation scores, the portable forest adapter matched exactly and the logistic adapter differed by at most 1.11e-16. The December 4 leaderboard receipts preserve both evaluations. [Schema audit](reproducibility/Feature_Missingness_Audit.json)
+
+The Group 5 workbooks document the first Accounting–CS exchange and show how preliminary feature recommendations changed before the workshop selection and model freeze. The M1, M3 and M7 notebooks explain the evidence inline. The local handoff includes all three original workbooks.
+
+The supplemental December 4 stability experiment on GitHub evaluated seven fitted configurations and thirteen fixed recipes. The new selection procedure missed its improvement standard, so P5_10 remained the reference choice. These are development results. [Experiment review](https://github.com/ChristopherDSBarker/for_fraud/blob/1be99b29d318cbfe39cf9bba6d124c93fd06f5c2/development_diagnostics/course_transfer_20261204/Experiment_Review.txt) · [Verified results archive](https://github.com/ChristopherDSBarker/for_fraud/blob/1be99b29d318cbfe39cf9bba6d124c93fd06f5c2/development_diagnostics/course_transfer_20261204/CS330_Course_Transfer_Local_Verified_20261204.zip)
 
 ## Source provenance
 
 The faculty handout governs requirements. The read-only/ folder preserves collaboration work. Reading briefs and synthesis are derived analysis and must rely on available source material.
 
-## Current authorized priorities
-
-Both frozen-model adapters are locally ready. The latest user instruction is no uploads: verify all work first. The live site last showed zero available slots until December 4 at 10:18 AM PST. competition_submission/Frozen_Pair_Public_Evaluation.json records the blocked status without inventing public results. M7 contains a concrete twelve-minute speaking allocation and shared Q&A. Course submission is distinct from generating packages and still requires a genuine course upload receipt.
-
-
-On December 4, both unchanged project models completed public evaluation on 302 hidden rows. Logistic AP was 0.3063 and forest AP was 0.3025. Forest AUROC was 0.5959 and logistic AUROC was 0.5641. At the service cutoff of 0.50, the derived TP/FP/FN/TN counts were 1/2/75/224 and 0/6/76/220, respectively. See competition_submission/Frozen_Pair_Public_Evaluation.json for the two receipts and the rounding derivation. The original 0.19/0.17 decisions are in the preserved prediction receipt.
-
-The November 17 PST snapshot lock is the authoritative record of the retained configurations. The working development manifest links to the lock, prediction receipt and byte-identical historical manifest. The approval record distinguishes the November 5 workshop feature decision from the individual capacity-policy and validation-case confirmations. The fourth reading is omitted from the project scope per User.md.
-
-## December 4 stability-focused experiment
-
-The latest [experiment review](development_diagnostics/course_transfer_20261204/Experiment_Review.txt) documents seven configurations and thirteen fixed recipes, evaluated using nested company-separated folds and purged temporal tests. Selection penalized variation in paired annual AP changes rather than choosing the highest development score alone. The final fitting-population choice retained P5_10. The new selection procedure failed its improvement gate; a weighted blend showed partial stability gains with losses on other measures. No new model was promoted or submitted. These development results do not establish a lower hidden-public error margin or a guaranteed public score.
-
-The [verified local results package](development_diagnostics/course_transfer_20261204/CS330_Course_Transfer_Local_Verified_20261204.zip) contains the source, saved scores, exploratory local model bundle, verification receipts and comparison figure. Verification recomputed 42 AP/AUROC metric pairs, checked 48 split records, reproduced two paired intervals and matched 56 visible VM summary values. All 65 protected files remained unchanged, and the VM was visibly confirmed Stopped. The original full VM archive download was unsuccessful; this package clearly labels its independent local reproduction and includes a hash-matched VM results receipt. Full per-fit neural/density audit remains in the remote archive. The local continuation's unused optional-library metadata import failure and recovery checks are disclosed in the review and verification receipt.
-
-This archive is supplemental experimental evidence; it does not refresh or replace the existing final report, presentation, source/support submission ZIPs, or frozen releases. Read `Experiment_Review.txt` first and `Package_Manifest.json` for package hashes.
+The November 17 PST snapshot lock records the retained configuration. The working development manifest links to the lock, prediction receipt and byte-identical historical manifest. The approval record distinguishes the November 5 team feature decision from later individual confirmations. [Snapshot lock](completion_m4_m7/snapshot_release_v2/snapshot_lock.json) · [Release approvals](release_approvals.json)

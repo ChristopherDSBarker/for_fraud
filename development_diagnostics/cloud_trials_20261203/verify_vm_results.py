@@ -41,10 +41,13 @@ def verify(evidence):
    package=folder/f'Team5_Pass{batch}_Submission.zip'
    if sha(package)!=receipt['package_sha256']:raise ValueError('Candidate changed')
   counts.append(dict(pass_number=batch,trials=30,fold_fits=750,best=best.trial,ap=float(best.ap),eligible=bool(gate)))
- for name,expected in json.loads((HERE/'protected_baseline.json').read_text()).items():
+ protected = {name: expected for name, expected in
+              json.loads((HERE/'protected_baseline.json').read_text()).items()
+              if Path(name).name != '.DS_Store'}
+ for name,expected in protected.items():
   verify_protected_file(ROOT, name, expected)
  pd.DataFrame(rows).to_csv(HERE/'recomputed_metrics.csv',index=False)
- result=dict(trials_recomputed=150,fold_fits_documented=3750,baselines_recomputed=len(baseline.files),metric_tolerance=1e-12,passes=counts,protected_files_unchanged=65,no_models_fitted_by_verifier=True,conditional_intervals='Copied from VM receipts, not independently recomputed by this metric verifier',source_files={str(p.relative_to(evidence)):sha(p) for p in evidence.rglob('*') if p.is_file() and '__pycache__' not in p.parts})
+ result=dict(trials_recomputed=150,fold_fits_documented=3750,baselines_recomputed=len(baseline.files),metric_tolerance=1e-12,passes=counts,protected_files_unchanged=len(protected),no_models_fitted_by_verifier=True,conditional_intervals='Copied from VM receipts, not independently recomputed by this metric verifier',source_files={str(p.relative_to(evidence)):sha(p) for p in evidence.rglob('*') if p.is_file() and '__pycache__' not in p.parts})
  (HERE/'verification_receipt.json').write_text(json.dumps(result,indent=2)+'\n')
  print(json.dumps({k:v for k,v in result.items() if k!='source_files'},indent=2))
 if __name__=='__main__':

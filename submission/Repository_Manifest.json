@@ -19,10 +19,10 @@
     "Final_Presentation.pptx"
   ],
   "package_sha256": {
-    "Integrated_Project_Report.pdf": "66acedc663e728c0d0d88d0590a967d833fd040bc70d6e9b5e259a810581473f",
-    "Final_Presentation.pptx": "5ee81667416606232e06b18585587d8fae8c5fc5320cf724949a022352ea6a58",
-    "Source_Code.zip": "6aac5f4a91e1cd42ea92372ebfb1d5105d02ea75be2b8600859ed4a55b55990a",
-    "Supporting_Artifacts.zip": "972cf96439baaa828cf58d6651acd4af0ead3873828961f6bb7fc54ff259e78e"
+    "Integrated_Project_Report.pdf": "e393713da45ade3405fbce0d0c6a288577b8dfb082ba71795d35657aba5950a2",
+    "Final_Presentation.pptx": "4c602fbcfc6c76f8ac8a5010485b7a58b63344d0a8ac08598103174f20670839",
+    "Source_Code.zip": "c13489845e0697719b14e920b47149b25c8df25a6c0018995b059f3be4f2123f",
+    "Supporting_Artifacts.zip": "a826a74c22dbc7ed3aa039fffd7e1718a5f5f10f96dac68dcb51c777d9a46282"
   },
   "package_roles": {
     "Source_Code.zip": "Notebooks, executable source, tests and environment/configuration files",
@@ -30,7 +30,7 @@
   },
   "archive_members": {
     "Source_Code.zip": {
-      "README.md": "10f89757f4ce0670b9b900d1af4bf56c579c31ebc095ae302c388b02db182f53",
+      "README.md": "8c788afd54b0c816eff833f2db9181e437dba9045cbd2534f5e4ad73bf9b77ec",
       "competition_submission/top5_20261203/prepare_top5.py": "3a249e43d80e3ad7ea2470040a84d2d9c09516540d1c633c9adc707dfe90c3ad",
       "continuation_config.json": "8d5906ad3d16e400052a3e3d4745f7a8c602c7a6305dbaf04ce41090592d2426",
       "development_diagnostics/cloud_trials_20261203/legacy_predict.py": "dc72aecc1dfc594efd890bbaf4a4900d45d3980f26c1fb56c90acb67424217e1",
@@ -39,7 +39,7 @@
       "development_diagnostics/cloud_trials_20261203/preprocessing.py": "6f202f10133cb3a579749216ec3d82a98357cfeaa9f8e195af6f9bbed3afb422",
       "development_diagnostics/cloud_trials_20261203/run_challengers.py": "59dfb90fa90a29954c6e17c1532a625aabccfd51ce9514c50c13fdba08ce084b",
       "development_diagnostics/cloud_trials_20261203/test_challengers.py": "b1332edb29b3b92861cb9c93c572908f99b70db7b9039c9ed0fef8c81b690536",
-      "development_diagnostics/cloud_trials_20261203/verify_vm_results.py": "db3f703689a9192b61b334ef368f1f5361cbf5cdcde282e23ec660b0dee8630e",
+      "development_diagnostics/cloud_trials_20261203/verify_vm_results.py": "962e1f31fb2943ab71e9354a2980fff473c544d352318b3627934dbfa20db945",
       "development_diagnostics/diverse_search_20261203/collect.py": "94e9d074863e89670a8aa1658b0213a42ac17638edbffdcea9c0b42f617779d8",
       "development_diagnostics/diverse_search_20261203/legacy_predict.py": "dc72aecc1dfc594efd890bbaf4a4900d45d3980f26c1fb56c90acb67424217e1",
       "development_diagnostics/diverse_search_20261203/native_predict.py": "ff3d45dede889f688f39cf3534d3057a73e5ff9cfc0e6a5039f35e5b4e19e6b5",
@@ -55,7 +55,7 @@
       "reference/CS330_Day23_Student_version_NN_Optimization_v10_Student.ipynb": "35213c9b82db42b14fdbbd2913b99dc87ad55ce38b81bc7617c5cfda6ce68a3f",
       "reproducibility/ARTIFACT_MAP.csv": "ccb2990e88e711ba0731329bba2753fb3f6d8e658b94d5a256f6ac170f13cf8a",
       "reproducibility/Feature_Missingness_Audit.json": "cf8cd6ada8109f7c4672946adb2e1e7780b5dc775da6848bab932954900dd61c",
-      "reproducibility/Handout_72_Criterion_Evidence.csv": "60872e10dbc68213bbfd3516029753e3078848f733230197d39982627d1471eb",
+      "reproducibility/Handout_72_Criterion_Evidence.csv": "2d57f36bb60423e9b2e359a00c48ef192ce8ce81dba5be4232ce3b160267d69e",
       "reproducibility/audit_feature_missingness.py": "431fb6983b30dd00d242aa2f0c694b5c721129364592241bc16768b8e56fa46b",
       "reproducibility/audit_notebook_structure.py": "d441dad7226b7791d1ff530a5eec2b046577d0e1db8165846e6ec9ca4190f67a",
       "reproducibility/check_environment.py": "5c81d46ea51514f3d1ccf912cf36c5ac3adc910547f715990b455b9d69d7b710",
@@ -86,14 +86,14 @@
       "revision_20261117/test_finish_results.py": "90a2ca3a56ec59f970cc2dbc803408e337746ee4fec5f13a697f2079dccf261d",
       "risk_workflow.py": "98792dcd5a8eed7b26ad7cb31576bc236ac289f193834b9cb98e5b839747667f",
       "test_risk_workflow.py": "f62c98c467286720240fd25874b51e5137ded0778fac0b0440b2164dc4e26daa",
-      "write_up/Milestone_1.ipynb": "06756df081aa26f82fad9f3314508d1908f93632e35d1e10829fadc79c2aa987",
-      "write_up/Milestone_2_Outcome_Label_Design.ipynb": "811cb54c10d868c2240606701215f1556d6b6af19c41f0bc06f5a4a269b622af",
-      "write_up/Milestone_3_Feature_Design_Profiling.ipynb": "9c7b97d39411eee4bef524fc6e5d0606cffed5b8cb282e100ea97a412b9d6ef0",
+      "write_up/Milestone_1.ipynb": "df6e2a02e60b0af0d98892ebef63095b7653e406d46d13e30608742b29e4e2a0",
+      "write_up/Milestone_2_Outcome_Label_Design.ipynb": "f062461fa5019af64d65c2f8a5baab6b15e7d0d241058d2e5437927aad24403e",
+      "write_up/Milestone_3_Feature_Design_Profiling.ipynb": "70923fc8316513474cb02efae440a8eb3d83eb01d7318c21f371b272af1c5de2",
       "write_up/Milestone_4_Data_Time_Audit.ipynb": "892ed3253eb655bd3ea2993a7a5ec8637d01aea92af26c31807ff011ba4f8650",
       "write_up/Milestone_5_Model_Development.ipynb": "53265d0464eee1fbac5e7d9ae6b845f6afaacc2158003e5429438adec496771a",
-      "write_up/Milestone_6_Blind_Test_and_Reveal.ipynb": "f08165a1eec532365f6fa6050b6e84efb3a76c71fe39517a72740f2909b7566a",
-      "write_up/Milestone_7_Integrated_Defense.ipynb": "74fe26efa79df2ddb734fe4d43334ed33c9615457979750c7666d5c4216d891f",
-      "write_up/milestone_all.ipynb": "bef93fe91797664248b30985b8a0a4248aa69fe7f56163cad5e5c9fc9fea5c95"
+      "write_up/Milestone_6_Blind_Test_and_Reveal.ipynb": "ab5effa578396a6e6969c191445f1185ff6f9aec746b4df9e7d6448862d872ae",
+      "write_up/Milestone_7_Integrated_Defense.ipynb": "a5795b1d17f3a655f3783fc03aff9e4c0a9e9aced736c9bb3106c8c352932b9d",
+      "write_up/milestone_all.ipynb": "1a5d0124d132a57d881457862b8093d09854aec97168e30505a537309578b69b"
     },
     "Supporting_Artifacts.zip": {
       "Account_CS_data/blind_test_features.csv": "094c06eb4426b9d809bc2f02b5a30755f99c463f1e5ee3e8762ed2703f5561cb",
@@ -654,8 +654,11 @@
       "diagrams/diagram3.jpeg": "ffcb67e7b597e8e4b9bbb7c83e32ed3f33efd0a3977cd185515a3c43648f58c4",
       "read-only/Accounting_M2_M3_Homework.pdf": "08fe3b39b694dfbdf990711bb3f1875c4d3deaef80fd38b9c02de0f64629f2f2",
       "read-only/Accounting_M3_Feature_Decision_Matrix.pdf": "ebe8288d7615778f066008460a2d0f1b58774137a5e93af4f5c1c35981118304",
+      "read-only/Group 5_M2_3 HW.xlsx": "bcf15cce57b1be454004a1a304dd2a50c9b9945d1a0f782e411f31292191dbce",
       "read-only/Group 5_M2_3 Pre-Thursday Discussion.pdf": "d21887ac1c7d229cf0c19d0c0b175ca53f75938c9febdd83f6c7d008ac147e48",
+      "read-only/Group 5_M2_3 Pre-Thursday Discussion.xlsx": "57590c065fead1995b61d5fc8ed2afec3aa534161ca809be6fc40e329fa00921",
       "read-only/IMG_3012.jpg": "93e546ef2e0406ba418fd1efb93d4e5b9e0843bfa1d3ba654213fd48a0c77bf6",
+      "read-only/M1_group 5.xlsx": "33c19ecf43d939bcb82c095e448fc145d6ea9f77cb416c166de63430878ff939",
       "read-only/example_submission/README.md": "b9a3c3d6377f7cc2cdabbcad5ec500ed26a9638fe784a2dfd7ab4ed233b8e474",
       "read-only/example_submission/check_submission.py": "004bff5558bf40e06b758f2bff9eef89b8b191dedc4ce8fb17bcdd8a8e558b41",
       "read-only/example_submission/evaluate.py": "d9da6903dbcd802c5ec9a23481eb14382948d027973f5c3c9ad1dc4b6e2e4fe4",
@@ -711,9 +714,9 @@
       "revision_20261117/development/outer_folds.csv": "9e3a4ea86fb67b31593414a6bc0db77551d6c6553a5963121b6faf95fbaec1eb",
       "revision_20261117/development/validation_metrics.csv": "86f2c9ab54919cecb8a9fa83906b1660828dd51a4bb4397393b82d4c758ae14e",
       "revision_20261117/development/validation_predictions.csv": "be03e16cd306f7fd29d819b1af5d630bc1adf9dafe3e8e03986ca8d71b623ebb",
-      "write_up/Final_Presentation.pptx": "5ee81667416606232e06b18585587d8fae8c5fc5320cf724949a022352ea6a58",
-      "write_up/Integrated_Project_Report.docx": "b156cea1d512a306651566d466e0492ee5e2653c32e232ee16d74252ace18e9c",
-      "write_up/Integrated_Project_Report.pdf": "66acedc663e728c0d0d88d0590a967d833fd040bc70d6e9b5e259a810581473f"
+      "write_up/Final_Presentation.pptx": "4c602fbcfc6c76f8ac8a5010485b7a58b63344d0a8ac08598103174f20670839",
+      "write_up/Integrated_Project_Report.docx": "d8a6132b84fe483cd118637048b65e4e16e6ca1507cba14c039206ad3bdda710",
+      "write_up/Integrated_Project_Report.pdf": "e393713da45ade3405fbce0d0c6a288577b8dfb082ba71795d35657aba5950a2"
     }
   },
   "reporting_release_policy": {
