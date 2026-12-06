@@ -70,7 +70,7 @@ The overview, M5 and integrated report explain how P5_10 differs from December 1
 
 ## One error explanation per student
 
-The opening group-members blocks in write_up define Student 1–4. The overview, M6 and M7 now assign each student a distinct actual false-positive or false-negative validation case, with the fixed score/cutoff, accounting explanation, legitimate alternative and evidence limits stated inline. Slides 14–17 carry case-preparation coverage; slide 22 summarizes it. M7 includes a timed speaking allocation for all four students. Correct TP/TN examples remain supplementary. This is preparation, not evidence of completed speaking or genuine blind-case analysis. Group names remain in opening attribution blocks, with the named slide 22 speaking table added under the latest instruction; other body assignments use student labels.
+The overview, M6 and M7 document four worked validation errors with fixed scores and cutoffs, accounting explanations, legitimate alternatives and evidence limits. Slides 14–17 show the cases. Slide 22 gives the four-part run order. Each member can choose a segment and prepare at least one case for shared Q&A. The contribution records credit the work documented in the project.
 
 ## Milestone 6 Reveal
 
@@ -91,22 +91,15 @@ The dated audit and milestone JSONs under artifacts/ record the state at the tim
 
 ## Defense run order and open requirements
 
-The presentation uses 12 speaking slides from the full deck. The four speakers can follow this order in presentation view. The slide notes contain each speaker’s script.
+Each member can choose any one of the four three-minute segments. The slide notes provide the script for the 12-slide route. Everyone joins the three-minute Q&A and prepares at least one validation error to explain.
 
-| Clock | Speaker | Slides |
+| Segment | Clock | Slides |
 | --- | --- | --- |
-| 0:00–2:00 | Christopher | 1–2 |
-| 2:00–3:00 | Lydia | 5 |
-| 3:00–4:00 | Christopher | 8 |
-| 4:00–5:00 | Sam | 10 |
-| 5:00–6:00 | Paige | 14 |
-| 6:00–7:00 | Lydia | 15 |
-| 7:00–8:00 | Sam | 16 |
-| 8:00–9:00 | Christopher | 17 |
-| 9:00–10:00 | Christopher | 21 |
-| 10:00–11:00 | Paige | 22 |
-| 11:00–12:00 | Christopher | 23 |
-| 12:00–15:00 | All four | Q&A |
+| 1. Question, label and features | 0:00–3:00 | 1, 2, 5 |
+| 2. Models and validation | 3:00–6:00 | 8, 10, 14 |
+| 3. Validation errors | 6:00–9:00 | 15, 16, 17 |
+| 4. Reveal and conclusions | 9:00–12:00 | 21, 22, 23 |
+| Shared Q&A | 12:00–15:00 | Backup slides as needed |
 
 If asked about the difference between the project cutoffs and Reveal, use this answer.
 

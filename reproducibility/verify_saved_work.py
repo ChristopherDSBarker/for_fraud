@@ -401,16 +401,20 @@ def verify_competition_record(project):
 
 
 def verify_case_assignments(project):
-    """Four distinct actual FP/FN validation cases; preparation is not participation."""
+    """Verify four distinct FP/FN validation examples against the frozen scores."""
     path = Path(project) / 'write_up/Milestone_7_Integrated_Defense.ipynb'
     if not path.is_file():
         return {'documented': False}
     notebook = json.loads(path.read_text())
-    plan = notebook.get('metadata', {}).get('case_assignments', [])
+    metadata = notebook.get('metadata', {})
+    selectable = 'defense_cases' in metadata
+    plan = metadata.get('defense_cases' if selectable else 'case_assignments', [])
     if not plan:
         return {'documented': False}
-    require(len(plan) == 4 and {v['student'] for v in plan} == {'Student 1', 'Student 2', 'Student 3', 'Student 4'},
-            'Case assignments must cover four different students')
+    require(len(plan) == 4, 'The defense must document four validation errors')
+    if not selectable:
+        require({v['student'] for v in plan} == {'Student 1', 'Student 2', 'Student 3', 'Student 4'},
+                'Case assignments must cover four different students')
     require(len({v['observation_id'] for v in plan}) == 4,
             'Case assignments must use four distinct observations')
     predictions = pd.read_csv(Path(project) / 'artifacts/m5_development/validation_predictions.csv').set_index('observation_id')
@@ -421,10 +425,11 @@ def verify_case_assignments(project):
                 'Assigned case is not the stated FP/FN error')
         require(int(row.model2_yhat) == int(row.model2_score >= 0.17),
                 'Assigned case differs from the fixed original cutoff')
-    return {'documented': True, 'students': 4, 'distinct_errors': 4,
+    return {'documented': True, 'distinct_errors': 4,
+            **({} if selectable else {'students': 4}),
             'false_positives': sum(v['error_type'] == 'FP' for v in plan),
             'false_negatives': sum(v['error_type'] == 'FN' for v in plan),
-            'scope': 'Assigned original-forest validation explanations only; not completed authorship, speaking or genuine blind-case evidence'}
+            'scope': 'Original-forest validation examples for defense preparation'}
 
 
 def verify_top5_public_results(project):
