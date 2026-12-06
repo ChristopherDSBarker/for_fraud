@@ -8,7 +8,7 @@ The public Reveal results cover 302 hidden rows at the service cutoff of 0.50. L
 
 The integrated report and joint presentation are ready for submission. The defense schedule and full Reveal comparison appear below. [Integrated report](submission/Integrated_Project_Report.pdf) · [Final presentation](submission/Final_Presentation.pptx) · [Study overview](write_up/milestone_all.ipynb) · [Defense script and 16 Q&A answers](write_up/Milestone_7_Integrated_Defense.ipynb)
 
-The faculty handout at reference/CS_Accounting_Project_Handoutv2.pdf is the requirements authority. The original handout is supplied separately. The archive manifest records its fingerprint and the notebooks retain the page references. It specifies one integrated report package and one joint presentation. The seven detailed milestone notebooks retain the underlying work; they are checkpoints and supporting analysis, not seven additional final submissions.
+The faculty handout is requirements authority. The original handout is supplied separately. The archive manifest records its fingerprint and the notebooks retain the page references. It specifies one integrated report package and one joint presentation. The seven detailed milestone notebooks retain the underlying work; they are checkpoints and supporting analysis, not seven additional final submissions.
 
 ## Current scope
 
