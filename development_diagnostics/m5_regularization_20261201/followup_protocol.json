@@ -1,0 +1,172 @@
+{
+  "recorded_before_fit_utc": "2026-12-01T09:10:20.430701+00:00",
+  "stage": "Sequential exploratory M5 follow-up; prior comparisons already observed",
+  "train_sha256": "75a6c92670ec336dc8509e81e670daebeebbe6d7d06c2ce9920a3843fd611441",
+  "outer_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "arms": {
+    "rf_revenue": [
+      "accounts_receivable",
+      "asset_growth",
+      "roa",
+      "accruals",
+      "revenue"
+    ],
+    "rf_revenue_to_assets": [
+      "accounts_receivable",
+      "asset_growth",
+      "roa",
+      "accruals",
+      "revenue_to_assets_new"
+    ],
+    "rf_log_assets": [
+      "accounts_receivable",
+      "asset_growth",
+      "roa",
+      "accruals",
+      "log_assets_new"
+    ],
+    "rf_ratio_and_log_assets": [
+      "accounts_receivable",
+      "asset_growth",
+      "roa",
+      "accruals",
+      "revenue_to_assets_new",
+      "log_assets_new"
+    ],
+    "rf_missing_count": [
+      "accounts_receivable",
+      "asset_growth",
+      "roa",
+      "accruals",
+      "missing_count_four_new"
+    ],
+    "rf_receivables_ratio": [
+      "accounts_receivable",
+      "asset_growth",
+      "roa",
+      "accruals",
+      "receivables_to_revenue"
+    ],
+    "rf_inventory_ratio": [
+      "accounts_receivable",
+      "asset_growth",
+      "roa",
+      "accruals",
+      "inventory_to_sales"
+    ],
+    "rf_leverage": [
+      "accounts_receivable",
+      "asset_growth",
+      "roa",
+      "accruals",
+      "leverage"
+    ],
+    "boost_four": [
+      "accounts_receivable",
+      "asset_growth",
+      "roa",
+      "accruals"
+    ],
+    "boost_revenue": [
+      "accounts_receivable",
+      "asset_growth",
+      "roa",
+      "accruals",
+      "revenue"
+    ]
+  },
+  "boost_grid": [
+    {
+      "model__max_depth": [
+        2
+      ],
+      "model__max_leaf_nodes": [
+        4
+      ],
+      "model__min_samples_leaf": [
+        30
+      ],
+      "model__l2_regularization": [
+        1.0
+      ],
+      "model__max_iter": [
+        100
+      ],
+      "model__learning_rate": [
+        0.05
+      ]
+    },
+    {
+      "model__max_depth": [
+        3
+      ],
+      "model__max_leaf_nodes": [
+        7
+      ],
+      "model__min_samples_leaf": [
+        30
+      ],
+      "model__l2_regularization": [
+        1.0
+      ],
+      "model__max_iter": [
+        100
+      ],
+      "model__learning_rate": [
+        0.05
+      ]
+    },
+    {
+      "model__max_depth": [
+        3
+      ],
+      "model__max_leaf_nodes": [
+        7
+      ],
+      "model__min_samples_leaf": [
+        40
+      ],
+      "model__l2_regularization": [
+        10.0
+      ],
+      "model__max_iter": [
+        100
+      ],
+      "model__learning_rate": [
+        0.05
+      ]
+    }
+  ],
+  "threshold": 0.5,
+  "scoring": "average_precision",
+  "formula_rules": {
+    "revenue_to_assets_new": "revenue / total_assets when total_assets > 0 and both finite; otherwise missing",
+    "log_assets_new": "natural log(total_assets) when finite and positive; otherwise missing",
+    "missing_count_four_new": "count missing/nonfinite values among the four frozen fields"
+  },
+  "common_eligible_rows": 1309,
+  "forest": "Original 200-tree depth-6 leaf-10 sqrt-feature settings, not tuned again",
+  "boosting": "Same clipping, median+indicators and scaling pipeline; early_stopping=False to avoid ungrouped internal validation; three inner-CV configurations",
+  "decision_policy": "precision@25 ranks each outer held-out fold; ties resolved by observation_id ascending; no cutoff tuning",
+  "uncertainty": "Fold SD descriptive. Company bootstrap of already saved OOF scores is conditional and does not include refit/selection uncertainty",
+  "forbidden_inputs": [
+    "validation.csv",
+    "blind_test_features.csv",
+    "future_blind_test_features.csv",
+    "blind outcomes",
+    "leaderboard scores"
+  ],
+  "sources": [
+    "https://scikit-learn.org/1.6/modules/generated/sklearn.ensemble.HistGradientBoostingClassifier.html",
+    "https://www.jmlr.org/papers/v5/grandvalet04a.html",
+    "https://github.com/JarFraud/FraudDetection"
+  ]
+}

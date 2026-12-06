@@ -1,0 +1,424 @@
+"""Verify existing evidence without training or opening blind features/outcomes.
+
+Run from any folder: python /path/to/reproducibility/verify_saved_work.py
+PASS means the named engineering check passed, not that the project is complete.
+This program prints JSON to the terminal and never writes project files.
+"""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import posixpath
+import re
+import unicodedata
+import xml.etree.ElementTree as ET
+import zipfile
+
+import numpy as np
+import pandas as pd
+from sklearn.metrics import (average_precision_score, confusion_matrix, f1_score,
+                             precision_score, recall_score, roc_auc_score)
+
+PROJECT = Path(__file__).resolve().parents[1]
+FEATURES = ['accounts_receivable', 'asset_growth', 'roa', 'accruals']
+RELEASES = [
+    ('original', 'completion_m4_m7/snapshot_release_v2', 'completion_m4_m7/blind_submission'),
+    ('capacity_revision', 'revision_20261117/capacity_release',
+     'revision_20261117/capacity_blind_submission'),
+]
+
+
+def sha(path):
+    """A fingerprint changes if even one byte of a saved file changes."""
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def require(condition, message):
+    # Explicit exceptions still work when Python is launched with optimization.
+    if not condition:
+        raise ValueError(message)
+
+
+def verify_release(project, release_name, submission_name):
+    """Check the lock, linked receipt, IDs, probabilities and frozen cutoffs.
+
+    Read preserved predictions only. Do not reopen the blind input to score it.
+    A matching local receipt proves preservation, not an external upload.
+    """
+    release = project / release_name
+    submission = project / submission_name
+    lock = json.loads((release / 'snapshot_lock.json').read_text())
+    receipt = json.loads((submission / 'prediction_receipt.json').read_text())
+    require(lock['features'] == FEATURES, 'Frozen feature list differs')
+    for name, expected in lock['file_hashes'].items():
+        require(sha(release / name) == expected, f'Frozen file changed: {name}')
+    for name, expected in lock['source_hashes'].items():
+        require(sha(project / 'Account_CS_data' / name) == expected,
+                f'Development source changed: {name}')
+    require(sha(release / 'snapshot_lock.json') == receipt['snapshot_lock_sha256'],
+            'Receipt does not match this release')
+    require(sha(submission / 'predictions.csv') == receipt['predictions_sha256'],
+            'Preserved predictions changed')
+    predictions = pd.read_csv(submission / 'predictions.csv')
+    require(len(predictions) == receipt['rows'], 'Prediction row count differs')
+    require(predictions.observation_id.notna().all()
+            and predictions.observation_id.is_unique, 'Prediction IDs invalid')
+    require('AAER_related' not in predictions, 'Unexpected outcome in blind predictions')
+    for model, settings in lock['models'].items():
+        scores = predictions[f'{model}_score']
+        require(np.isfinite(scores).all() and scores.between(0, 1).all(),
+                f'{model}: invalid probability')
+        require(np.array_equal((scores >= settings['threshold']).astype(int),
+                               predictions[f'{model}_prediction']),
+                f'{model}: binary flags differ from frozen cutoff')
+    return {'rows': len(predictions), 'thresholds': {
+        model: item['threshold'] for model, item in lock['models'].items()},
+        'blind_data_read_at_lock': lock.get('blind_data_read_at_lock'),
+        'external_submission_verified': False}
+
+
+def verify_validation(project):
+    """Recalculate published validation metrics from saved scores, without fit()."""
+    folder = project / 'artifacts/m5_development'
+    predictions = pd.read_csv(folder / 'validation_predictions.csv')
+    published = pd.read_csv(folder / 'validation_metrics.csv').set_index('model')
+    supplied = pd.read_csv(project / 'Account_CS_data/validation.csv')
+    require(predictions.observation_id.is_unique
+            and set(predictions.observation_id) == set(supplied.observation_id),
+            'Validation predictions must cover the supplied observations exactly')
+    expected_y = supplied.set_index('observation_id').AAER_related.loc[predictions.observation_id].to_numpy()
+    y = predictions.AAER_related
+    require(np.array_equal(y.to_numpy(), expected_y),
+            'Saved validation labels do not match the faculty source by observation ID')
+    require(y.notna().all() and set(y.unique()) == {0, 1}, 'Validation labels invalid')
+    results = []
+    for model, row in published.iterrows():
+        scores = predictions[f'{model}_score']
+        flags = (scores >= row.threshold).astype(int)
+        require(np.array_equal(flags, predictions[f'{model}_yhat']),
+                f'{model}: saved validation flags differ')
+        tn, fp, fn, tp = confusion_matrix(y, flags, labels=[0, 1]).ravel()
+        measured = dict(average_precision=average_precision_score(y, scores),
+                        auroc=roc_auc_score(y, scores),
+                        precision=precision_score(y, flags, zero_division=0),
+                        recall=recall_score(y, flags, zero_division=0),
+                        f1=f1_score(y, flags, zero_division=0),
+                        tn=int(tn), fp=int(fp), fn=int(fn), tp=int(tp))
+        for name, value in measured.items():
+            require(np.isclose(value, row[name], atol=1e-12, rtol=0),
+                    f'{model}: published {name} differs from saved predictions')
+        results.append(dict(model=model, **measured))
+    return results
+
+
+def check_packages(project):
+    """Compare bytes rather than modification dates; older files can be correct."""
+    results = []
+    manifest = json.loads((project / 'submission/Repository_Manifest.json').read_text())
+    for filename, expected in manifest['package_sha256'].items():
+        require(sha(project / 'submission' / filename) == expected,
+                f'Package fingerprint differs: {filename}')
+    for filename in ['Integrated_Project_Report.pdf', 'Final_Presentation.pptx']:
+        # Export copies exist in the working repo. A downloaded handoff may have
+        # only submission exports; their manifest fingerprints were checked above.
+        working_export = project / 'write_up' / filename
+        if working_export.is_file():
+            require((project / 'submission' / filename).read_bytes() == working_export.read_bytes(),
+                    f'Submission copy is stale: {filename}')
+    for filename in ['Source_Code.zip', 'Supporting_Artifacts.zip']:
+        with zipfile.ZipFile(project / 'submission' / filename) as archive:
+            require(archive.testzip() is None, f'ZIP corruption: {filename}')
+            names = archive.namelist()
+            require(len(names) == len(set(names)), f'Duplicate ZIP entries: {filename}')
+            expected_members = manifest['archive_members'][filename]
+            require(set(names) == set(expected_members), f'Archive membership differs: {filename}')
+            for name in names:
+                if name.endswith('/'):
+                    continue
+                source = (project / name).resolve()
+                require(project.resolve() in source.parents, 'ZIP path escapes project')
+                require(source.is_file(), f'Archived source is missing: {name}')
+                require(archive.read(name) == source.read_bytes(), f'Stale ZIP entry: {name}')
+                require(sha(source) == expected_members[name], f'Archived fingerprint differs: {name}')
+            results.append({'archive': filename, 'entries': len(names), 'matches_repo': True})
+    for name, expected in manifest.get('auxiliary_exports', {}).items():
+        source = (project / name).resolve()
+        require(project.resolve() in source.parents and source.is_file(), 'Missing auxiliary export: ' + name)
+        require(sha(source) == expected, 'Stale auxiliary export: ' + name)
+    return results
+
+
+
+def verify_presentation(project, required=False):
+    """Check ordered slide content, notes and numbering, not just ZIP hashes.
+
+    XML prefixes (p/a versus ns0/ns1) and ZIP filenames do not define slide
+    numbers. Follow presentation relationships and match expanded namespace URIs.
+    This checks saved content; rendering and an actual defense remain separate.
+    """
+    project = Path(project)
+    path = next((project / folder / 'Final_Presentation.pptx'
+                 for folder in ['write_up', 'submission']
+                 if (project / folder / 'Final_Presentation.pptx').is_file()), None)
+    if path is None:
+        require(not required, 'Presentation final deliverable is missing')
+        return {'checked': False,
+                'scope': 'Separate final deck is absent from this extracted support tree'}
+    ns = {'p': 'http://schemas.openxmlformats.org/presentationml/2006/main',
+          'a': 'http://schemas.openxmlformats.org/drawingml/2006/main',
+          'r': 'http://schemas.openxmlformats.org/officeDocument/2006/relationships'}
+    outline = []
+    notebook = project / 'write_up/Milestone_7_Integrated_Defense.ipynb'
+    if notebook.is_file():
+        for cell in json.loads(notebook.read_text())['cells']:
+            source = cell.get('source', '')
+            text = ''.join(source) if isinstance(source, list) else source
+            if text.startswith('## Presentation narrative: all '):
+                outline = [(int(n), title.strip()) for n, title in re.findall(
+                    r'^\|\s*(\d+)\s*\|\s*([^|]+)\|', text, re.MULTILINE)]
+                declared = re.search(r'all (\d+) slides', text)
+                require(declared is not None and len(outline) == int(declared[1]),
+                        'M7 presentation outline count differs')
+                require([n for n, _ in outline] == list(range(1, len(outline) + 1)),
+                        'M7 presentation outline numbering differs')
+                break
+    normalize = lambda text: ''.join(c for c in unicodedata.normalize(
+        'NFKD', text).casefold() if c.isalnum())
+    records = []
+    hidden_slides = 0
+    document_properties = {}
+    with zipfile.ZipFile(path) as archive:
+        def resolve(owner, relationship):
+            require(relationship.get('TargetMode') != 'External',
+                    'External slide/notes relationship is not self-contained')
+            target = relationship['Target']
+            part = (target.lstrip('/') if target.startswith('/') else
+                    posixpath.normpath(posixpath.join(posixpath.dirname(owner), target)))
+            require(not part.startswith('../') and part in archive.namelist(),
+                    'Presentation relationship target is missing: ' + part)
+            return part
+
+        def relationships(owner):
+            part = posixpath.join(posixpath.dirname(owner), '_rels',
+                                 posixpath.basename(owner) + '.rels')
+            require(part in archive.namelist(), 'Missing presentation relationships: ' + part)
+            return {item.attrib['Id']: item.attrib
+                    for item in ET.fromstring(archive.read(part))}
+
+        owner = 'ppt/presentation.xml'
+        ordered = ET.fromstring(archive.read(owner)).findall('p:sldIdLst/p:sldId', ns)
+        require(bool(ordered), 'Presentation has no ordered slides')
+        if outline:
+            require(len(ordered) == len(outline), 'Deck and M7 slide counts differ')
+        links = relationships(owner)
+        for number, item in enumerate(ordered, 1):
+            part = resolve(owner, links[item.attrib['{' + ns['r'] + '}id']])
+            root = ET.fromstring(archive.read(part))
+            hidden_slides += root.get('show', '1').lower() in ['0', 'false']
+            tree = root.find('p:cSld/p:spTree', ns)
+            require(tree is not None, f'Slide {number}: no shape tree')
+            shape_tags = {'{' + ns['p'] + '}' + t for t in
+                          ['sp', 'pic', 'graphicFrame', 'grpSp', 'cxnSp', 'contentPart']}
+            shapes = [node for node in tree if node.tag in shape_tags]
+            text = [node.text or '' for node in tree.findall('.//a:t', ns)]
+            content = [t for t in text if not re.fullmatch(r'\s*\d+\s*/\s*\d+\s*', t)]
+            require(bool(shapes) and any(t.strip() for t in content),
+                    f'Slide {number}: blank or footer-only content')
+            require(any(re.fullmatch(r'\s*' + str(number) + r'\s*/\s*' +
+                                     str(len(ordered)) + r'\s*', t) for t in text),
+                    f'Slide {number}: footer numbering differs from ordered slide count')
+            if outline:
+                require(normalize(outline[number - 1][1]) in normalize(' '.join(content)),
+                        f'Slide {number}: M7 outline title is missing')
+            note_links = [r for r in relationships(part).values()
+                          if r.get('Type', '').endswith('/notesSlide')]
+            require(len(note_links) == 1, f'Slide {number}: missing/ambiguous notes relationship')
+            note_part = resolve(part, note_links[0])
+            notes_root = ET.fromstring(archive.read(note_part))
+            notes = []
+            for shape in notes_root.findall('.//p:sp', ns):
+                placeholder = shape.find('p:nvSpPr/p:nvPr/p:ph', ns)
+                if placeholder is not None and placeholder.get('type') == 'body':
+                    notes.extend(node.text or '' for node in shape.findall('.//a:t', ns))
+            notes_text = '\n'.join(notes)
+            require(any(c.isalpha() for c in notes_text),
+                    f'Slide {number}: empty speaker-notes body')
+            records.append({'number': number, 'part': part, 'shapes': len(shapes),
+                            'content_characters': len(' '.join(content)),
+                            'notes_characters': len(notes_text)})
+        # Exporter metadata can contradict valid slide/notes parts. Compare its
+        # counts with the actual ordered content; hashes alone cannot catch this.
+        if 'docProps/app.xml' in archive.namelist():
+            properties = ET.fromstring(archive.read('docProps/app.xml'))
+            property_ns = '{http://schemas.openxmlformats.org/officeDocument/2006/extended-properties}'
+            for name, expected in [('Slides', len(records)), ('Notes', len(records)),
+                                   ('HiddenSlides', hidden_slides)]:
+                node = properties.find(property_ns + name)
+                if node is not None:
+                    try:
+                        actual = int(node.text)
+                    except (TypeError, ValueError):
+                        raise ValueError('Presentation metadata ' + name + ' is not an integer')
+                    require(actual == expected,
+                            f'Presentation metadata {name}: {actual} differs from actual {expected}')
+                    document_properties[name] = actual
+    return {'checked': True, 'sha256': sha(path), 'slide_count': len(records),
+            'slides_with_content': len(records), 'slides_with_notes': len(records),
+            'visible_slide_count': len(records) - hidden_slides,
+            'hidden_slide_count': hidden_slides,
+            'document_properties': document_properties,
+            'footers_match_slide_count': True, 'm7_outline_matched': bool(outline),
+            'slides_7_21_22': [r for r in records if r['number'] in [7, 21, 22]],
+            'nonstandard_slide_parts': [r['part'] for r in records
+                                       if not re.fullmatch(r'ppt/slides/slide\d+\.xml', r['part'])],
+            'scope': 'Saved slide/notes content and numbering; not visual-layout or live-defense evidence'}
+
+
+def verify_competition_record(project):
+    """Check the saved public receipt against its candidate, not frozen releases."""
+    root = Path(project) / 'development_diagnostics/cloud_trials_20261201'
+    path = root / 'evidence/team5_evaluation_receipt.json'
+    if not path.is_file():
+        return {'external_acceptance': 'not verified', 'handout_completion_dependency': False}
+    receipt = json.loads(path.read_text())
+    require(receipt['status'] == 'Completed' and receipt['exit_code'] == 0,
+            'Competition evaluation is not completed')
+    for file, key, prefix in [
+        (root / 'evidence/batch_A/model.json', 'local_model_sha256', 'model_sha256_display_prefix'),
+        (root / 'predict.py', 'local_predict_sha256', 'predict_sha256_display_prefix')]:
+        require(file.is_file() and sha(file) == receipt[key], 'Competition candidate changed')
+        require(receipt[key].startswith(receipt[prefix]), 'Service file prefix differs')
+    require(all(np.isfinite(v) for v in receipt['public_metrics'].values()),
+            'Invalid public metrics')
+    result = {'external_acceptance': 'Completed public evaluation documented',
+            'candidate': 'A22; separate from the two preserved project classifiers',
+            'submission_id': receipt['submission_id'],
+            'public_rows': receipt['public_scored_rows'],
+            'input_rows': receipt['input_rows_processed'],
+            'public_metrics': receipt['public_metrics'], 'threshold': receipt['threshold'],
+            'evidence_scope': 'Saved service receipt and matching displayed file-hash prefixes; no row labels',
+            'handout_completion_dependency': False}
+    # Source: the same saved receipt includes the later B29 service observation.
+    # Retain A22's existing fields for callers; report B29 separately, never as
+    # performance of the frozen 339-row project pair or a proven improvement.
+    later = receipt.get('batch_B_public_evaluation')
+    if later:
+        require(later['status'] == 'Completed' and later['exit_code'] == 0,
+                'Later competition evaluation is not completed')
+        for file, key, prefix in [
+            (root / 'evidence/batch_B/model.json', 'local_model_sha256', 'model_sha256_display_prefix'),
+            (root / 'predict.py', 'local_predict_sha256', 'predict_sha256_display_prefix')]:
+            require(file.is_file() and sha(file) == later[key], 'Later competition candidate changed')
+            require(later[key].startswith(later[prefix]), 'Later service file prefix differs')
+        require(all(np.isfinite(v) for v in later['public_metrics'].values()),
+                'Invalid later public metrics')
+        result['additional_public_evaluations'] = [{
+            'candidate': 'B29; separate competition candidate',
+            'submission_id': later['submission_id'],
+            'public_rows': later['public_scored_rows'],
+            'input_rows': later['input_rows_processed'],
+            'public_metrics': later['public_metrics'], 'threshold': later['threshold'],
+            'evidence_scope': later.get('provenance', 'Saved service receipt; no row labels')}]
+    return result
+
+
+def verify_vm_inventory(project):
+    """Require every exported VM file, including raw logs, in local research."""
+    project = Path(project).resolve()
+    root = project / 'development_diagnostics/cloud_trials_20261201/evidence'
+    manifest_path = root / 'vm_research_manifest.json'
+    if not manifest_path.is_file():
+        return {'archive_verified': False}
+    manifest = json.loads(manifest_path.read_text())
+    record = json.loads((root / 'execution_record.json').read_text())
+    for item in manifest['files']:
+        path = (project / record['remote_to_local'][item['path']]).resolve()
+        require(project in path.parents and path.is_file(), 'VM evidence missing or outside project')
+        require(path.stat().st_size == item['bytes'] and sha(path) == item['sha256'],
+                'VM evidence fingerprint differs: ' + item['path'])
+    return {'archive_verified': True, 'files': len(manifest['files']),
+            'configurations': record['executed_configurations'],
+            'fold_fits': record['executed_fold_fits'],
+            'raw_score_records': record['verification']['raw_score_records'],
+            'scope': 'Original two 30-configuration batches and their 41-file export; raw-score metric recomputation is in M5. Later C run is checked separately.'}
+
+
+def verify_parameter_tuning(project):
+    """Verify the later C export without fitting or opening blind observations."""
+    project = Path(project).resolve()
+    root = project / 'development_diagnostics/cloud_trials_20261201/parameter_tuning_C'
+    if not (root / 'transfer_record.json').is_file():
+        return {'archive_verified': False, 'scope': 'No later C transfer record supplied'}
+    transfer = json.loads((root / 'transfer_record.json').read_text())
+    # Source: exact downloaded inventory. Resolve paths before reading them.
+    for name, expected in transfer['files'].items():
+        path = (project / name).resolve()
+        require(root in path.parents and path.is_file(), 'C evidence missing or outside its run folder')
+        require(sha(path) == expected, 'C evidence fingerprint differs: ' + name)
+    receipt = json.loads((root / 'evidence/receipt.json').read_text())
+    require(receipt['state'] == 'COMPLETED', 'C experiment is not completed')
+    require(receipt['training_sha256'] == sha(project / 'Account_CS_data/train.csv'),
+            'C training source differs')
+    return {'archive_verified': True, 'files': len(transfer['files']),
+            'configurations': receipt['configurations'], 'fits': receipt['fits'],
+            'selected_development_candidate': receipt['selected'],
+            'nested_summary': receipt['nested_summary'],
+            'conditional_intervals': receipt['conditional_intervals'],
+            'same_input_export_max_error': receipt['full_train_export_max_error'],
+            'submitted': receipt['submitted'],
+            'vm_last_recorded_state': transfer['vm_last_observed_state'],
+            'scope': 'Saved file integrity and receipt values; M5 recomputes raw-score metrics. Finite search, not exhaustive development or proof that improvement is impossible.'}
+
+
+def run(project=PROJECT, packages=True):
+    """Return engineering evidence, the next evaluation step and documented limits."""
+    project = Path(project).resolve()
+    # Read the existing participant-attested record instead of repeating an
+    # obsolete claim that another collaboration/judgment is still required.
+    joint_path = project / 'revision_20261117/content_revision_20261118/joint_extension_judgment_20261203.json'
+    joint = json.loads(joint_path.read_text()) if joint_path.is_file() else {}
+    joint_confirmed = joint.get('status') == 'JOINT_RECOMMENDATION_CONFIRMED_BY_USER'
+    train = pd.read_csv(project / 'Account_CS_data/train.csv', dtype={'CIK': 'string'})
+    validation = pd.read_csv(project / 'Account_CS_data/validation.csv', dtype={'CIK': 'string'})
+    require(not (set(train.CIK) & set(validation.CIK)), 'Company overlap across splits')
+    require(not (set(train.observation_id) & set(validation.observation_id)),
+            'Observation IDs overlap across splits')
+    for frame in [train, validation]:
+        require(not frame.duplicated(['CIK', 'fiscal_year']).any(), 'Duplicate firm-years')
+        require(frame.observation_id.is_unique, 'Duplicate observation IDs')
+    evidence = {'scope': 'Engineering verification of saved work; no model fitting',
+                'train_rows': len(train), 'validation_rows': len(validation),
+                'firm_overlap': 0, 'validation_metrics': verify_validation(project),
+                'releases': {name: verify_release(project, release, submission)
+                             for name, release, submission in RELEASES},
+                'reporting_release_policy': json.loads((project / 'continuation_config.json').read_text()).get('reporting_release_policy', {}),
+                'blind_inputs_or_outcomes_opened': False,
+                'milestones_all_complete': False,
+                'next_evaluation_step': 'After genuine outcome reveal: M6B evaluates preserved predictions without fitting',
+                'joint_extension_recommendation': {
+                    'participant_confirmed': joint_confirmed,
+                    'confirmation_date': joint.get('confirmation_date'),
+                    'recommendation': joint.get('recommendation'),
+                    'scope': 'Existing team recommendation; no additional collaboration event is imposed'},
+                'presentation': verify_presentation(project, required=packages),
+                'competition_status': verify_competition_record(project),
+                'vm_research': verify_vm_inventory(project),
+                'parameter_tuning_C': verify_parameter_tuning(project),
+                'documented_limits_and_team_tasks': [
+                               'Original release designated primary reporting comparison; capacity revision remains secondary sensitivity',
+                               ('Full extension benchmark/metric reading; joint recommendation already participant-confirmed'
+                                if joint_confirmed else 'Full extension benchmark/metric reading; joint recommendation not found in this copy'),
+                               'Unresolved source definitions and historical availability',
+                               'Substantive joint defense; preparation is not the event']}
+    if packages:
+        evidence['packages'] = check_packages(project)
+    return evidence
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--project', type=Path, default=PROJECT)
+    parser.add_argument('--skip-packages', action='store_true',
+                        help='Check saved research evidence before rebuilding export archives')
+    args = parser.parse_args()
+    print(json.dumps(run(args.project, packages=not args.skip_packages), indent=2))

@@ -1,0 +1,55 @@
+{
+  "paper": {
+    "title": "Financial Statement Fraud Detection via Large Language Models",
+    "authors": [
+      "Zehra Erva Ergun",
+      "Emre Sefer"
+    ],
+    "doi": "10.1002/isaf.70021",
+    "journal": "Intelligent Systems in Accounting, Finance and Management",
+    "volume": "32",
+    "issue": "4",
+    "article": "e70021",
+    "year": 2025
+  },
+  "handout": "reference/CS_Accounting_Project_Handoutv2.pdf, shared extension reading, section 7.3",
+  "numerical_benchmark_tables_verified": false,
+  "routes_checked": [
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/isaf.70021",
+      "result": "Redirects to abstract without authenticated access."
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/epdf/10.1002/isaf.70021",
+      "result": "Publisher access-denial page with institutional access and purchase options. Purchase not authorized or attempted."
+    },
+    {
+      "url": "https://www.researchgate.net/publication/398136584_Financial_Statement_Fraud_Detection_via_Large_Language_Models",
+      "result": "Publisher preview only; identifies full article as 19 pages, no accessible numerical tables."
+    },
+    {
+      "url": "https://ozu-mlfinbio-lab.github.io/publications.html",
+      "result": "Lists exact paper and authors, no full-paper link."
+    },
+    {
+      "url": "https://seferlab.github.io/pubs.html",
+      "result": "Older publication list, no matching manuscript."
+    },
+    {
+      "url": "https://github.com/seferlab",
+      "result": "Repository search for author-owned fraud project returned no matches. Exact-title GitHub repository search also returned none."
+    },
+    {
+      "url": "https://eresearch.ozyegin.edu.tr/",
+      "result": "Institutional repository rejected the request."
+    },
+    {
+      "url": "https://www.mendeley.com/catalogue/fa9170d8-c2f1-3dc8-a939-8fbbc07438a0/",
+      "result": "Catalogue labels Open Access, but accessible content is abstract and metadata. This label does not establish that full-text tables were obtained."
+    }
+  ],
+  "next_step": "Publisher institutional login resolves to PLU ePass. User authentication required; subscription entitlement still unverified.",
+  "claim_policy": "Do not import benchmark numbers from secondary summaries, similarly titled papers, or search snippets. Verify each value directly against original table, metric, split and comparison arm.",
+  "reports_modified_in_this_search": false,
+  "frozen_models_or_predictions_modified": false
+}

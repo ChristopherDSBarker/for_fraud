@@ -1,0 +1,3 @@
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.prefix, expected /home/christopher_barker/cs330-project/.venv, got /home/christopher_barker/cs330-project/cloud_trials_20261201/../.venv
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /home/christopher_barker/cs330-project/.venv, got /home/christopher_barker/cs330-project/cloud_trials_20261201/../.venv
+../.venv/bin/python: can't open file '/home/christopher_barker/cs330-project/cloud_trials_20261201/run_trials.py': [Errno 2] No such file or directory

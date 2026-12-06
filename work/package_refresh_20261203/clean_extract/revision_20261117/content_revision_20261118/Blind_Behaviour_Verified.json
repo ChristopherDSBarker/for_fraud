@@ -1,0 +1,12 @@
+{
+  "rows": 339,
+  "pearson_score_correlation": 0.4080504688395318,
+  "decision_agreement": 0.9026548672566371,
+  "logistic_alerts": 16,
+  "forest_alerts": 27,
+  "both_alert": 5,
+  "logistic_only": 11,
+  "forest_only": 22,
+  "neither_alert": 301,
+  "source": "Preserved capacity-revision predictions; no outcome labels used"
+}

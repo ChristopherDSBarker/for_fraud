@@ -1,0 +1,176 @@
+{
+  "status": "PRE_REVEAL_REVISION_VERIFIED",
+  "errors": [],
+  "prediction_rows": 339,
+  "labels_read": false,
+  "external_submission_evidenced": false,
+  "prior_blind_scores_disclosed": true,
+  "prior_models_preserved": true,
+  "full_project_complete": false,
+  "blind_performance_known": false,
+  "criteria_count": 72,
+  "outstanding": [
+    {
+      "course": "Accounting",
+      "requirement": "Shared Ergun Sefer extension",
+      "status": "PARTIAL",
+      "remaining": "Full-paper metric/benchmark verification and actual joint judgment not present"
+    },
+    {
+      "course": "Accounting",
+      "requirement": "Affected firm-year and inclusion exclusion rules",
+      "status": "PARTIAL",
+      "remaining": "Detailed faculty rules remain unspecified"
+    },
+    {
+      "course": "Accounting",
+      "requirement": "Connect candidate variables to literature and accounting concepts",
+      "status": "PARTIAL",
+      "remaining": "Broad construct mapping exists; not every field has verified exact paper membership"
+    },
+    {
+      "course": "Accounting",
+      "requirement": "Justify Keep Drop Transform using dataset and dictionary",
+      "status": "PARTIAL",
+      "remaining": "Source/value discrepancies remain unresolved"
+    },
+    {
+      "course": "Accounting",
+      "requirement": "Expected relationship of retained variables",
+      "status": "PARTIAL",
+      "remaining": "Some supplied definitions prevent a defensible fixed direction"
+    },
+    {
+      "course": "Accounting",
+      "requirement": "Justify lags changes trends or multi-year variables",
+      "status": "PARTIAL",
+      "remaining": "Actual historical availability unverified"
+    },
+    {
+      "course": "Accounting",
+      "requirement": "Recommend and document final feature set",
+      "status": "PARTIAL",
+      "remaining": "No claim all formula/source questions resolved"
+    },
+    {
+      "course": "Accounting",
+      "requirement": "Explain training validation blind process and future-information exclusion",
+      "status": "PARTIAL",
+      "remaining": "PIT verification and genuine label reveal incomplete"
+    },
+    {
+      "course": "Accounting",
+      "requirement": "Correct TP FP FN TN interpretation",
+      "status": "PARTIAL",
+      "remaining": "No genuine blind classifications"
+    },
+    {
+      "course": "Accounting",
+      "requirement": "Accounting interpretation of blind TP and TN",
+      "status": "NOT_DONE",
+      "remaining": "Real cases and source-backed interpretation"
+    },
+    {
+      "course": "Accounting",
+      "requirement": "Accounting interpretation of blind FP and FN",
+      "status": "NOT_DONE",
+      "remaining": "Real cases and source-backed interpretation"
+    },
+    {
+      "course": "Accounting",
+      "requirement": "Feature-level blind interpretation and legitimate alternatives",
+      "status": "NOT_DONE",
+      "remaining": "Real case evidence"
+    },
+    {
+      "course": "Accounting",
+      "requirement": "Correct validation and blind results",
+      "status": "PARTIAL",
+      "remaining": "Genuine blind metrics unavailable"
+    },
+    {
+      "course": "Accounting",
+      "requirement": "Integrate ML and accounting interpretation",
+      "status": "PARTIAL",
+      "remaining": "Real blind case interpretation pending"
+    },
+    {
+      "course": "Accounting",
+      "requirement": "Substantive speaking role and Q and A readiness",
+      "status": "NOT_INDEPENDENTLY_OBSERVED",
+      "remaining": "Actual final defense not established"
+    },
+    {
+      "course": "CS330",
+      "requirement": "Correct validation and blind results",
+      "status": "PARTIAL",
+      "remaining": "Genuine blind metrics unavailable"
+    },
+    {
+      "course": "CS330",
+      "requirement": "Integrate ML and accounting interpretation",
+      "status": "PARTIAL",
+      "remaining": "Real blind case interpretation pending"
+    },
+    {
+      "course": "CS330",
+      "requirement": "Substantive speaking role and Q and A readiness",
+      "status": "NOT_INDEPENDENTLY_OBSERVED",
+      "remaining": "Actual final defense not established"
+    },
+    {
+      "course": "CS330",
+      "requirement": "Implement affected-year and inclusion exclusion rules",
+      "status": "PARTIAL",
+      "remaining": "Independent faculty rule verification unavailable"
+    },
+    {
+      "course": "CS330",
+      "requirement": "Verify label construction without leakage",
+      "status": "PARTIAL",
+      "remaining": "No case-year reconstruction or historical discovery dates"
+    },
+    {
+      "course": "CS330",
+      "requirement": "Final model inputs and rationale",
+      "status": "PARTIAL",
+      "remaining": "Source-definition conflicts remain"
+    },
+    {
+      "course": "CS330",
+      "requirement": "Preprocessing imbalance PIT and leakage prevention",
+      "status": "PARTIAL",
+      "remaining": "Source availability not verified"
+    },
+    {
+      "course": "CS330",
+      "requirement": "Precision recall F1 AUROC and justified metrics",
+      "status": "NOT_DONE",
+      "remaining": "Actual reveal metrics"
+    },
+    {
+      "course": "CS330",
+      "requirement": "Confusion counts and practical meaning",
+      "status": "PARTIAL",
+      "remaining": "Genuine labels"
+    },
+    {
+      "course": "CS330",
+      "requirement": "Controlled blind model comparison",
+      "status": "NOT_DONE",
+      "remaining": "Same-row real performance comparison"
+    },
+    {
+      "course": "CS330",
+      "requirement": "Accounting case-level FP FN analysis",
+      "status": "NOT_DONE",
+      "remaining": "Actual blind errors and accounting evidence"
+    },
+    {
+      "course": "CS330",
+      "requirement": "Blind limitations and generalization judgment",
+      "status": "PARTIAL",
+      "remaining": "Observed blind outcomes still unavailable"
+    }
+  ]
+}

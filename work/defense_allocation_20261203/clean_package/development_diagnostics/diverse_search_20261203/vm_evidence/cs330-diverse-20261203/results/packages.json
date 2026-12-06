@@ -1,0 +1,32 @@
+[
+  {
+    "recipe": "rank_trees",
+    "path": "Candidate_rank_trees.zip",
+    "sha256": "534ab5f343116fef7477135ecd40ac9dcffd7a6b5cbd6d7f069da7b40c62f03c",
+    "parity_max_abs_difference": 1.1102230246251565e-16,
+    "interface_probe_rows": 80,
+    "interface_seconds": 0.14531089900015104,
+    "training_rows": 1586,
+    "status": "Prepared locally, not submitted; evidence gate not established for this individual package"
+  },
+  {
+    "recipe": "rank_three",
+    "path": "Candidate_rank_three.zip",
+    "sha256": "890d0ceb87598ea90c0f2a7a38310977097e024d4834dfec001400212b5a91cd",
+    "parity_max_abs_difference": 1.1102230246251565e-16,
+    "interface_probe_rows": 80,
+    "interface_seconds": 0.1003866650000873,
+    "training_rows": 1586,
+    "status": "Prepared locally, not submitted; evidence gate not established for this individual package"
+  },
+  {
+    "recipe": "P5_10",
+    "path": "Candidate_P5_10.zip",
+    "sha256": "7561576ac6cfb441c89521fe8aa5631f9299cd2f4fb7a1403c64d2d9881af456",
+    "parity_max_abs_difference": 0.0,
+    "interface_probe_rows": 80,
+    "interface_seconds": 0.10966109799983315,
+    "training_rows": 1586,
+    "status": "Prepared locally, not submitted; evidence gate not established for this individual package"
+  }
+]

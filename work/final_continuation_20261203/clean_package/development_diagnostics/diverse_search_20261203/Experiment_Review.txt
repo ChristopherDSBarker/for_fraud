@@ -1,0 +1,116 @@
+Competition-only diversified-model experiment — December 3, 2026
+
+Purpose and status
+This finite experiment seeks development evidence for stronger ranking models.
+It does not claim an attainable AP ceiling or guarantee a future public/private
+score. The existing best public score remains P5_10 at 0.3515. The VM run is complete, its archive is downloaded and independently verified,
+and Google Cloud visibly confirmed the instance Stopped. No candidate established
+a reliable improvement over the matched P5_10 baseline. The existing deployed
+model remains the reference; the new packages are exploratory refits.
+
+What changed from the earlier 150-trial run
+The population expands from 1,309 training rows / 324 positives to the combined
+supplied train+validation population of 1,586 rows / 400 positives / 1,028 firms.
+The validation set has already been examined extensively; it is not described as
+an untouched test set. The pool contains 12 fixed configurations and six fixed
+blends. It includes HGB, random forest, extra trees, logistic regression, RBF SVM,
+expanded supplied accounting ratios, industry/year references and five whole-firm
+bootstrap HGB fits. Every preprocessing reference is learned within the fitting
+partition. All years of a company remain together in both outer and inner folds.
+
+How selection and evaluation differ
+Two outer repeats of five company-grouped folds evaluate the fixed selection
+procedure. Within each outer fitting sample, three grouped inner folds choose a
+recipe by pooled AP. The outer test companies do not choose that recipe. A
+separate full-population five-fold grouped selection determines the final recipe
+for refitting. Individual outer-arm comparisons are descriptive and do not alter
+this committed pool or final selector. The main comparison is the nested selector
+versus a same-fold P5_10 refit, not versus a public score on different rows.
+
+Rank-blend inference and diversity
+Rank blends use a saved empirical CDF of fitting-sample component scores. They
+never rank the scored batch against itself, so a row can be scored independently.
+These rank scores are not claimed to be calibrated probabilities. Pure HGB seed
+changes are measured rather than assumed useful. Whole-company bootstrap samples
+supply genuine sample variation for the bagged arm.
+
+Corrections to the pasted strategy
+B29 already uses histogram gradient boosting; it is not the frozen forest. Its
+added turnover, margin and missing-count fields differ from P5_10's revenue,
+leverage and gross-margin change. The five recent P5 candidates share their seven
+fields and quantile representation; their selected settings differ. A validation
+bootstrap standard error cannot establish statistical equivalence between two
+teams on hidden public rows, especially without the other team's row scores.
+Literature AUROC values cannot be converted into a justified AP ceiling for this
+sample. More seeds do not automatically create different HGB fits, and adding
+training data or ensembling cannot guarantee a gain. The public point-score gap
+reported by the user is 0.3633 minus 0.3515 = 0.0118; its paired uncertainty is not
+available.
+
+Cost and preservation boundaries
+The console displayed US$48.47 in available education credits before startup.
+The existing e2-standard-4 VM has a verified one-hour maximum duration with Stop
+as its termination action. An additional guest shutdown was scheduled for
+2026-12-03 21:45:21 UTC. The search launched at 21:09:02 UTC with a 1,200-second
+job budget and a 1,260-second process timeout. The plan reserves ample credit
+headroom rather than spending the balance. Actual billed amounts may lag usage.
+All 65 pre-existing protected file hashes matched before launch. The project
+models, operating cutoffs, pre-reveal predictions, source data and read-only
+collaboration evidence are preserved. Hidden features and outcomes are not opened.
+
+Verified results and interpretation
+The declared nested selector achieved mean pooled outer AP 0.328995, versus
+0.408854 for P5_10 refitted on the same grouped partitions. The difference was
+-0.079858, with a 3,000-draw whole-company paired interval [-0.117275, -0.041302].
+The declared improvement gate failed. The final full-population inner selection
+chose rank_trees; that choice is not evidence that it beats P5_10 on unseen rows.
+
+The strongest fixed arm in the outer results was prob_bag, an equal-weight score
+average of P5_10 and five whole-company bootstrap HGB fits. Its AP was 0.417742,
+a descriptive gain of 0.008888 over P5_10. A post-hoc paired interval was
+[-0.001321, 0.018019], which includes zero even before adjustment for inspecting
+multiple recipes. This is a promising exploratory result, not an adopted gain.
+The larger population, grouped split design and model refitting differ from the
+earlier train-only experiments; these AP values cannot be compared directly with
+the earlier pooled OOF or hidden public leaderboard scores.
+
+The selector mixed probability and empirical-rank score scales across folds.
+Pooled AP compares rows across those folds, making that selection procedure
+sensitive to between-fold scale differences. A post-hoc within-fold diagnostic
+reduced the gap: mean fold AP was 0.403060 for the selector and 0.417154 for P5_10.
+Thus the scale issue affects interpretation but does not establish improvement.
+The committed primary result remains unchanged. Any future scale-consistent
+selector needs a new documented evaluation; this run is not retroactively tuned.
+Changing only the HGB random seed produced identical scores in the measured seed
+diagnostic (maximum absolute difference 0.0), so seed averaging alone supplied no
+diversity in that check.
+
+Local evidence and reusable deliverables
+CS330_Diverse_Results_20261203.tar.gz is the complete downloaded archive; SHA-256
+is ebb60de0133b0ffb7eb351e920e933c89400fc032efa60e62e1f00fc27189d7a.
+The same archive remains in Downloads. Extracted evidence is under
+vm_evidence/cs330-diverse-20261203/. Its results/summary.csv contains all 18
+fixed-recipe metrics; result.json preserves the primary result, oof_scores.npz
+preserves row scores, and protocol.json records the design. outer_fold_membership.csv
+is a deterministic reconstruction made on the VM in the original run environment,
+not a fit-time membership log; membership_provenance.json states that distinction.
+
+The results folder contains Candidate_rank_trees.zip, Candidate_rank_three.zip,
+and Candidate_P5_10.zip. Each contains the portable scorer and JSON model fitted
+on all 1,586 development rows. Candidate_P5_10 is a new combined-data refit, not
+the previously submitted artifact. No prob_bag final-fit package was produced;
+its saved OOF scores remain available for analysis. Do not confuse an exploratory
+package with an approved replacement. verification_receipt.json records the
+independent local checks; posthoc_diagnostic.json records the additional analysis.
+
+Verification and costs
+Four synthetic tests and the 12-family dry run passed both locally and on the VM.
+The downloaded archive matched its VM hash and all archived file hashes passed.
+Local verification recomputed all 18 AP/AUROC/full-selection results, checked 10
+outer folds and 35 inner/full fold records, reproduced the primary interval, and
+tested all three portable packages on 1,586 rows plus single-row batch invariance.
+All 65 protected-file hashes remain unchanged. No blind inputs or outcomes were
+read. The search took 685.76 seconds. The VM was stopped after download; its
+one-hour Stop backstop remains configured. The pre-run credit display was $48.47;
+the conservative session allowance was $1. Actual billing is delayed and has not
+been reconciled, so no exact charge or updated credit balance is asserted.

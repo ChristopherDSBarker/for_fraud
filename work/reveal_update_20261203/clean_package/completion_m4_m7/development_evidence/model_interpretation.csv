@@ -1,0 +1,17 @@
+model,feature,method,effect,variability,limitation
+model1,accounts_receivable,validation permutation AP decrease,0.07854050900894038,0.02420164069616247,Descriptive and correlation-sensitive; not causal or a selection rule
+model1,asset_growth,validation permutation AP decrease,0.05680504125481532,0.023103590003518124,Descriptive and correlation-sensitive; not causal or a selection rule
+model1,roa,validation permutation AP decrease,-0.02451622977044665,0.012700489923289777,Descriptive and correlation-sensitive; not causal or a selection rule
+model1,accruals,validation permutation AP decrease,-0.01678134538962798,0.007318100384473947,Descriptive and correlation-sensitive; not causal or a selection rule
+model1,accounts_receivable,coefficient per scaled input unit,0.08454140740540382,,Conditional association after clipping/imputation/scaling; not a raw-unit effect
+model1,asset_growth,coefficient per scaled input unit,0.11707004255532152,,Conditional association after clipping/imputation/scaling; not a raw-unit effect
+model1,roa,coefficient per scaled input unit,-0.06857735657076082,,Conditional association after clipping/imputation/scaling; not a raw-unit effect
+model1,accruals,coefficient per scaled input unit,-0.014082658557869412,,Conditional association after clipping/imputation/scaling; not a raw-unit effect
+model1,missingindicator_accounts_receivable,coefficient per scaled input unit,-0.10367284038017364,,Conditional association after clipping/imputation/scaling; not a raw-unit effect
+model1,missingindicator_asset_growth,coefficient per scaled input unit,0.021155925761544445,,Conditional association after clipping/imputation/scaling; not a raw-unit effect
+model1,missingindicator_roa,coefficient per scaled input unit,-0.025369380087420526,,Conditional association after clipping/imputation/scaling; not a raw-unit effect
+model1,missingindicator_accruals,coefficient per scaled input unit,-0.04240242981639727,,Conditional association after clipping/imputation/scaling; not a raw-unit effect
+model2,accounts_receivable,validation permutation AP decrease,0.11359094118079423,0.023348598706389338,Descriptive and correlation-sensitive; not causal or a selection rule
+model2,asset_growth,validation permutation AP decrease,0.11638566399409567,0.013089846273092126,Descriptive and correlation-sensitive; not causal or a selection rule
+model2,roa,validation permutation AP decrease,0.009249310295795943,0.01671704431939169,Descriptive and correlation-sensitive; not causal or a selection rule
+model2,accruals,validation permutation AP decrease,0.032398081660616904,0.014575483054601568,Descriptive and correlation-sensitive; not causal or a selection rule

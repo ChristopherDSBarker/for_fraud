@@ -1,0 +1,102 @@
+[
+  {
+    "repeat": 1,
+    "outer_fold": 1,
+    "selected_recipe": "P5_10",
+    "inner_pooled_ap": 0.4346843227405146,
+    "outer_score_rows": 313,
+    "outer_groups": 206,
+    "fit_score_group_overlap": 0,
+    "parity_max_abs_difference": 6.000755448098971e-14
+  },
+  {
+    "repeat": 1,
+    "outer_fold": 2,
+    "selected_recipe": "P5_10",
+    "inner_pooled_ap": 0.39202899935051,
+    "outer_score_rows": 329,
+    "outer_groups": 205,
+    "fit_score_group_overlap": 0,
+    "parity_max_abs_difference": 5.667688540711424e-14
+  },
+  {
+    "repeat": 1,
+    "outer_fold": 3,
+    "selected_recipe": "B29",
+    "inner_pooled_ap": 0.37616168640180403,
+    "outer_score_rows": 318,
+    "outer_groups": 205,
+    "fit_score_group_overlap": 0,
+    "parity_max_abs_difference": 6.000755448098971e-14
+  },
+  {
+    "repeat": 1,
+    "outer_fold": 4,
+    "selected_recipe": "rank_trees",
+    "inner_pooled_ap": 0.3868725008421003,
+    "outer_score_rows": 306,
+    "outer_groups": 206,
+    "fit_score_group_overlap": 0,
+    "parity_max_abs_difference": 6.428191312579656e-14
+  },
+  {
+    "repeat": 1,
+    "outer_fold": 5,
+    "selected_recipe": "B29",
+    "inner_pooled_ap": 0.37900789139798724,
+    "outer_score_rows": 320,
+    "outer_groups": 206,
+    "fit_score_group_overlap": 0,
+    "parity_max_abs_difference": 5.490052856771399e-14
+  },
+  {
+    "repeat": 2,
+    "outer_fold": 1,
+    "selected_recipe": "rank_diverse",
+    "inner_pooled_ap": 0.44725946923428184,
+    "outer_score_rows": 315,
+    "outer_groups": 206,
+    "fit_score_group_overlap": 0,
+    "parity_max_abs_difference": 4.829470157119431e-14
+  },
+  {
+    "repeat": 2,
+    "outer_fold": 2,
+    "selected_recipe": "P5_10",
+    "inner_pooled_ap": 0.3861553264781646,
+    "outer_score_rows": 315,
+    "outer_groups": 206,
+    "fit_score_group_overlap": 0,
+    "parity_max_abs_difference": 5.795364188543317e-14
+  },
+  {
+    "repeat": 2,
+    "outer_fold": 3,
+    "selected_recipe": "rank_trees",
+    "inner_pooled_ap": 0.4093108621343897,
+    "outer_score_rows": 312,
+    "outer_groups": 205,
+    "fit_score_group_overlap": 0,
+    "parity_max_abs_difference": 5.3790305543088834e-14
+  },
+  {
+    "repeat": 2,
+    "outer_fold": 4,
+    "selected_recipe": "P5_10",
+    "inner_pooled_ap": 0.3455878603892783,
+    "outer_score_rows": 305,
+    "outer_groups": 206,
+    "fit_score_group_overlap": 0,
+    "parity_max_abs_difference": 5.1181281435219717e-14
+  },
+  {
+    "repeat": 2,
+    "outer_fold": 5,
+    "selected_recipe": "prob_diverse",
+    "inner_pooled_ap": 0.4210839270715636,
+    "outer_score_rows": 339,
+    "outer_groups": 205,
+    "fit_score_group_overlap": 0,
+    "parity_max_abs_difference": 5.132005931329786e-14
+  }
+]

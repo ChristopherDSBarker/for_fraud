@@ -1,0 +1,12 @@
+PARITY P5_10 0.0
+PARITY B29 0.0
+PARITY forest_four 1.1102230246251565e-16
+PARITY logistic_four 0.0
+PARITY extra_expanded 1.1102230246251565e-16
+PARITY forest_expanded 1.1102230246251565e-16
+PARITY logistic_expanded 0.0
+PARITY hgb_expanded_quantile 0.0
+PARITY hgb_expanded_raw 0.0
+PARITY hgb_industry_year 0.0
+PARITY svm_expanded 5.6066262743570405e-15
+PARITY hgb_company_bag 0.0

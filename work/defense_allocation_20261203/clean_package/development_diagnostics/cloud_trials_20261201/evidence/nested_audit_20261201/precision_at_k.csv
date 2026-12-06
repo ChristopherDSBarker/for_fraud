@@ -1,0 +1,13 @@
+arm,k,precision
+nested_rank_ensemble,5,0.6
+nested_rank_ensemble,10,0.7
+nested_rank_ensemble,25,0.4
+nested_rank_ensemble,50,0.44
+nested_winner,5,0.2
+nested_winner,10,0.5
+nested_winner,25,0.48
+nested_winner,50,0.42
+reference_forest,5,0.4
+reference_forest,10,0.3
+reference_forest,25,0.56
+reference_forest,50,0.56

@@ -1,0 +1,352 @@
+[
+  {
+    "stage": "outer1_1_inner",
+    "fold": 1,
+    "fit_rows": 863,
+    "score_rows": 410,
+    "fit_groups": 548,
+    "score_groups": 274,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 3.8469227803261674e-14
+  },
+  {
+    "stage": "outer1_1_inner",
+    "fold": 2,
+    "fit_rows": 836,
+    "score_rows": 437,
+    "fit_groups": 548,
+    "score_groups": 274,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 3.2529534621517087e-14
+  },
+  {
+    "stage": "outer1_1_inner",
+    "fold": 3,
+    "fit_rows": 847,
+    "score_rows": 426,
+    "fit_groups": 548,
+    "score_groups": 274,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 3.9968028886505635e-14
+  },
+  {
+    "stage": "outer1_2_inner",
+    "fold": 1,
+    "fit_rows": 859,
+    "score_rows": 398,
+    "fit_groups": 548,
+    "score_groups": 275,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 3.47499806707674e-14
+  },
+  {
+    "stage": "outer1_2_inner",
+    "fold": 2,
+    "fit_rows": 817,
+    "score_rows": 440,
+    "fit_groups": 549,
+    "score_groups": 274,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 2.603472992745992e-14
+  },
+  {
+    "stage": "outer1_2_inner",
+    "fold": 3,
+    "fit_rows": 838,
+    "score_rows": 419,
+    "fit_groups": 549,
+    "score_groups": 274,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 2.914335439641036e-14
+  },
+  {
+    "stage": "outer1_3_inner",
+    "fold": 1,
+    "fit_rows": 855,
+    "score_rows": 413,
+    "fit_groups": 548,
+    "score_groups": 275,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 3.980149543281186e-14
+  },
+  {
+    "stage": "outer1_3_inner",
+    "fold": 2,
+    "fit_rows": 824,
+    "score_rows": 444,
+    "fit_groups": 549,
+    "score_groups": 274,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 3.319566843629218e-14
+  },
+  {
+    "stage": "outer1_3_inner",
+    "fold": 3,
+    "fit_rows": 857,
+    "score_rows": 411,
+    "fit_groups": 549,
+    "score_groups": 274,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 4.057865155004947e-14
+  },
+  {
+    "stage": "outer1_4_inner",
+    "fold": 1,
+    "fit_rows": 829,
+    "score_rows": 451,
+    "fit_groups": 548,
+    "score_groups": 274,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 2.7977620220553945e-14
+  },
+  {
+    "stage": "outer1_4_inner",
+    "fold": 2,
+    "fit_rows": 848,
+    "score_rows": 432,
+    "fit_groups": 547,
+    "score_groups": 275,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 3.091971123581061e-14
+  },
+  {
+    "stage": "outer1_4_inner",
+    "fold": 3,
+    "fit_rows": 883,
+    "score_rows": 397,
+    "fit_groups": 549,
+    "score_groups": 273,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 3.952393967665557e-14
+  },
+  {
+    "stage": "outer1_5_inner",
+    "fold": 1,
+    "fit_rows": 849,
+    "score_rows": 417,
+    "fit_groups": 549,
+    "score_groups": 273,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 3.36952687973735e-14
+  },
+  {
+    "stage": "outer1_5_inner",
+    "fold": 2,
+    "fit_rows": 845,
+    "score_rows": 421,
+    "fit_groups": 548,
+    "score_groups": 274,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 3.658184866139891e-14
+  },
+  {
+    "stage": "outer1_5_inner",
+    "fold": 3,
+    "fit_rows": 838,
+    "score_rows": 428,
+    "fit_groups": 547,
+    "score_groups": 275,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 2.5202062658991053e-14
+  },
+  {
+    "stage": "outer2_1_inner",
+    "fold": 1,
+    "fit_rows": 852,
+    "score_rows": 419,
+    "fit_groups": 547,
+    "score_groups": 275,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 4.007905118896815e-14
+  },
+  {
+    "stage": "outer2_1_inner",
+    "fold": 2,
+    "fit_rows": 874,
+    "score_rows": 397,
+    "fit_groups": 548,
+    "score_groups": 274,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 4.1244785364824565e-14
+  },
+  {
+    "stage": "outer2_1_inner",
+    "fold": 3,
+    "fit_rows": 816,
+    "score_rows": 455,
+    "fit_groups": 549,
+    "score_groups": 273,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 2.808864252301646e-14
+  },
+  {
+    "stage": "outer2_2_inner",
+    "fold": 1,
+    "fit_rows": 841,
+    "score_rows": 430,
+    "fit_groups": 549,
+    "score_groups": 273,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 2.8255175976710234e-14
+  },
+  {
+    "stage": "outer2_2_inner",
+    "fold": 2,
+    "fit_rows": 827,
+    "score_rows": 444,
+    "fit_groups": 548,
+    "score_groups": 274,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 3.347322419244847e-14
+  },
+  {
+    "stage": "outer2_2_inner",
+    "fold": 3,
+    "fit_rows": 874,
+    "score_rows": 397,
+    "fit_groups": 547,
+    "score_groups": 275,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 3.447242491461111e-14
+  },
+  {
+    "stage": "outer2_3_inner",
+    "fold": 1,
+    "fit_rows": 864,
+    "score_rows": 410,
+    "fit_groups": 550,
+    "score_groups": 273,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 3.480549182199866e-14
+  },
+  {
+    "stage": "outer2_3_inner",
+    "fold": 2,
+    "fit_rows": 853,
+    "score_rows": 421,
+    "fit_groups": 548,
+    "score_groups": 275,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 4.2799097599299785e-14
+  },
+  {
+    "stage": "outer2_3_inner",
+    "fold": 3,
+    "fit_rows": 831,
+    "score_rows": 443,
+    "fit_groups": 548,
+    "score_groups": 275,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 2.6256774532384952e-14
+  },
+  {
+    "stage": "outer2_4_inner",
+    "fold": 1,
+    "fit_rows": 849,
+    "score_rows": 432,
+    "fit_groups": 548,
+    "score_groups": 274,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 3.5638159090467525e-14
+  },
+  {
+    "stage": "outer2_4_inner",
+    "fold": 2,
+    "fit_rows": 841,
+    "score_rows": 440,
+    "fit_groups": 548,
+    "score_groups": 274,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 2.653433028854124e-14
+  },
+  {
+    "stage": "outer2_4_inner",
+    "fold": 3,
+    "fit_rows": 872,
+    "score_rows": 409,
+    "fit_groups": 548,
+    "score_groups": 274,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 3.3861802251067274e-14
+  },
+  {
+    "stage": "outer2_5_inner",
+    "fold": 1,
+    "fit_rows": 836,
+    "score_rows": 411,
+    "fit_groups": 549,
+    "score_groups": 274,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 3.22519788653608e-14
+  },
+  {
+    "stage": "outer2_5_inner",
+    "fold": 2,
+    "fit_rows": 832,
+    "score_rows": 415,
+    "fit_groups": 549,
+    "score_groups": 274,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 3.302913498259841e-14
+  },
+  {
+    "stage": "outer2_5_inner",
+    "fold": 3,
+    "fit_rows": 826,
+    "score_rows": 421,
+    "fit_groups": 548,
+    "score_groups": 275,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 2.90878432451791e-14
+  },
+  {
+    "stage": "full_selection",
+    "fold": 1,
+    "fit_rows": 1267,
+    "score_rows": 319,
+    "fit_groups": 823,
+    "score_groups": 205,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 5.945244296867713e-14
+  },
+  {
+    "stage": "full_selection",
+    "fold": 2,
+    "fit_rows": 1275,
+    "score_rows": 311,
+    "fit_groups": 823,
+    "score_groups": 205,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 5.878630915390204e-14
+  },
+  {
+    "stage": "full_selection",
+    "fold": 3,
+    "fit_rows": 1270,
+    "score_rows": 316,
+    "fit_groups": 823,
+    "score_groups": 205,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 6.09512440519211e-14
+  },
+  {
+    "stage": "full_selection",
+    "fold": 4,
+    "fit_rows": 1273,
+    "score_rows": 313,
+    "fit_groups": 821,
+    "score_groups": 207,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 6.139533326177116e-14
+  },
+  {
+    "stage": "full_selection",
+    "fold": 5,
+    "fit_rows": 1259,
+    "score_rows": 327,
+    "fit_groups": 822,
+    "score_groups": 206,
+    "group_overlap": 0,
+    "parity_max_abs_difference": 6.361577931102147e-14
+  }
+]

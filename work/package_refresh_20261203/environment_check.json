@@ -1,0 +1,56 @@
+{
+  "executable": "/Library/Developer/CommandLineTools/usr/bin/python3",
+  "python": "3.9.6",
+  "scope": "Local frozen-artifact environment; not server compatibility",
+  "packages": [
+    {
+      "package": "numpy",
+      "expected": "1.26.4",
+      "actual": "1.26.4",
+      "matches": true
+    },
+    {
+      "package": "pandas",
+      "expected": "2.3.3",
+      "actual": "2.3.3",
+      "matches": true
+    },
+    {
+      "package": "scipy",
+      "expected": "1.13.1",
+      "actual": "1.13.1",
+      "matches": true
+    },
+    {
+      "package": "scikit-learn",
+      "expected": "1.6.1",
+      "actual": "1.6.1",
+      "matches": true
+    },
+    {
+      "package": "joblib",
+      "expected": "1.5.3",
+      "actual": "1.5.3",
+      "matches": true
+    },
+    {
+      "package": "threadpoolctl",
+      "expected": "3.6.0",
+      "actual": "3.6.0",
+      "matches": true
+    },
+    {
+      "package": "nbformat",
+      "expected": "5.10.4",
+      "actual": "5.10.4",
+      "matches": true
+    },
+    {
+      "package": "ipython",
+      "expected": "8.18.1",
+      "actual": "8.18.1",
+      "matches": true
+    }
+  ],
+  "all_pins_match": true
+}

@@ -1,0 +1,9 @@
+milestone,status,evidence,remaining
+M1,READING_BRIEFS_AND_SYNTHESIS_PRESENT,../write_up/Integrated_Project_Report.md section 1; ../write_up/Milestone_1.ipynb,Shared extension benchmark/source details and actual joint judgment are stated separately
+M2,LABEL_MEMO_AND_VERIFICATION_PRESENT,../write_up/Integrated_Project_Report.md section 2; ../write_up/Milestone_2_Outcome_Label_Design.ipynb,Affected-year/control-selection limitations documented
+M3,FEATURE_PROFILE_AND_RECONCILIATION_PRESENT,../revision_20261117/Feature_Decision_Matrix.csv; ../revision_20261117/Team_Matrix_Reconciliation.csv,Definition/version limitations documented; no extra candidate silently enters frozen X
+M4,SNAPSHOT_DESIGN_AND_TIMING_AUDIT_PRESENT,../write_up/Integrated_Project_Report.md section 4; ../artifacts/m4/,Retrospective scope; historical public availability unverified
+M5,ORIGINAL_AND_CAPACITY_RELEASES_PRESERVED,snapshot_release_v2/snapshot_lock.json; ../revision_20261117/capacity_release/snapshot_lock.json,Official release choice and shared extension judgment remain open; no model/threshold changes
+M6A,PREDICTIONS_AND_BEHAVIOR_ANALYSIS_PRESENT,blind_submission/predictions.csv; ../write_up/Integrated_Project_Report.md section 5,Retain an actual receipt when predictions are submitted
+M6B,EVALUATOR_TESTED_OUTCOME_RELEASE_NEXT,../revision_20261117/complete_reveal.py; ../revision_20261117/finish_results.py,M6B: evaluate preserved predictions after outcome release
+M7,REPORT_AND_SLIDES_PREPARED,../write_up/Integrated_Project_Report.md; ../write_up/Final_Presentation.pptx,Integrate genuine blind findings when available; substantive joint defense remains to occur

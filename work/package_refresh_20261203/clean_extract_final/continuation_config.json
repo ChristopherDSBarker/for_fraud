@@ -1,0 +1,38 @@
+{
+  "status": "DEVELOPMENT_ONLY",
+  "features": [
+    "accounts_receivable",
+    "asset_growth",
+    "roa",
+    "accruals"
+  ],
+  "source_of_truth": [
+    "reference/CS_Accounting_Project_Handoutv2.pdf"
+  ],
+  "selected_feature_source": "Workshop preliminary KEEP #10 #25 #32 #39; no feature freeze asserted",
+  "prediction_timing": "As-supplied snapshot for retrospective development only; exact cutoff and provenance pending",
+  "lag1_policy": "Diagnostic only. Not silently imposed because sparse history changes eligibility and target population.",
+  "validation": "Supplied firm-disjoint validation covering overlapping calendar years; not out-of-time",
+  "cv": {
+    "method": "StratifiedGroupKFold",
+    "folds": 5,
+    "groups": "CIK",
+    "shuffle": true,
+    "seed": 42
+  },
+  "threshold_rule": "Maximize training OOF F1 on 0.05..0.95 grid; ties higher threshold; same rule both models",
+  "threshold_cost_policy": "Engineering default pending team cost/capacity judgment",
+  "blind_policy": "No blind observation data read before frozen evidence manifest exists",
+  "code_configuration": "Executable choices are in risk_workflow.py; this file documents the fixed design, not an independent parameter override.",
+  "documentation_role": "Original development configuration retained for reproducibility; milestone analysis and requirement mapping are in the seven write_up notebooks.",
+  "reporting_release_policy": {
+    "designated_date": "2026-11-24",
+    "primary_release": "completion_m4_m7/snapshot_release_v2",
+    "primary_predictions": "completion_m4_m7/blind_submission/predictions.csv",
+    "secondary_release": "revision_20261117/capacity_release",
+    "secondary_predictions": "revision_20261117/capacity_blind_submission/predictions.csv",
+    "basis": "Reporting designation at user request: original release predates recorded blind-input exposure; capacity revision is a separately disclosed threshold sensitivity. Not backdated. No outcome-based release choice.",
+    "external_acceptance": "not verified",
+    "evaluation_plan": "Evaluate and report both preserved releases after genuine labels; keep primary/secondary roles fixed rather than choose by revealed performance."
+  }
+}

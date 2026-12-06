@@ -1,0 +1,126 @@
+playbook_line,section,item,original_checked,audit_status,evidence_or_gap
+12,"0. Requirements, sources, and ownership",Read the full project handout and supplied finance-team materials.,True,EVIDENCED,Prior full handout/team-source review; Team_Evidence_Integration.md
+13,"0. Requirements, sources, and ownership",Identify the team’s documented preliminary feature choices.,True,EVIDENCED,read-only/unnamed-2.webp and continuation_config.json
+14,"0. Requirements, sources, and ownership",Confirm actual deadlines with both instructors. The handout’s dates are suggested checkpoints.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+15,"0. Requirements, sources, and ownership",Clarify the undefined “Files 01–07” convention before adopting filenames.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+16,"0. Requirements, sources, and ownership",Maintain **one shared Integrated Project Report** with seven sections and a reproducibility appendix.,False,PARTIAL,Authoritative write_up report exists; blind section cannot be finalized before genuine reveal
+17,"0. Requirements, sources, and ownership",Preserve the finance team’s `read-only` folder.,False,EVIDENCED,development_evidence/team_source_hashes.json; current hashes verified
+18,"0. Requirements, sources, and ownership",Preserve existing individual milestone notebooks and student edits.,False,PARTIAL,Prior cells retained except user-authorized roster omission; supplements appended
+19,"0. Requirements, sources, and ownership",Start a dated contribution log containing only work and communication that actually occurred.,False,PARTIAL,"Source-backed dated contributions exist; completion accepted per user, no new meeting inferred"
+20,"0. Requirements, sources, and ownership","Record the provenance of each definition: faculty instructions, team interpretation, literature, or numerical inference.",False,PARTIAL,Team_Evidence_Integration and formula checks identify major sources; full per-field provenance not independently verified
+37,1. Current team starting point,Use these four features as the documented starting configuration.,False,EVIDENCED,risk_workflow.py FEATURES and snapshot_release_v2/snapshot_lock.json
+38,1. Current team starting point,Reconcile differences between this list and the earlier individual M3 recommendations.,False,EVIDENCED,M3 additive shortlist reconciliation; Team_Evidence_Integration.md
+39,1. Current team starting point,"Record evidence and rationale for every addition, removal, or transformation.",False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+40,1. Current team starting point,Treat a larger feature set as an experimental alternative requiring justification—not an automatic requirement.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+41,1. Current team starting point,Do not force a 12–25-feature target; the handout requires a defensible subset.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+47,M1. Research foundation → Report §1,Audit the existing Bao brief against the handout questions and the 2022 correction.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+48,M1. Research foundation → Report §1,Complete or verify the Beneish and Dechow briefs.,False,PARTIAL,Research_Briefs_and_Synthesis.md adds sourced drafts; review not asserted as a completed team event
+49,M1. Research foundation → Report §1,Complete the team-selected peer-reviewed ML methodology brief required for CS.,False,PARTIAL,Breiman brief drafted; actual team-selected paper not independently evidenced
+50,M1. Research foundation → Report §1,Build a cross-paper synthesis table:,False,PARTIAL,Sourced synthesis added; unresolved exact proxies and extension limits remain
+55,M1. Research foundation → Report §1,Identify 2–4 transferable features or design ideas per core accounting paper.,False,PARTIAL,Bao existing and new draft synthesis; check exact paper-variable mapping before final claim
+56,M1. Research foundation → Report §1,Distinguish an exact published variable from a conceptually related project proxy.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+57,M1. Research foundation → Report §1,"Verify any reported coefficients, thresholds, sample counts, and performance values against the relevant paper.",False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+58,M1. Research foundation → Report §1,Record the precise model/version when discussing M-score or F-score.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+59,M1. Research foundation → Report §1,Prepare Accounting→CS and CS→Accounting concept-check questions.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+60,M1. Research foundation → Report §1,Complete the shared Ergun & Sefer extension reading before model freeze.,False,PARTIAL,Abstract reviewed; detailed benchmarks/metrics unavailable; earlier artifact lock is not full M5 completion
+61,M1. Research foundation → Report §1,Draft an extension recommendation; label it a **draft** until the team supplies its joint judgment.,False,PARTIAL,"Draft recommendation added, actual joint judgment not invented"
+67,M2. Outcome and label design → Report §2,State Y using the supplied operational label: `AAER_related`.,False,EVIDENCED,M2 notebook and integrated report §2
+68,M2. Outcome and label design → Report §2,Describe a positive prediction as a screening flag for the project’s AAER-related outcome—not proof of fraud.,False,EVIDENCED,M2 notebook and START_HERE.md
+69,M2. Outcome and label design → Report §2,Confirm and document the firm-year observation key.,False,EVIDENCED,M2 executed identifier and duplicate checks
+70,M2. Outcome and label design → Report §2,Distinguish:,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+74,M2. Outcome and label design → Report §2,Never convert an unknown label to zero automatically.,False,EVIDENCED,risk_workflow.load_development label checks; M2 notebook
+75,M2. Outcome and label design → Report §2,Obtain the authoritative faculty label definition and affected-year instructions.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+76,M2. Outcome and label design → Report §2,Record the team’s “affected period versus matched control” description as team-provided evidence until independently confirmed.,False,EVIDENCED,Team_Evidence_Integration.md and M2 source correction
+77,M2. Outcome and label design → Report §2,"Clarify multi-year cases, control matching, non-accounting actions, restatements, and inclusion/exclusion rules.",False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+78,M2. Outcome and label design → Report §2,Preserve supplied labels unless faculty authorize reconstruction or correction.,False,EVIDENCED,Read-only loads; no label-writing code or applied relabeling
+79,M2. Outcome and label design → Report §2,"Define first affected year, last affected year, and public reveal date **only when source evidence supports them**.",False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+80,M2. Outcome and label design → Report §2,"Record exclusions with counts and reasons. Do not invent financial-sector, utility, or reveal-year exclusions.",False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+81,M2. Outcome and label design → Report §2,"Distinguish error, material misstatement, restatement, fraud, and enforcement.",False,EVIDENCED,M2 additive conceptual distinction table and team homework
+82,M2. Outcome and label design → Report §2,"Explain detection bias, negative-label contamination, delayed discovery, and uncertain year mapping.",False,EVIDENCED,M2 uncertainty/consequence table
+86,Label and leakage checks,Verify valid binary labels and missing-label handling.,False,EVIDENCED,M2 executed structural checks and original workflow tests
+87,Label and leakage checks,Check duplicate observation IDs and duplicate firm-years.,False,EVIDENCED,M2 notebook; load_development()
+88,Label and leakage checks,"Exclude labels, identifiers, and post-event fields from X through an explicit allowlist.",False,EVIDENCED,risk_workflow.NamedFeatures and FEATURES; extra-column tests
+89,Label and leakage checks,Verify that changing Y does not alter raw feature construction.,False,EVIDENCED,M2 executed permutation probe; original tests
+90,Label and leakage checks,Audit source versions and information-availability dates.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+91,Label and leakage checks,Check label availability at each historical model-training date.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+92,Label and leakage checks,"Mark unavailable timing/case checks **pending**, rather than reporting a blanket “no leakage” conclusion.",False,EVIDENCED,M2 pending temporal checks; report limitations
+98,M3. Feature decisions → Report §3,Give every candidate field a documented role and decision.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+99,M3. Feature decisions → Report §3,"Include: feature name, construct, literature connection, expected relationship, Keep/Drop/Transform/Review decision, technical evidence, and rationale.",False,PARTIAL,Technical matrix covers candidates; full source-backed accounting/literature mapping remains partial
+100,M3. Feature decisions → Report §3,Distinguish literature-based expectations from observed sample associations.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+101,M3. Feature decisions → Report §3,Provide legitimate non-fraud explanations for major warning signals.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+102,M3. Feature decisions → Report §3,"Profile types, missingness, zeros, signs, quantiles, ranges, and extreme values.",False,EVIDENCED,M3 executed profile and field_audit.csv
+103,M3. Feature decisions → Report §3,Compare Pearson and Spearman associations with observed-pair counts.,False,EVIDENCED,M3 executed redundancy table
+104,M3. Feature decisions → Report §3,Use a declared correlation threshold as a review flag—not an automatic deletion rule.,False,EVIDENCED,M3 methodology and rationale
+105,M3. Feature decisions → Report §3,Explain every dropped variable.,False,EVIDENCED,M3 per-field technical rationale; finance workshop drops remain separately sourced
+106,M3. Feature decisions → Report §3,Distinguish existing derived fields from newly engineered features.,False,EVIDENCED,M3 transformation/engineering table
+107,M3. Feature decisions → Report §3,"Resolve conflicting definitions, especially `roa`, `accruals`, and inventory-related ratios.",False,PARTIAL,Discrepancies measured and documented; not resolved by guessing
+108,M3. Feature decisions → Report §3,Save a **candidate** feature configuration by explicit column name.,False,EVIDENCED,artifacts/candidate_features.json
+109,M3. Feature decisions → Report §3,Reserve “frozen” status for M5.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+117,Dataset audit,"Record rows, unique firms, year ranges, class prevalence, and per-column missingness.",False,EVIDENCED,artifacts/m4 audit_summary.json and field_audit.csv
+118,Dataset audit,Audit train/validation firm overlap and year coverage.,False,EVIDENCED,artifacts/m4 audit_summary.json
+119,Dataset audit,Preserve blind data from model selection.,False,EVIDENCED,Development input allowlist; snapshot lock dated before blind prediction; no blind outcomes available
+120,Dataset audit,Report retained/excluded counts and class prevalence after eligibility filtering.,False,EVIDENCED,development_evidence/lag_population_changes.csv and eligibility tables
+124,Prediction timing,"Specify the prediction date, target year, and intended deployment question.",False,PARTIAL,Retrospective snapshot question documented; historical information cutoff unverified
+125,Prediction timing,"For the requested **t−1 design**, use features from fiscal year t−1 or earlier.",False,PARTIAL,Lag sensitivity implemented; playbook-specific phrasing is not a universal handout requirement
+126,Prediction timing,Require the same company and the correct preceding year.,False,EVIDENCED,exact_lag1() and its synthetic gap test; lag sensitivity only
+127,Prediction timing,Verify filing availability before the prediction cutoff; a fiscal-year lag alone is insufficient.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+128,Prediction timing,Do not substitute the previous available row when a year is missing.,False,EVIDENCED,exact_lag1() exact-year join and tests
+129,Prediction timing,Flag rows without eligible history; do not fabricate lagged values.,False,EVIDENCED,train_lag_eligibility.csv and validation_lag_eligibility.csv
+130,Prediction timing,Compare label prevalence before and after history-based exclusions.,False,EVIDENCED,lag_population_changes.csv and report timing supplement
+134,Validation and preprocessing,Use firm-grouped validation when evaluating transfer to unseen companies.,False,EVIDENCED,StratifiedGroupKFold by CIK; tests confirm no fold firm overlap
+135,Validation and preprocessing,Use chronological evaluation when making claims about future periods.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+136,Validation and preprocessing,Recognize that grouped folds alone do not enforce time ordering.,False,EVIDENCED,Report clearly states overlapping years; no out-of-time claim
+137,Validation and preprocessing,Save identical folds for both model comparisons.,False,EVIDENCED,artifacts/m4/cv_folds.csv; development_evidence/lag_cv_folds.csv
+138,Validation and preprocessing,"Fit imputation, clipping, transformations, scaling, selection, and PCA inside training folds.",False,EVIDENCED,Implemented operations are pipeline-fitted; PCA is not part of locked model
+139,Validation and preprocessing,Document missing-value treatment per feature.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+140,Validation and preprocessing,"Guard zero, negative, and near-zero denominators as appropriate.",False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+141,Validation and preprocessing,Evaluate class weighting or in-fold resampling.,False,EVIDENCED,Both original hyperparameter searches include class weights
+142,Validation and preprocessing,Test that held-out transformations cannot change fitted preprocessing parameters.,False,EVIDENCED,test_heldout_transform_cannot_change_training_statistics passed
+150,Controlled comparison,Implement L2 logistic regression as the interpretable baseline.,False,EVIDENCED,model1.joblib; risk_workflow.build_pipeline()
+151,Controlled comparison,"Implement a substantially different alternative, such as a tree ensemble.",False,EVIDENCED,model2.joblib random forest; build_pipeline()
+152,Controlled comparison,Explain the additive-versus-interaction hypothesis.,False,EVIDENCED,M1 Bao brief; integrated report and deck
+153,Controlled comparison,"Use the same eligible observations, feature strategy, folds, and metric definitions.",False,EVIDENCED,Controlled original comparison and separate controlled lag comparison
+154,Controlled comparison,Declare average precision as the proposed primary tuning metric.,False,EVIDENCED,GridSearchCV/RandomizedSearchCV scoring=average_precision
+155,Controlled comparison,"Also report AUROC, precision, recall, F1, confusion counts, prevalence, and lift.",False,EVIDENCED,Original development manifest and validation_metrics.csv; NOT blind metrics
+156,Controlled comparison,Define a reasonable hyperparameter search space and budget for each model.,False,EVIDENCED,risk_workflow.develop() and saved search tables
+157,Controlled comparison,Select parameters using training-only CV and the declared development protocol.,False,EVIDENCED,risk_workflow.develop(); training-only model search
+158,Controlled comparison,Use the same threshold-selection **rule** for both models; numerical thresholds may differ.,False,EVIDENCED,"choose_threshold() training OOF maximum-F1, existing thresholds preserved"
+159,Controlled comparison,"State whether the rule reflects review capacity, precision, or another justified objective.",False,EVIDENCED,"Lock documents maximum-F1 engineering objective, not a confirmed workload optimum"
+160,Controlled comparison,Keep PCA and SVM homework comparisons separately identifiable.,False,EVIDENCED,Original course materials stay separate and read-only
+161,Controlled comparison,Compare raw agreed features against PCA extensions using the same split and model when required.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+165,Freeze evidence,Resolve or explicitly document outstanding faculty decisions.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+166,Freeze evidence,"Save feature names, transformations, parameters, thresholds, split definitions, and seeds.",False,EVIDENCED,"Development manifest, folds and snapshot_lock.json; artifact scope only"
+167,Freeze evidence,Save fitted pipelines and pinned dependencies.,False,EVIDENCED,snapshot_release_v2 models and requirements-continuation.txt
+168,Freeze evidence,Hash model/configuration artifacts.,False,EVIDENCED,snapshot_lock.json; checked by project_status.py
+169,Freeze evidence,Make `predict_blind.py` select columns by name and reject missing required columns.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+170,Freeze evidence,Record the frozen configuration in a manifest.,False,EVIDENCED,snapshot_release_v2/snapshot_lock.json; explicitly retrospective artifact lock
+171,Freeze evidence,Test reproduction before declaring freeze.,False,EVIDENCED,Original saved validation metrics reproduced before real blind scoring
+172,Freeze evidence,Label incomplete approval or provenance requirements **pending**.,False,PARTIAL,Timing/source gaps retained; local approval template is not a new faculty requirement
+173,Freeze evidence,Freeze only the configuration actually chosen and documented.,False,EVIDENCED,snapshot_lock.json copies existing models/thresholds without retuning
+179,M6A. Blind predictions → Report §5,Run only the frozen pipelines on the designated blind observations.,False,EVIDENCED,339-row blind_submission/predictions.csv and matching lock receipt
+180,M6A. Blind predictions → Report §5,"Preserve row IDs, model scores, and predictions at frozen thresholds.",False,EVIDENCED,blind_submission/predictions.csv; CIK withheld by supplied blind schema
+181,M6A. Blind predictions → Report §5,Hash predictions and record a UTC timestamp before label reveal.,False,EVIDENCED,prediction_receipt.json; no real reveal labels supplied
+182,M6A. Blind predictions → Report §5,Preserve the exact input/configuration/model hashes.,False,EVIDENCED,prediction_receipt.json and snapshot_lock.json
+183,M6A. Blind predictions → Report §5,Submit or share predictions through the instructor-required channel.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+184,M6A. Blind predictions → Report §5,Record actual submission evidence.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+185,M6A. Blind predictions → Report §5,Do not join blind labels or redesign models based on blind results.,False,EVIDENCED,Receipt labels_read=false; preserved artifacts unchanged; no reveal file
+191,M6B. Reveal and error analysis → Report §5,Join revealed labels using verified observation IDs.,False,UNCHECKED,No genuine revealed labels or real blind evaluation. Synthetic tests and validation tables do not complete this item.
+192,M6B. Reveal and error analysis → Report §5,"Do not retrain, retune, or change thresholds.",False,UNCHECKED,No genuine revealed labels or real blind evaluation. Synthetic tests and validation tables do not complete this item.
+193,M6B. Reveal and error analysis → Report §5,Report each model’s metrics alongside the blind-set base rate.,False,UNCHECKED,No genuine revealed labels or real blind evaluation. Synthetic tests and validation tables do not complete this item.
+194,M6B. Reveal and error analysis → Report §5,"Show TP, FP, FN, and TN counts.",False,UNCHECKED,No genuine revealed labels or real blind evaluation. Synthetic tests and validation tables do not complete this item.
+195,M6B. Reveal and error analysis → Report §5,Report lift/ranking results where useful.,False,UNCHECKED,No genuine revealed labels or real blind evaluation. Synthetic tests and validation tables do not complete this item.
+196,M6B. Reveal and error analysis → Report §5,"If reporting confidence intervals, account for repeated firms in resampling.",False,UNCHECKED,No genuine revealed labels or real blind evaluation. Synthetic tests and validation tables do not complete this item.
+197,M6B. Reveal and error analysis → Report §5,"If comparing models statistically, use paired observations and an appropriate paired procedure.",False,UNCHECKED,No genuine revealed labels or real blind evaluation. Synthetic tests and validation tables do not complete this item.
+198,M6B. Reveal and error analysis → Report §5,"Inspect representative TP, TN, FP, and FN cases.",False,UNCHECKED,No genuine revealed labels or real blind evaluation. Synthetic tests and validation tables do not complete this item.
+199,M6B. Reveal and error analysis → Report §5,Separate observed case evidence from proposed accounting explanations.,False,UNCHECKED,No genuine revealed labels or real blind evaluation. Synthetic tests and validation tables do not complete this item.
+200,M6B. Reveal and error analysis → Report §5,Describe the observed dominant error mechanism; do not assume it will be financial distress.,False,UNCHECKED,No genuine revealed labels or real blind evaluation. Synthetic tests and validation tables do not complete this item.
+201,M6B. Reveal and error analysis → Report §5,"Explain investigation costs, missed-risk costs, and why prediction is not a verdict.",False,UNCHECKED,No genuine revealed labels or real blind evaluation. Synthetic tests and validation tables do not complete this item.
+202,M6B. Reveal and error analysis → Report §5,State evaluation limitations and the scope of supported conclusions.,False,UNCHECKED,No genuine revealed labels or real blind evaluation. Synthetic tests and validation tables do not complete this item.
+208,M7. Integrated package and defense,Complete report sections:,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+216,M7. Integrated package and defense,"Add a reproducibility appendix with code, configurations, dependencies, and run instructions.",False,EVIDENCED,Integrated report appendix and START_HERE.md
+217,M7. Integrated package and defense,Keep unresolved items visible.,False,EVIDENCED,"This audit, milestone status and report limitation sections"
+218,M7. Integrated package and defense,Build one joint presentation with substantive roles for every member.,False,PARTIAL,14-slide joint draft exists; substantive speaking/defense performance not independently observed
+219,M7. Integrated package and defense,"Ensure every member can explain Y, major features, model logic, and one error.",False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+220,M7. Integrated package and defense,Prepare cross-disciplinary Q&A and rehearse.,False,UNCHECKED,No sufficient independent completion evidence established in this review; do not check off.
+221,M7. Integrated package and defense,"Audit each rubric criterion as met, partial, pending, or not applicable.",False,PARTIAL,Category evidence map exists; no score or universal completion inferred
+222,M7. Integrated package and defense,Include only real contributions and discussion records.,False,EVIDENCED,Source-backed workshop/homework attribution plus explicit user collaboration confirmation; AI work identified separately

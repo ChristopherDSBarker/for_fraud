@@ -1,0 +1,22 @@
+{
+  "content_revision": "2026-11-18",
+  "protected_files_unchanged": 24,
+  "validation_cases": 4,
+  "tree_path_reconstruction_tolerance": 1e-12,
+  "blind_behavior_source": "preserved capacity predictions; no outcomes",
+  "models_refitted": false,
+  "thresholds_changed": false,
+  "new_blind_predictions_generated": false,
+  "report_pages": 10,
+  "presentation_slides": 23,
+  "git_commit": "e507d174c98bbbb76b7756d20e5c6d2861a9b871",
+  "source_working_tree_clean": true,
+  "genuine_blind_performance_known": false,
+  "external_submission_claimed": false,
+  "rehearsal_or_team_agreement_fabricated": false,
+  "source_bundle_clone_verified": true,
+  "analysis_artifacts_reproduced_byte_for_byte": 4,
+  "presentation_package_integrity": "PASS: 23 slides, zero structural findings",
+  "report_visual_review": "All 10 pages reviewed in render; no clipping observed",
+  "changed_slide_visual_review": true
+}

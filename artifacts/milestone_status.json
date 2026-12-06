@@ -1,0 +1,29 @@
+{
+  "record_scope": "Current evidence summary; supersedes the earlier retrospective-development snapshot. Status is not a grade prediction or a claim of external submission.",
+  "updated_on": "2026-12-03",
+  "authority": "read-only/CS_Accounting_Project_Handoutv2.pdf",
+  "M4": {
+    "status": "DOCUMENTED WITH LIMITATIONS",
+    "implemented": "Company-separated folds, named inputs, preprocessing, exact-prior-year sensitivity and filing-version audit are documented.",
+    "remaining": "Historical point-in-time availability and source versions are unverified; limitations remain explicit.",
+    "evidence": "write_up/Milestone_4_Data_Time_Audit.ipynb"
+  },
+  "M5": {
+    "status": "MODEL FREEZE COMPLETE; EXTENSION READING PARTIAL",
+    "implemented": "Two fitted pipelines, features, preprocessing, hyperparameters and cutoffs are preserved. The original release is primary; the later capacity-cutoff sensitivity is separate. The participant confirmed the joint recommendation to retain numerical models because submission is tied to the leaderboard.",
+    "remaining": "Ergun–Sefer benchmark/metric findings remain unverified from full text. Handout section 7.3 requires a conceptual shared reading and joint judgment, not an LLM implementation or a separate quantitative-table artifact.",
+    "evidence": "write_up/Milestone_5_Model_Development.ipynb; revision_20261117/Extension_Claim_Verification.csv; revision_20261117/content_revision_20261118/joint_extension_judgment_20261203.json"
+  },
+  "M6": {
+    "status": "M6A COMPLETE; M6B AWAITING GENUINE OUTCOMES",
+    "implemented": "Both preserved releases contain 339 predictions with hash-checked locks and receipts. Existing evaluation code uses unchanged scores and cutoffs. Validation cases are explicitly EVIDENCED — substituted (validation).",
+    "remaining": "After genuine outcomes for the preserved IDs are supplied, calculate blind metrics/confusion matrices and interpret actual blind cases. Public competition results on 302 rows are separate bonus evidence and do not complete M6B.",
+    "evidence": "write_up/Milestone_6_Blind_Test_and_Reveal.ipynb; reproducibility/evaluate_preserved_blind.py; revision_20261117/content_revision_20261118/outcome_source_search_20261203.json"
+  },
+  "M7": {
+    "status": "REPORT AND DECK PREPARED; LIVE DEFENSE OUTSTANDING",
+    "implemented": "One integrated 12-page report and a populated 26-slide deck, with notes on all slides and coherent numbering, are prepared in four content segments. Contribution evidence, limitations and optional competition results are included. Working and submission copies match.",
+    "remaining": "Distribute speaker roles later, rehearse and jointly defend the study; external final submission and live delivery are not asserted. Blind evaluation and extension-source limits remain visible.",
+    "evidence": "write_up/Milestone_7_Integrated_Defense.ipynb; submission/Integrated_Project_Report.pdf; submission/Final_Presentation.pptx"
+  }
+}

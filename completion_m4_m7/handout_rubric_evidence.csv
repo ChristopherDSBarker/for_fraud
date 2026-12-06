@@ -1,0 +1,13 @@
+CS_criterion,source,status,evidence,remaining
+Research 15,handout p6/p8,PARTIAL_WRITTEN_DRAFTS_ADDED,M1 notebook and source-backed Research_Briefs_and_Synthesis.md,Remaining original Bao settings beyond verified erratum table; methodology selection evidence; full extension benchmark/metric review and joint judgment
+Outcome 10,handout p6,PARTIAL,M2 notebook,Verify faculty label-year rules
+Features 10,handout p6,PARTIAL,M3 + explicit feature names,Confirm definitions and final rationale
+Preprocessing 5,handout p6,PARTIAL,risk_workflow pipelines + timing audits,Verify information cutoff
+Interpretable model 4,handout p6,IMPLEMENTED DEVELOPMENT,Logistic model + coefficients,Finalize chosen specification
+Alternative model 4,handout p7,IMPLEMENTED DEVELOPMENT,Random forest + permutation evidence,Finalize chosen specification
+Tuning 5,handout p7,IMPLEMENTED DEVELOPMENT,Original and lag search tables,Freeze final chosen configuration
+Controlled validation 5,handout p7,IMPLEMENTED DEVELOPMENT,Shared folds/metrics + population caveats,Document final interpretation and threshold objective
+Reproducibility 2,handout p7,IMPLEMENTED DEVELOPMENT,"Code, hashes, dependencies and test evidence",Final freeze reproduction
+Collaboration 15,handout p7,COMPLETE_PER_USER_CONFIRMATION,Existing team materials and explicit user confirmation,No additional meeting required
+Blind testing 15,handout p7,PREDICTIONS_PRESERVED,Locked real 339-row predictions; reusable reveal code,"Course submission; actual labels, metrics and case analysis"
+Report/presentation 10,handout p7/p9,PARTIAL,Integrated report and development defense deck,Actual blind results and substantive roles for all

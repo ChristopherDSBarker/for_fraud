@@ -1,0 +1,103 @@
+{
+  "purpose": "Retrospective M5 development sensitivity; no adoption or refreeze",
+  "data": "Account_CS_data/train.csv",
+  "sha256": "75a6c92670ec336dc8509e81e670daebeebbe6d7d06c2ce9920a3843fd611441",
+  "features": [
+    "accounts_receivable",
+    "asset_growth",
+    "roa",
+    "accruals"
+  ],
+  "n": 1309,
+  "positives": 324,
+  "outer_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "group": "CIK",
+  "scoring": "average_precision",
+  "grids": {
+    "nested_logistic": {
+      "model__C": [
+        0.003,
+        0.01,
+        0.03,
+        0.1,
+        0.3
+      ],
+      "model__penalty": [
+        "l1",
+        "l2"
+      ]
+    },
+    "nested_regularized_forest": [
+      {
+        "model__n_estimators": [
+          500
+        ],
+        "model__max_depth": [
+          3
+        ],
+        "model__min_samples_leaf": [
+          40
+        ],
+        "model__max_features": [
+          0.3
+        ]
+      },
+      {
+        "model__n_estimators": [
+          500
+        ],
+        "model__max_depth": [
+          4
+        ],
+        "model__min_samples_leaf": [
+          30
+        ],
+        "model__max_features": [
+          0.4
+        ]
+      },
+      {
+        "model__n_estimators": [
+          500
+        ],
+        "model__max_depth": [
+          5
+        ],
+        "model__min_samples_leaf": [
+          20
+        ],
+        "model__max_features": [
+          0.5
+        ]
+      }
+    ]
+  },
+  "threshold": 0.5,
+  "zero_alert_precision": "undefined (not replaced by zero)",
+  "preprocessing": "Existing named selection, train-fitted 1/99% clipping, median+indicators, scaling",
+  "selection": "Inner-CV AP only; no selection using outer metrics; no acceptance/significance cutoff",
+  "limitations": [
+    "Train data previously used for development; retrospective not independent confirmation",
+    "Repeated fold estimates are dependent; SD is descriptive, not a confidence interval",
+    "Fixed baseline hyperparameters were previously selected on this training dataset",
+    "No new validation evaluation, blind scoring, feature expansion, or frozen-model replacement"
+  ],
+  "versions": {
+    "python": "3.9.6",
+    "sklearn": "1.6.1",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3"
+  },
+  "methods_sources": [
+    "https://scikit-learn.org/1.6/auto_examples/model_selection/plot_nested_cross_validation_iris.html",
+    "https://scikit-learn.org/1.6/modules/generated/sklearn.model_selection.StratifiedGroupKFold.html"
+  ]
+}

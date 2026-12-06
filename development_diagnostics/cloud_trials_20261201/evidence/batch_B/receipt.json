@@ -1,0 +1,45 @@
+{
+  "batch": "B",
+  "trials_completed": 30,
+  "fold_fits": 150,
+  "selected": {
+    "trial": "B29",
+    "mean_fold_ap": 0.382338612000148,
+    "fold_ap_sd": 0.07498588778494313,
+    "pooled_oof_ap": 0.35955986674064233,
+    "p25": 0.6,
+    "fields": 7,
+    "kind": "boost",
+    "block": "turnover_margin_missing",
+    "parameters": "{\"early_stopping\": false, \"l2_regularization\": 1.0, \"learning_rate\": 0.03, \"max_depth\": 2, \"max_iter\": 250, \"max_leaf_nodes\": 7, \"min_samples_leaf\": 30}"
+  },
+  "specification": {
+    "kind": "boost",
+    "block": "turnover_margin_missing",
+    "params": {
+      "max_iter": 250,
+      "max_depth": 2,
+      "max_leaf_nodes": 7,
+      "min_samples_leaf": 30,
+      "learning_rate": 0.03,
+      "l2_regularization": 1.0,
+      "early_stopping": false
+    }
+  },
+  "selection_warning": "Best-of-30 development score; not nested independent evaluation",
+  "trained_rows": 1309,
+  "training_sha256": "75a6c92670ec336dc8509e81e670daebeebbe6d7d06c2ce9920a3843fd611441",
+  "runtime": {
+    "python": "3.14.4",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1"
+  },
+  "portable_parity_tolerance": 1e-10,
+  "interface_probe_rows": 30,
+  "interface_seconds": 0.02040818100002184,
+  "zip_sha256": "19af4d5ecbc032c1a860a3775c3700ec8530578c44cab08a39fdfcaefc6be7bd",
+  "created_utc": "2026-12-01T12:00:58.893912+00:00",
+  "blind_features_or_labels_used": false,
+  "frozen_project_models_changed": false
+}

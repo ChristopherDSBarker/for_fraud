@@ -1,0 +1,473 @@
+{
+  "created_utc": "2026-12-03T21:09:03.527764+00:00",
+  "sources": {
+    "train.csv": "75a6c92670ec336dc8509e81e670daebeebbe6d7d06c2ce9920a3843fd611441",
+    "validation.csv": "22be9aa3f61bb12642bb77d043e6d305141cc14588afdc62429d76c2d3b470b1"
+  },
+  "population": {
+    "rows": 1586,
+    "positives": 400,
+    "companies": 1028
+  },
+  "specifications": [
+    {
+      "name": "P5_10",
+      "kind": "hgb",
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change"
+      ],
+      "mode": "quantile",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 3,
+        "max_depth": 2,
+        "min_samples_leaf": 25,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "name": "B29",
+      "kind": "hgb_legacy",
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "turnover_new",
+        "margin_new",
+        "missing_count_new"
+      ],
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 250,
+        "max_leaf_nodes": 7,
+        "max_depth": 2,
+        "min_samples_leaf": 30,
+        "l2_regularization": 1.0,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "name": "forest_four",
+      "kind": "rf",
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "params": {
+        "n_estimators": 200,
+        "max_depth": 6,
+        "min_samples_leaf": 10,
+        "max_features": "sqrt",
+        "random_state": 42,
+        "n_jobs": 2
+      }
+    },
+    {
+      "name": "logistic_four",
+      "kind": "logistic",
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "params": {
+        "C": 0.01,
+        "solver": "liblinear",
+        "max_iter": 3000,
+        "random_state": 42
+      }
+    },
+    {
+      "name": "extra_expanded",
+      "kind": "extra",
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change",
+        "inventory_to_sales",
+        "receivables_to_revenue",
+        "cfo_to_net_income",
+        "gross_margin"
+      ],
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 7,
+        "min_samples_leaf": 15,
+        "max_features": 0.7,
+        "random_state": 42,
+        "n_jobs": 2
+      }
+    },
+    {
+      "name": "forest_expanded",
+      "kind": "rf",
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change",
+        "inventory_to_sales",
+        "receivables_to_revenue",
+        "cfo_to_net_income",
+        "gross_margin"
+      ],
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 7,
+        "min_samples_leaf": 15,
+        "max_features": 0.7,
+        "random_state": 42,
+        "n_jobs": 2
+      }
+    },
+    {
+      "name": "logistic_expanded",
+      "kind": "logistic",
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change",
+        "inventory_to_sales",
+        "receivables_to_revenue",
+        "cfo_to_net_income",
+        "gross_margin"
+      ],
+      "params": {
+        "C": 0.01,
+        "solver": "liblinear",
+        "max_iter": 3000,
+        "random_state": 42
+      }
+    },
+    {
+      "name": "hgb_expanded_quantile",
+      "kind": "hgb",
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change",
+        "inventory_to_sales",
+        "receivables_to_revenue",
+        "cfo_to_net_income",
+        "gross_margin"
+      ],
+      "mode": "quantile",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 300,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 30,
+        "l2_regularization": 3.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "name": "hgb_expanded_raw",
+      "kind": "hgb",
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change",
+        "inventory_to_sales",
+        "receivables_to_revenue",
+        "cfo_to_net_income",
+        "gross_margin"
+      ],
+      "mode": "raw",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 300,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 30,
+        "l2_regularization": 3.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "name": "hgb_industry_year",
+      "kind": "hgb",
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change",
+        "inventory_to_sales",
+        "receivables_to_revenue",
+        "cfo_to_net_income",
+        "gross_margin"
+      ],
+      "mode": "peer_year",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 300,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 30,
+        "l2_regularization": 3.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "name": "svm_expanded",
+      "kind": "svm",
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change",
+        "inventory_to_sales",
+        "receivables_to_revenue",
+        "cfo_to_net_income",
+        "gross_margin"
+      ],
+      "params": {
+        "C": 1.0,
+        "gamma": "scale",
+        "kernel": "rbf",
+        "probability": false,
+        "random_state": 42
+      }
+    },
+    {
+      "name": "hgb_company_bag",
+      "kind": "bag",
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change"
+      ],
+      "mode": "quantile",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 3,
+        "max_depth": 2,
+        "min_samples_leaf": 25,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      },
+      "bootstrap_seeds": [
+        101,
+        211,
+        307,
+        401,
+        503
+      ]
+    }
+  ],
+  "recipes": [
+    {
+      "name": "P5_10",
+      "members": [
+        "P5_10"
+      ],
+      "aggregation": "probability_average"
+    },
+    {
+      "name": "B29",
+      "members": [
+        "B29"
+      ],
+      "aggregation": "probability_average"
+    },
+    {
+      "name": "forest_four",
+      "members": [
+        "forest_four"
+      ],
+      "aggregation": "probability_average"
+    },
+    {
+      "name": "logistic_four",
+      "members": [
+        "logistic_four"
+      ],
+      "aggregation": "probability_average"
+    },
+    {
+      "name": "extra_expanded",
+      "members": [
+        "extra_expanded"
+      ],
+      "aggregation": "probability_average"
+    },
+    {
+      "name": "forest_expanded",
+      "members": [
+        "forest_expanded"
+      ],
+      "aggregation": "probability_average"
+    },
+    {
+      "name": "logistic_expanded",
+      "members": [
+        "logistic_expanded"
+      ],
+      "aggregation": "probability_average"
+    },
+    {
+      "name": "hgb_expanded_quantile",
+      "members": [
+        "hgb_expanded_quantile"
+      ],
+      "aggregation": "probability_average"
+    },
+    {
+      "name": "hgb_expanded_raw",
+      "members": [
+        "hgb_expanded_raw"
+      ],
+      "aggregation": "probability_average"
+    },
+    {
+      "name": "hgb_industry_year",
+      "members": [
+        "hgb_industry_year"
+      ],
+      "aggregation": "probability_average"
+    },
+    {
+      "name": "svm_expanded",
+      "members": [
+        "svm_expanded"
+      ],
+      "aggregation": "probability_average"
+    },
+    {
+      "name": "hgb_company_bag",
+      "members": [
+        "hgb_company_bag"
+      ],
+      "aggregation": "probability_average"
+    },
+    {
+      "name": "rank_three",
+      "members": [
+        "P5_10",
+        "forest_four",
+        "logistic_four"
+      ],
+      "aggregation": "fixed_reference_rank"
+    },
+    {
+      "name": "prob_three",
+      "members": [
+        "P5_10",
+        "forest_four",
+        "logistic_four"
+      ],
+      "aggregation": "probability_average"
+    },
+    {
+      "name": "rank_diverse",
+      "members": [
+        "P5_10",
+        "extra_expanded",
+        "logistic_expanded",
+        "svm_expanded"
+      ],
+      "aggregation": "fixed_reference_rank"
+    },
+    {
+      "name": "prob_diverse",
+      "members": [
+        "P5_10",
+        "hgb_expanded_quantile",
+        "extra_expanded",
+        "logistic_expanded"
+      ],
+      "aggregation": "probability_average"
+    },
+    {
+      "name": "rank_trees",
+      "members": [
+        "P5_10",
+        "B29",
+        "extra_expanded"
+      ],
+      "aggregation": "fixed_reference_rank"
+    },
+    {
+      "name": "prob_bag",
+      "members": [
+        "P5_10",
+        "hgb_company_bag"
+      ],
+      "aggregation": "probability_average"
+    }
+  ],
+  "outer_folds": 5,
+  "outer_seeds": [
+    20261231,
+    20261237
+  ],
+  "inner_folds": 3,
+  "full_selection_folds": 5,
+  "full_selection_seed": 20261301,
+  "primary": "Mean of two full-population pooled AP values for nested selector minus matched P5_10, evaluated on identical company-held-out outer folds",
+  "selection": "Highest pooled inner OOF AP, ties recipe name. Full-data five-fold inner CV selects final recipe. Outer arm metrics are descriptive; they never alter the fixed search or final selector.",
+  "rank_blend": "Fixed training-score empirical CDF reference; never rank scored/test rows against one another",
+  "seed_bagging": "Five whole-company bootstrap resamples; simple HGB seed changes separately diagnosed, no assumed diversity",
+  "boundaries": "Competition only. Previously inspected train+validation; no untouched holdout claim. No blind inputs, hidden labels or leaderboard requests. No project artifact or operating cutoff modified. No guarantee of maximum achievable/public/private AP.",
+  "time_budget_seconds": 1200,
+  "versions": {
+    "python": "3.12.16",
+    "sklearn": "1.7.2",
+    "numpy": "2.3.4",
+    "pandas": "2.3.3"
+  }
+}

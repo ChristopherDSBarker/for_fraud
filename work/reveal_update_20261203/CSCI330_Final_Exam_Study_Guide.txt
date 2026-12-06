@@ -1,0 +1,139 @@
+PAGE 1
+CSCI 330  |  Final Exam Study Guide
+1
+CSCI 330 / FALL 2026
+Final Exam Study Guide
+Artificial Intelligence and Machine Learning | Student preparation guide
+1. Exam format
+The individual final examination is completed in one Jupyter notebook. You will write explanations in
+Markdown cells, implement models in code cells, and submit the notebook with its outputs on Sakai. The
+proposed duration is 120 minutes, including five minutes to save and submit.
+Section
+Points
+Suggested time
+Permitted references
+A. Independent understanding
+25
+25 min
+None
+B. ML implementation
+50
+60 min
+Course slides and labs
+C. Experimental analysis
+20
+25 min
+Course slides, labs, exam outputs
+D. Individual reflection
+5
+5 min
+None
+2. Academic integrity and resources
+ No AI tools are permitted during any part of the examination. Disable AI assistants and AI code
+completion before starting.
+ Parts A and D are closed notes. Complete Part A before consulting course materials.
+ For Parts B and C only, you may consult and adapt previous course lecture slides and lab notebooks.
+This study guide is for preparation; do not use it during closed-note sections.
+ No internet searches, external solutions, or collaboration with other students are permitted. You must
+understand and explain your submitted work.
+ Unauthorized AI use may result in a zero for the entire final examination, subject to university academic
+integrity policies and procedures.
+3. How to prepare
+Practice independently without AI. Re-run earlier labs, then reproduce key steps in a blank notebook.
+Organize permitted course materials before the exam. Focus on correct workflows and interpretation
+rather than memorizing every API or maximizing model scores.
+
+PAGE 2
+CSCI 330  |  Final Exam Study Guide
+2
+PART A / 25 POINTS
+Concepts and calculations
+Practice explaining these topics without notes. Show intermediate calculations and use precise
+terminology.
+Learning tasks
+Distinguish classification, regression, clustering and dimensionality reduction. Identify the task from a new
+application scenario.
+Probability and Naive Bayes
+Review prior, likelihood, joint class score and posterior probability. Practice Bayes’ rule with two mutually
+exclusive classes; distinguish an unnormalized score from a normalized posterior.
+Linear regression
+Calculate residuals, mean absolute error (MAE) and mean squared error (MSE). Understand the meaning
+of prediction error.
+Classification evaluation
+Read a confusion matrix and identify TP, TN, FP and FN. Calculate accuracy, precision, recall and F1.
+Explain why accuracy alone can be misleading for imbalanced data.
+Decision trees and ensembles
+Explain tree overfitting and the difference between Random Forest and Gradient Boosting training
+strategies.
+Support Vector Machines
+Explain the margin, the role of an RBF kernel and why scaling matters.
+K-Means and PCA
+Practice Euclidean distance, cluster assignment and centroid updates. Explain the difference between
+clustering and dimensionality reduction.
+Neural networks
+Calculate a neuron’s weighted sum and ReLU output. Perform a gradient descent update given a gradient
+and learning rate. Distinguish backpropagation from optimization (Adam).
+
+PAGE 3
+CSCI 330  |  Final Exam Study Guide
+3
+PART B / 50 POINTS
+Machine learning implementation
+Review the previous labs and lecture examples for the following workflows. You may use scikit-learn;
+implementing algorithms from scratch is not required.
+Data preparation and regression
+ Inspect dataset dimensions, missing values, unique groups and class proportions. Separate predictors
+from targets, identifiers and unavailable future information.
+ Practice group-disjoint training/validation splits and verify that groups do not overlap. Fit preprocessing
+on training data only; use median imputation and scaling where appropriate.
+ Train LinearRegression, generate validation predictions, report MAE, MSE and RMSE, and plot actual
+versus predicted values.
+Classification models to review
+ Gaussian Naive Bayes (GaussianNB)
+ Logistic Regression (LogisticRegression)
+ Decision Tree (DecisionTreeClassifier)
+ Random Forest (RandomForestClassifier)
+ Gradient Boosting (GradientBoostingClassifier)
+ Support Vector Machine (SVC, including RBF kernel)
+ Neural Network (MLPClassifier: hidden layers, ReLU, Adam, learning rate and training loss)
+For each classifier, practice creating a preprocessing pipeline, fitting on training data, predicting on
+validation data and recording metrics. Compare models using the same split. Be familiar with model
+parameters from class examples.
+Unsupervised learning and results
+ K-Means: impute and scale numeric predictors, compare cluster counts using inertia and silhouette
+score, and justify a choice without fitting on outcome labels.
+ PCA: fit preprocessing and PCA on training data, report individual and cumulative explained variance,
+and plot the first two components.
+ Create a pandas results table with training F1 and validation accuracy, precision, recall and F1; sort and
+interpret results.
+
+PAGE 4
+CSCI 330  |  Final Exam Study Guide
+4
+PARTS C & D / 25 POINTS
+Analysis and reflection
+Part C: Experimental analysis (20 points)
+ Compare models using actual numerical results. Recognize possible overfitting from training versus
+validation performance and distinguish validation from independent testing.
+ Design a controlled experiment: state a hypothesis, change one model setting, keep the split and other
+settings fixed, compare results and explain the outcome.
+ Practice identifying and correcting leakage, inappropriate predictors, preprocessing fitted before splitting,
+and invalid group overlap in a flawed ML workflow.
+ Reflect on your CS × Accounting Financial Fraud Detection Final Project: your contribution, what you
+learned, collaboration, leaderboard experience and constructive suggestions. Honest criticism is welcome.
+Part D: Individual reflection (5 points)
+Be ready to explain a concept you learned, a modeling decision you made and verified, and a limitation or
+possible next step. Use your own understanding. Reflection credit is based on specificity, not positive
+opinions.
+Recommended review order
+ Probability and Naive Bayes; evaluation metrics and validation; data preprocessing and decision trees.
+ Linear and logistic regression; feature selection and engineering.
+ K-Means and PCA; SVM and the cloud SVM lab.
+ Random Forest and Gradient Boosting; neural network lecture and lab.
+ Final Project workflows: leakage prevention, group-disjoint validation and model comparison.
+Before you submit
+ Complete Markdown answers and code cells; save executed outputs in the notebook.
+ Check for errors and restart/run all cells if time permits. Submit only the .ipynb file on Sakai. Partial work
+is eligible for partial credit.
+Preparation note: This guide describes skills and topics, not the actual exam questions. No exact exam
+dataset, answers or model scores are provided.

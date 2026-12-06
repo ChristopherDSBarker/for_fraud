@@ -1,0 +1,15 @@
+{
+  "playbook_items": 125,
+  "narrow_items_evidenced": 63,
+  "partial_items": 17,
+  "unchecked_items": 45,
+  "original_workflow_tests_passed": 15,
+  "helper_tests_passed": 3,
+  "bao_erratum_values_verified": 8,
+  "playbook_unchanged": true,
+  "team_sources_unchanged": true,
+  "original_M1_cells_preserved": true,
+  "frozen_models_and_predictions_unchanged": true,
+  "full_project_complete": false,
+  "genuine_blind_reveal_complete": false
+}

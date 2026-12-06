@@ -1,0 +1,85 @@
+[
+  {
+    "milestone": 1,
+    "notebook": "Milestone_1.ipynb",
+    "code_cells": 2,
+    "embedded_images": 1,
+    "handout_pages": [
+      2,
+      5,
+      6,
+      8
+    ]
+  },
+  {
+    "milestone": 2,
+    "notebook": "Milestone_2_Outcome_Label_Design.ipynb",
+    "code_cells": 8,
+    "embedded_images": 1,
+    "handout_pages": [
+      2,
+      4,
+      6
+    ]
+  },
+  {
+    "milestone": 3,
+    "notebook": "Milestone_3_Feature_Design_Profiling.ipynb",
+    "code_cells": 11,
+    "embedded_images": 3,
+    "handout_pages": [
+      2,
+      4,
+      6
+    ]
+  },
+  {
+    "milestone": 4,
+    "notebook": "Milestone_4_Data_Time_Audit.ipynb",
+    "code_cells": 8,
+    "embedded_images": 1,
+    "handout_pages": [
+      2,
+      6,
+      7
+    ]
+  },
+  {
+    "milestone": 5,
+    "notebook": "Milestone_5_Model_Development.ipynb",
+    "code_cells": 21,
+    "embedded_images": 10,
+    "handout_pages": [
+      2,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "milestone": 6,
+    "notebook": "Milestone_6_Blind_Test_and_Reveal.ipynb",
+    "code_cells": 7,
+    "embedded_images": 1,
+    "handout_pages": [
+      2,
+      5,
+      7,
+      10
+    ]
+  },
+  {
+    "milestone": 7,
+    "notebook": "Milestone_7_Integrated_Defense.ipynb",
+    "code_cells": 5,
+    "embedded_images": 1,
+    "handout_pages": [
+      2,
+      3,
+      7,
+      9
+    ]
+  }
+]

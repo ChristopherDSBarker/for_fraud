@@ -1,0 +1,20 @@
+{
+  "paperId": "328f23d28d9cae968f70c56bb57fed1f7f7a13d2",
+  "url": "https://www.semanticscholar.org/paper/328f23d28d9cae968f70c56bb57fed1f7f7a13d2",
+  "title": "Financial Statement Fraud Detection via Large Language Models",
+  "openAccessPdf": {
+    "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/isaf.70021",
+    "status": "BRONZE",
+    "license": null
+  },
+  "authors": [
+    {
+      "authorId": "2421159997",
+      "name": "Zehra Erva Ergun"
+    },
+    {
+      "authorId": "2268365803",
+      "name": "Emre Sefer"
+    }
+  ]
+}

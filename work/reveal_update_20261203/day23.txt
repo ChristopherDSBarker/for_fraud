@@ -1,0 +1,79 @@
+# Day 23 | Student Challenge: Improve Your Fraud Detection Model
+CSCI 330 · Accounting × Computer Science Joint Project
+
+**Your goal:** build on a working neural network baseline and demonstrate meaningful improvements through systematic experimentation. This notebook is a project resource, not a new standalone assignment.
+
+Place `train.csv` beside this notebook and run the cells in order. You may modify and extend the code. The notebook creates its own `predict.py` and submission ZIP. Export in the official competition environment (Python 3.12, scikit-learn 1.7.2 and the previously specified dependencies).
+
+**Challenge: Beat the Instructor’s Model!** A higher leaderboard score is welcome, but a well-designed experiment and an honest explanation of its results matter more than a score alone. Do not use blind-test labels or repeatedly tune against the leaderboard.
+## 1. Start with seven financial features
+The starter set covers profitability (`gross_margin`, `roa`), receivables (`receivables_to_revenue`), cash flow (`cfo_to_net_income`), liquidity (`current_ratio`), sales growth (`revenue_growth`) and inventory growth (`inventory_growth`). It is a starting point, not a guaranteed optimal set.
+
+**Your turn:** discuss these indicators with your Accounting teammates. Which might signal manipulation, and which could reflect normal business conditions? Record your reasoning before changing the feature list. Inspect missing values and distributions. Compare feature sets on the same development folds, not on the holdout. Never include identifiers, labels or information unavailable at prediction time.
+## 2. Keep companies separate
+Reserve a final local holdout before tuning. Use the remaining companies for training and tuning. Do not use the holdout to choose settings.
+## 3. Baseline: impute → scale → MLP
+The pipeline learns preprocessing only from training rows. The MLP minimizes binary log loss; model selection uses the competition ranking metric instead.
+
+AP (average precision) and trapezoidal AUPRC both summarize precision-recall performance but use different integration rules. Some competitions call AP “AUPRC.” Confirm the server implementation and set `SELECTION_METRIC` accordingly in the first code cell. This version defaults to AP because the competition documentation calls its metric average precision; verify the server implementation if available. F1, precision and recall at threshold 0.5 are diagnostics only.
+## 4. Controlled experiments
+Change one setting at a time relative to the baseline. Before running, predict which change might reduce overfitting. A convergence warning means the iteration budget was reached; inspect loss rather than assuming the model is invalid.
+## 5. Select hyperparameters with 3-fold company-disjoint cross-validation
+The earlier single split is a teaching demonstration only. Now evaluate every candidate on the same three folds of the development set. StratifiedGroupKFold attempts to balance class proportions while keeping each company entirely in one fold. The holdout is excluded from all tuning. Each fold fits its own imputer, scaler and MLP from scratch.
+
+Select by mean validation score across folds, not the best individual fold. Report standard deviation as a stability diagnostic (not a confidence interval). Keep the baseline and controlled experiments as explicit candidates. Start with 20 random configurations. Expand or refine the search yourself and justify your choices. More trials can still overfit CV, so do not repeatedly tune against the holdout or leaderboard.
+
+`max_iter` is an upper bound. `tol` and `n_iter_no_change` control training-loss stopping, not AUPRC stopping. The training loss remains log loss.
+## 6. Check the selected model on held-out companies
+Choose using mean CV score only. Refit on development companies, then compare with the baseline refitted on exactly the same rows. Report both AP and trapezoidal AUPRC. A better CV score does not guarantee a better holdout or leaderboard score.
+
+During exploration, use development CV only. Run this holdout check after locking your feature set and model settings. This shared split has been examined in instructor experiments, so it is not a completely fresh external test. Do not use its scores to choose your next experiment.
+## 7. Thresholds are not a leaderboard optimization
+Changing a classification threshold changes precision, recall and F1, but does not change the probability ranking. Submit probabilities, not binary labels.
+## 8. Save the final model and create your submission
+
+**Only `train.csv` is required.** No example ZIP or sample files are needed. Use the official competition environment when exporting (Python 3.12, scikit-learn 1.7.2 and the dependencies from the previous lab). Models saved with different library versions may not load on the server.
+
+### 8.1 Train on all available training rows and save the model
+The winning configuration was selected using mean cross-validation score, not holdout scores. Now refit that configuration on all supplied training rows. Save the fitted pipeline and the ordered feature list together. The pipeline already contains the learned imputer, scaler and neural network. The earlier holdout score is not a new evaluation of this refitted model.
+### 8.2 Create our own `predict.py`
+This cell writes a standalone prediction script directly into the output folder. It follows the competition command-line interface (`--input`, `--model`, `--output`).
+
+**Why does it work with different feature sets?** The script loads `features` from `model.joblib` and selects `df[features]` in the original training order. It never randomly selects features again, never fits preprocessing on blind-test data, and never retrains the model. It outputs the probability of class 1, not a binary label.
+
+If you change your selected financial columns, rerun training and export; the same script works unchanged. If you construct new derived features not already present in the input CSV, you must reproduce that feature construction during prediction.
+### 8.3 Package the two files and submit
+The ZIP contains only `model.joblib` and `predict.py` at its root. Upload the ZIP to the competition website. No training CSV, notebook, or sample predictions should be included. If you change features or parameters, rerun the notebook before submitting.
+## 9. Your Turn: Beat the Instructor’s Model!
+
+Choose meaningful changes rather than simply running the starter notebook unchanged. Use the same development folds when comparing candidates, and record unsuccessful experiments as well as successful ones.
+
+| Direction | Ideas to investigate |
+|---|---|
+| Feature selection | Replace or add indicators with accounting justification. |
+| Preprocessing | Try RobustScaler, missing-value indicators, or fold-fitted outlier treatment. |
+| Architecture | Compare network depth and width. |
+| Hyperparameters | Refine learning rate, regularization and iteration budget. |
+| Alternative models | Compare a random forest or gradient boosting using the same folds. |
+| Ensembles | Combine probabilities; validate the combination before submission. |
+
+If you change preprocessing, keep it inside the fitted pipeline. If you create derived features or change the model interface, update and test `predict.py` accordingly.
+
+### Experiment log
+Fill in this table as your team works. Use mean CV AP (the competition documentation calls this AUPRC) and fold standard deviation; record holdout only for the locked final model.
+
+| Experiment | Change and rationale | Mean CV AP | Fold SD | Interpretation |
+|---|---|---|---|---|
+| Starter baseline | No changes | | | |
+| Experiment 1 | | | | |
+| Experiment 2 | | | | |
+| Final candidate | | | | |
+
+### Discuss in your final presentation and report
+- What did your team change relative to the starter model, and why?
+- How did accounting knowledge inform feature selection and interpretation?
+- How did you control for data leakage and overfitting?
+- What evidence supports your final choice? Did the improvements generalize?
+- What did each team member contribute? All members should be able to explain the final model.
+
+Simply running the provided notebook without meaningful modifications does not demonstrate an independent contribution. A negative result is valuable when supported by a sound experiment and clear reasoning. Follow the existing project submission and presentation instructions.

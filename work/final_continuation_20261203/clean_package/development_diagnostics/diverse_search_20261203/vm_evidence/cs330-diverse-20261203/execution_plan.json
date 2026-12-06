@@ -1,0 +1,22 @@
+{
+  "prepared_utc": "2026-12-03T20:52:40.902782+00:00",
+  "vm": "instance-20261124-210821",
+  "zone": "us-central1-c",
+  "project": "erudite-nation-515720-d9",
+  "credit_balance_displayed_usd": 48.47,
+  "credit_status": "Available; any service on the billing account; expiration September 1, 2027",
+  "credit_authorization": "Do not exceed existing credits",
+  "vm_machine": "e2-standard-4, 4 vCPUs, 16 GB, no GPU",
+  "published_compute_hourly_usd": 0.13402284,
+  "price_source": "https://cloud.google.com/products/compute/pricing/general-purpose",
+  "conservative_total_session_allowance_usd": 1.0,
+  "vm_max_duration_hours": 1,
+  "termination_action": "Stop",
+  "guard_saved_and_verified_while_stopped": true,
+  "job_limit_seconds": 2400,
+  "deadline_scope": "Bounded run, not an unbounded claim of maximum attainable performance",
+  "leaderboard_policy": "No submissions; no hidden-public feedback enters model search",
+  "local_dry_run": "12 families/representations exercised; maximum native/portable difference 7.327471962526033e-15",
+  "trial_scope": "12 base configurations and 6 fixed ensemble recipes; two outer repeats of five grouped folds, inner selection with three grouped folds; full-population five-fold grouped selection of final recipe",
+  "population": "Combined official train+validation, 1586 rows/400 positives/1028 companies; historical inspection disclosed, not an untouched external test"
+}

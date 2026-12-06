@@ -1,0 +1,3 @@
+split,rows,firms,first_year,last_year,positives,base_rate,duplicate_firm_years
+train,1309,848,2009,2018,324,0.2475171886936593,0
+validation,277,180,2009,2018,76,0.2743682310469314,0

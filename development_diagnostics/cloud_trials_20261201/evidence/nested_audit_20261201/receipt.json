@@ -1,0 +1,21 @@
+{
+  "completed_utc": "2026-12-01T12:33:25.739033+00:00",
+  "fit_count": 920,
+  "inner_fits": 900,
+  "outer_folds": 5,
+  "seconds": 191.732688166,
+  "artifacts": {
+    "summary.csv": "0aef6fccfe499be89f965dcc3294e363d549648c3b51ee63c8cd7d951fcde6cc",
+    "split_checks.csv": "2d1c7bb6e5dd57ad1748c0bc563ad200f427b71a352b9375d033bc4caed67523",
+    "selections.csv": "00117ad0fdd9dfa4df24432a5f7f8cd1bcf7099e49be0071dd62d5420a4118c5",
+    "outer_metrics.csv": "6c8cd96ca32b7c0e802bed024c7d4627a34002a1a2b849699acbb268a8b3cc80",
+    "inner_metrics.csv": "c97a7a17aa42b2951014b1dbb0a2f973e6bdaac05786dd500b7924ab0cbf9b2b",
+    "bootstrap_differences.csv": "75c95c53dc443c347dc87c6cf55d263c65b17e9acf772b275e7fbfc37c663250",
+    "protocol.json": "a60bee326b5e0b2a7acca5c4b99c730a177609f0c7c09b8ab68608970599d29a",
+    "conditional_intervals.csv": "9c583633caff296b621ba6ed91bc590d4066709f1ec2a86569a1fb04bb7bdb7f",
+    "outer_predictions.csv": "9e050bcff1803582adf3ef9f0337f19b3f1d760132f025da03f2430389ae0053",
+    "precision_at_k.csv": "bcd0163baa679a330514834facc457afaecf4cf2fc513259f0220bd68f16f0b3"
+  },
+  "frozen_models_changed": false,
+  "public_feedback_used_in_code": false
+}

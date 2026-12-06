@@ -1,0 +1,17 @@
+{
+  "reveal_tests_passed": 10,
+  "integration_input": "Synthetic identifiers and outcomes only; temporary outputs discarded",
+  "report_rendered_pages": 9,
+  "presentation_slides": 18,
+  "changed_slides_visually_reviewed": true,
+  "source_bundle_cloned_and_commit_verified": "a7178fe1de2d66aa2ebf1fe0d2de42e9c32d7f0f",
+  "genuine_blind_metrics_available": false,
+  "full_project_complete": false,
+  "remaining": [
+    "Genuine blind label reveal, evaluation and Accounting case review",
+    "Full-text extension benchmark/metric evidence and recorded joint judgment",
+    "Unverified faculty label/source timing rules",
+    "Actual submission and oral defense; proposed roles do not establish delivery"
+  ],
+  "presentation_package_integrity": "pass: 18 slides, zero structural findings"
+}

@@ -1,0 +1,5 @@
+feature,proposed_formula,n_testable,agreement_pct,action
+roa,net_income / total_assets,1252,10.86261980830671,Preserve supplied field; source definition/value discrepancy requires interpretation
+accruals,net_income - operating_cash_flow,1248,0.2403846153846154,Team PDF gives conflicting unscaled/scaled descriptions; do not overwrite data
+accruals,(net_income - operating_cash_flow) / total_assets,1240,10.806451612903226,Team PDF gives conflicting unscaled/scaled descriptions; do not overwrite data
+asset_growth,total_assets_t / total_assets_t-1 - 1; within supplied train,360,100.0,Sparse supplied history limits this check; preserve existing growth field

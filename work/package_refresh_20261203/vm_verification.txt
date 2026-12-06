@@ -1,0 +1,51 @@
+{
+  "trials_recomputed": 150,
+  "fold_fits_documented": 3750,
+  "baselines_recomputed": 2,
+  "metric_tolerance": 1e-12,
+  "passes": [
+    {
+      "pass_number": 1,
+      "trials": 30,
+      "fold_fits": 750,
+      "best": "P1_05",
+      "ap": 0.3417734167555352,
+      "eligible": false
+    },
+    {
+      "pass_number": 2,
+      "trials": 30,
+      "fold_fits": 750,
+      "best": "P2_16",
+      "ap": 0.333582520555651,
+      "eligible": false
+    },
+    {
+      "pass_number": 3,
+      "trials": 30,
+      "fold_fits": 750,
+      "best": "P3_25",
+      "ap": 0.3322830195037226,
+      "eligible": false
+    },
+    {
+      "pass_number": 4,
+      "trials": 30,
+      "fold_fits": 750,
+      "best": "P4_11",
+      "ap": 0.3390213115102615,
+      "eligible": false
+    },
+    {
+      "pass_number": 5,
+      "trials": 30,
+      "fold_fits": 750,
+      "best": "P5_10",
+      "ap": 0.3622008090187375,
+      "eligible": false
+    }
+  ],
+  "protected_files_unchanged": 65,
+  "no_models_fitted_by_verifier": true,
+  "conditional_intervals": "Copied from VM receipts, not independently recomputed by this metric verifier"
+}

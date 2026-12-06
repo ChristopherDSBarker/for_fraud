@@ -1,0 +1,10 @@
+{
+  "command": "python3 -m unittest -v test_risk_workflow",
+  "return_code": 0,
+  "passed_tests": 15,
+  "recorded_utc": "2026-11-18T03:26:25.507397+00:00",
+  "synthetic_lifecycle_test": true,
+  "actual_blind_data_used": false,
+  "workflow_sha256": "03fe135cf1702e2c2a7c2ddc40285661051c9ad30fb5cae6b42b2596003e09b8",
+  "test_module_sha256": "1089acb822e8b3931b1d77f33283a6eface968099bf16067055d9d80246f8a06"
+}

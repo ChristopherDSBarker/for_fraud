@@ -1,0 +1,9 @@
+model,metric,notebook_value,official_value,match,source,table
+"RUSBoost, raw inputs",AUC,0.7228,0.7228,True,https://doi.org/10.1111/1475-679X.12454,"Table 1 Panel B, 2003–2008"
+"RUSBoost, raw inputs",NDCG@top1pct,0.0237,0.0237,True,https://doi.org/10.1111/1475-679X.12454,"Table 1 Panel B, 2003–2008"
+"Logistic regression, raw inputs",AUC,0.6842,0.6842,True,https://doi.org/10.1111/1475-679X.12454,"Table 1 Panel B, 2003–2008"
+"Logistic regression, raw inputs",NDCG@top1pct,0.0042,0.0042,True,https://doi.org/10.1111/1475-679X.12454,"Table 1 Panel B, 2003–2008"
+"Logistic regression, ratios",AUC,0.6711,0.6711,True,https://doi.org/10.1111/1475-679X.12454,"Table 1 Panel B, 2003–2008"
+"Logistic regression, ratios",NDCG@top1pct,0.0273,0.0273,True,https://doi.org/10.1111/1475-679X.12454,"Table 1 Panel B, 2003–2008"
+"SVM, financial kernel",AUC,0.6195,0.6195,True,https://doi.org/10.1111/1475-679X.12454,"Table 1 Panel B, 2003–2008"
+"SVM, financial kernel",NDCG@top1pct,0.0199,0.0199,True,https://doi.org/10.1111/1475-679X.12454,"Table 1 Panel B, 2003–2008"

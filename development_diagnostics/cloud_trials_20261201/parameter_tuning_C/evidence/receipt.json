@@ -1,0 +1,91 @@
+{
+  "state": "COMPLETED",
+  "created_utc": "2026-12-02T05:05:52.361718+00:00",
+  "configurations": 30,
+  "fits": 616,
+  "seconds": 129.99639533200025,
+  "selected": "C14",
+  "selected_specification": {
+    "trial": "C14",
+    "kind": "boost",
+    "block": "revenue",
+    "params": {
+      "learning_rate": 0.03,
+      "max_iter": 300,
+      "max_depth": 2,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 30,
+      "l2_regularization": 10.0,
+      "early_stopping": false
+    }
+  },
+  "nested_summary": [
+    {
+      "arm": "fixed_A22",
+      "mean_outer_ap": 0.38672673745740527,
+      "outer_sd": 0.02517209383382116,
+      "pooled_ap": 0.37188741877373926,
+      "precision_at_25": 0.56
+    },
+    {
+      "arm": "fixed_B29",
+      "mean_outer_ap": 0.3923586711286545,
+      "outer_sd": 0.04985122727140484,
+      "pooled_ap": 0.3711309637690978,
+      "precision_at_25": 0.72
+    },
+    {
+      "arm": "nested_selection",
+      "mean_outer_ap": 0.3795116611565046,
+      "outer_sd": 0.03932916697823416,
+      "pooled_ap": 0.35895212440102364,
+      "precision_at_25": 0.68
+    }
+  ],
+  "conditional_intervals": [
+    {
+      "comparison": "nested_selection minus fixed_A22",
+      "draws": 1000,
+      "lower": -0.04972481435423019,
+      "upper": 0.023104144289310853,
+      "scope": "conditional on fixed OOF scores; historical adaptation and retraining variation excluded"
+    },
+    {
+      "comparison": "nested_selection minus fixed_B29",
+      "draws": 1000,
+      "lower": -0.02659164394707329,
+      "upper": 0.0029118434947180394,
+      "scope": "conditional on fixed OOF scores; historical adaptation and retraining variation excluded"
+    }
+  ],
+  "training_sha256": "75a6c92670ec336dc8509e81e670daebeebbe6d7d06c2ce9920a3843fd611441",
+  "runtime": {
+    "python": "3.12.16",
+    "sklearn": "1.7.2",
+    "numpy": "2.3.4",
+    "pandas": "2.3.3"
+  },
+  "full_train_export_max_error": 0.0,
+  "candidate_zip_sha256": "144c2e36e821823f75c02cef83e2a54ba3ca3a76b853db6dd3877df39f0b5c05",
+  "submitted": false,
+  "blind_or_validation_read": false,
+  "frozen_models_changed": false,
+  "clock_note": "VM wall clock is recorded verbatim; compare to client date separately, do not backdate.",
+  "artifacts": {
+    "nested_summary.csv": "bbb514d4ced5d7ac7a673ff0254ecc7ef50bc66706a494b7f4ec94316ed92c7c",
+    "nested_inner.csv": "bfd78e1f0d77657e4f46f1e6b990383bc0f1e382b26d8a882cc57324b35755e0",
+    "conditional_intervals.csv": "04788b8b725224b3135ce11948624a5564b2c8f4bf8ba9b5afe940c7576863f4",
+    "nested_splits.csv": "7f2453d9f08952f861f20ec64680ffd87ea9939c7a8500767994c189fb8de7c2",
+    "oof_predictions.csv": "6d43ca942a9203fc79062f59092d96a81f1fa91578bf7610d4c76d45c63ee1e1",
+    "interface_predictions.csv": "9a6e697fb9e94554d764572a99e9dbff60f0d36cb0e170bcefc336b18ce5cca8",
+    "protocol.json": "3eae7ea5497fa3aa1cfae85e9081f40a021f234d786466a371561632c178e2a5",
+    "export_parity.csv": "433fc93cafe827691daae8451fe91ab25d31c75e766056d9a34a9224e0e53eb5",
+    "summary.csv": "1feaca45e16b832ddd6de1f82fcc220b4ddd702a01476618be9e4d84e8dddb8f",
+    "Team5_C_Candidate.zip": "144c2e36e821823f75c02cef83e2a54ba3ca3a76b853db6dd3877df39f0b5c05",
+    "interface_probes.csv": "133d4a3ca9cf9bd0bc5740d2ca3d272af07fe2cb9f78eab8f6cd4f3ccc6c81e8",
+    "fold_metrics.csv": "7c07d1d0e38e4b75d75fbf6a0857b752afffa50fd68a7964df94ba77ac5aa945",
+    "nested_choices.csv": "dba713101df169f503c25f619bb25b37ccb8ca129226b25b3b6fc5719a5aaa61",
+    "nested_predictions.csv": "90d54e50b82230798d7c304ada1b35c9ed4a7867a4f93718c78b4f2666026f13",
+    "model.json": "a157b556b2fb16bb9e38385ea949318bbefa7bf762c60d2ad0c24a6f0fdb7903"
+  }
+}

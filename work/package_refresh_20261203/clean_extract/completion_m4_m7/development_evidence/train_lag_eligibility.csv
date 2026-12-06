@@ -1,0 +1,1310 @@
+observation_id,CIK,fiscal_year,AAER_related,source_year,source_observation_id,accounts_receivable,asset_growth,roa,accruals,target_reference_date,source_reference_date,eligibility_reason,eligible
+OBS000007,1009356,2014,1,,,,,,,2015-03-02,,no exact prior-year row in supplied split,False
+OBS000008,1011006,2014,1,,,,,,,2015-02-27,,no exact prior-year row in supplied split,False
+OBS000009,1011662,2013,1,,,,,,,2014-03-28,,no exact prior-year row in supplied split,False
+OBS000010,1018724,2016,1,,,,,,,2017-02-10,,no exact prior-year row in supplied split,False
+OBS000011,1018724,2017,1,2016.0,OBS000010,8339000000.0,0.2744025426318683,0.0318584308614272,-0.1890813323838061,2018-02-02,2017-02-10,eligible for relative-date sensitivity experiment only,True
+OBS000012,1018724,2018,1,2017.0,OBS000011,13164000000.0,0.5744226757152107,0.0282517977569954,-0.1434572823130519,2019-02-01,2018-02-02,eligible for relative-date sensitivity experiment only,True
+OBS000013,1030916,2011,1,,,,,,,2012-04-11,,no exact prior-year row in supplied split,False
+OBS000014,1030916,2012,1,2011.0,OBS000013,,23.25793206420306,-23.075148523630773,-22.621944551177844,2013-04-26,2012-04-11,eligible for relative-date sensitivity experiment only,True
+OBS000015,1030916,2013,1,2012.0,OBS000014,,1.0013925862095494,-5.4225986470239915,-1.636065346844295,2014-04-15,2013-04-26,eligible for relative-date sensitivity experiment only,True
+OBS000016,1030916,2017,1,,,,,,,2018-10-09,,no exact prior-year row in supplied split,False
+OBS000020,1032975,2011,1,,,,,,,2011-05-27,,no exact prior-year row in supplied split,False
+OBS000021,1032975,2013,1,,,,,,,2013-05-30,,no exact prior-year row in supplied split,False
+OBS000022,1035976,2010,1,,,,,,,2012-08-10,,no exact prior-year row in supplied split,False
+OBS000025,1043604,2009,1,,,,,,,2010-02-26,,no exact prior-year row in supplied split,False
+OBS000026,1043604,2010,1,2009.0,OBS000025,458652000.0,0.0560599531871384,0.0158346373336299,-0.0919090807955065,2011-02-25,2010-02-26,eligible for relative-date sensitivity experiment only,True
+OBS000027,1043604,2011,1,2010.0,OBS000026,596622000.0,0.1156202360840461,0.0770205019095019,-0.0241538950339996,2012-02-24,2011-02-25,eligible for relative-date sensitivity experiment only,True
+OBS000028,1043604,2012,1,2011.0,OBS000027,577386000.0,0.1790264141397859,0.0460810297343801,-0.0608714516967054,2013-02-26,2012-02-24,eligible for relative-date sensitivity experiment only,True
+OBS000029,1043604,2013,1,2012.0,OBS000028,438400000.0,-0.0151965880795126,0.0188232491855033,-0.0460135083306755,2014-02-26,2013-02-26,eligible for relative-date sensitivity experiment only,True
+OBS000032,1045810,2009,1,,,,,,,2010-03-18,,no exact prior-year row in supplied split,False
+OBS000033,1045810,2010,1,2009.0,OBS000032,374963000.0,0.0701910361542434,-0.0196022717033955,-0.1602486504643094,2011-03-16,2010-03-18,eligible for relative-date sensitivity experiment only,True
+OBS000035,1057083,2012,1,,,,,,,2013-04-02,,no exact prior-year row in supplied split,False
+OBS000038,1065088,2015,1,,,,,,,2016-02-01,,no exact prior-year row in supplied split,False
+OBS000039,1066119,2017,1,,,,,,,2018-03-19,,no exact prior-year row in supplied split,False
+OBS000040,1066923,2015,1,,,,,,,2016-11-28,,no exact prior-year row in supplied split,False
+OBS000041,1066923,2016,1,2015.0,OBS000040,50062300.0,-0.0323189698700042,0.0107258483194338,-0.3685238467020896,2017-04-17,2016-11-28,eligible for relative-date sensitivity experiment only,True
+OBS000042,1072379,2018,1,,,,,,,2019-04-02,,no exact prior-year row in supplied split,False
+OBS000043,1572386,2014,1,,,,,,,2015-03-31,,no exact prior-year row in supplied split,False
+OBS000044,1076700,2011,1,,,,,,,2012-03-30,,no exact prior-year row in supplied split,False
+OBS000047,1080360,2010,1,,,,,,,2011-11-21,,no exact prior-year row in supplied split,False
+OBS000048,1080360,2011,1,2010.0,OBS000047,84147126.0,,0.1811158963941376,0.1053766482353091,2011-11-21,2011-11-21,eligible for relative-date sensitivity experiment only,True
+OBS000049,108385,2017,1,,,,,,,2017-06-29,,no exact prior-year row in supplied split,False
+OBS000051,1088033,2009,1,,,,,,,2011-02-24,,no exact prior-year row in supplied split,False
+OBS000059,1092492,2012,1,,,,,,,2013-02-28,,no exact prior-year row in supplied split,False
+OBS000061,1094739,2017,1,,,,,,,2017-06-16,,no exact prior-year row in supplied split,False
+OBS000062,1094831,2015,1,,,,,,,2016-02-29,,no exact prior-year row in supplied split,False
+OBS000063,1094831,2016,1,2015.0,OBS000062,,0.4508432362446373,0.0376081503507336,-0.0255320625736642,2017-02-28,2016-02-29,eligible for relative-date sensitivity experiment only,True
+OBS000066,1096938,2017,1,,,,,,,2018-04-17,,no exact prior-year row in supplied split,False
+OBS000067,1096938,2018,1,2017.0,OBS000066,447970.0,3.130542947370559,-1.8504654030293255,-0.5721161934129093,2019-04-01,2018-04-17,eligible for relative-date sensitivity experiment only,True
+OBS000069,1100778,2018,1,,,,,,,2019-04-01,,no exact prior-year row in supplied split,False
+OBS000070,1101680,2016,1,,,,,,,2017-09-28,,no exact prior-year row in supplied split,False
+OBS000071,1108645,2017,1,,,,,,,2018-03-30,,no exact prior-year row in supplied split,False
+OBS000072,1109357,2016,1,,,,,,,2017-02-13,,no exact prior-year row in supplied split,False
+OBS000074,1110647,2017,1,,,,,,,2017-08-18,,no exact prior-year row in supplied split,False
+OBS000075,1110783,2009,1,,,,,,,2010-10-27,,no exact prior-year row in supplied split,False
+OBS000076,1110783,2010,1,2009.0,OBS000075,1556000000.0,,0.1179728142305756,-0.007663478212228,2010-10-27,2010-10-27,eligible for relative-date sensitivity experiment only,True
+OBS000077,1110783,2011,1,2010.0,OBS000076,1590000000.0,-0.0005593779716954,0.0620523724261414,-0.0161705461056401,2011-11-14,2010-10-27,eligible for relative-date sensitivity experiment only,True
+OBS000079,1111817,2011,1,,,,,,,2012-09-13,,no exact prior-year row in supplied split,False
+OBS000080,1111817,2012,1,2011.0,OBS000079,23883000.0,,0.2294798851100419,-0.0620259417134703,2012-09-13,2012-09-13,eligible for relative-date sensitivity experiment only,True
+OBS000081,1119639,2009,1,,,,,,,2010-05-20,,no exact prior-year row in supplied split,False
+OBS000082,1119639,2010,1,2009.0,OBS000081,8115000000.0,0.5933012450773698,0.1032196708235546,-0.0496801803874649,2011-05-26,2010-05-20,eligible for relative-date sensitivity experiment only,True
+OBS000083,1120295,2012,1,,,,,,,2013-04-04,,no exact prior-year row in supplied split,False
+OBS000084,1120295,2013,1,2012.0,OBS000083,103523000.0,0.2912397335085985,0.062543165239978,-0.0479515943967047,2014-06-23,2013-04-04,eligible for relative-date sensitivity experiment only,True
+OBS000085,1121404,2015,1,,,,,,,2018-03-16,,no exact prior-year row in supplied split,False
+OBS000086,1122063,2016,1,,,,,,,2017-05-11,,no exact prior-year row in supplied split,False
+OBS000087,1122063,2017,1,2016.0,OBS000086,7019576.0,2.009519065916375,-0.635329590713787,0.5447912357930821,2018-04-18,2017-05-11,eligible for relative-date sensitivity experiment only,True
+OBS000088,1123541,2010,1,,,,,,,2012-03-15,,no exact prior-year row in supplied split,False
+OBS000089,1123541,2011,1,2010.0,OBS000088,,,-0.0019355026201987,0.0229334679385507,2012-03-15,2012-03-15,eligible for relative-date sensitivity experiment only,True
+OBS000092,1124827,2013,1,,,,,,,2014-03-31,,no exact prior-year row in supplied split,False
+OBS000094,1129633,2010,1,,,,,,,2012-03-15,,no exact prior-year row in supplied split,False
+OBS000095,1129633,2011,1,2010.0,OBS000094,,,-597.6577508146645,11640.096194437989,2012-03-15,2012-03-15,eligible for relative-date sensitivity experiment only,True
+OBS000100,1135152,2012,1,,,,,,,2013-02-22,,no exact prior-year row in supplied split,False
+OBS000101,1135152,2013,1,2012.0,OBS000100,1765500000.0,0.3820885038632637,0.0845300229017387,0.0573231504142954,2014-02-21,2013-02-22,eligible for relative-date sensitivity experiment only,True
+OBS000102,1135152,2014,1,2013.0,OBS000101,2067200000.0,0.1190431821646986,0.0801694847503697,-0.0470080345365151,2015-02-20,2014-02-21,eligible for relative-date sensitivity experiment only,True
+OBS000103,1136869,2015,1,,,,,,,2016-02-29,,no exact prior-year row in supplied split,False
+OBS000104,1137091,2014,1,,,,,,,2015-03-13,,no exact prior-year row in supplied split,False
+OBS000105,1144354,2012,1,,,,,,,2013-03-01,,no exact prior-year row in supplied split,False
+OBS000106,1144354,2013,1,2012.0,OBS000105,180448000.0,0.3626828340768711,0.0934373748081129,-0.1502494088283989,2014-02-28,2013-03-01,eligible for relative-date sensitivity experiment only,True
+OBS000107,1144354,2014,1,2013.0,OBS000106,200040000.0,0.1068226020206193,0.0917606678807902,-0.0390962579045922,2015-03-02,2014-02-28,eligible for relative-date sensitivity experiment only,True
+OBS000108,1144354,2015,1,2014.0,OBS000107,234104000.0,0.5414476205285987,0.0296135009383421,-0.0516748117852625,2016-02-29,2015-03-02,eligible for relative-date sensitivity experiment only,True
+OBS000109,1158172,2013,1,,,,,,,2014-02-18,,no exact prior-year row in supplied split,False
+OBS000110,1158172,2014,1,2013.0,OBS000109,90040000.0,0.0800273414862475,-0.0066666857170616,-0.1340395314745863,2015-02-20,2014-02-18,eligible for relative-date sensitivity experiment only,True
+OBS000111,1158863,2016,1,,,,,,,2017-02-23,,no exact prior-year row in supplied split,False
+OBS000114,1171012,2012,1,,,,,,,2013-02-26,,no exact prior-year row in supplied split,False
+OBS000117,1180262,2012,1,,,,,,,2013-02-19,,no exact prior-year row in supplied split,False
+OBS000118,1180262,2013,1,2012.0,OBS000117,116139000.0,0.178214213851525,0.3029630624290312,-0.0575172063071222,2014-02-18,2013-02-19,eligible for relative-date sensitivity experiment only,True
+OBS000119,1180262,2014,1,2013.0,OBS000118,100326000.0,0.4517501748883765,0.252546590244025,-0.1174585202907379,2015-02-26,2014-02-18,eligible for relative-date sensitivity experiment only,True
+OBS000120,1180262,2015,1,2014.0,OBS000119,83600000.0,-0.0399405587013143,0.1273356995141485,-0.0836117469760865,2016-02-25,2015-02-26,eligible for relative-date sensitivity experiment only,True
+OBS000121,1180262,2016,1,2015.0,OBS000120,69900000.0,0.0433702471683017,0.1397543686119353,-0.1193537751401252,2017-02-23,2016-02-25,eligible for relative-date sensitivity experiment only,True
+OBS000125,1227654,2016,1,,,,,,,2017-03-01,,no exact prior-year row in supplied split,False
+OBS000126,1276591,2011,1,,,,,,,2012-03-15,,no exact prior-year row in supplied split,False
+OBS000127,1277151,2010,1,,,,,,,2012-03-12,,no exact prior-year row in supplied split,False
+OBS000128,1277151,2011,1,2010.0,OBS000127,,,0.0436227263442749,-0.0463986257521761,2012-03-12,2012-03-12,eligible for relative-date sensitivity experiment only,True
+OBS000129,1277151,2012,1,2011.0,OBS000128,,-0.0365992441129491,0.0583634556707319,-0.0426175611180825,2013-02-26,2012-03-12,eligible for relative-date sensitivity experiment only,True
+OBS000130,1286681,2016,1,,,,,,,2017-02-28,,no exact prior-year row in supplied split,False
+OBS000134,1302028,2014,1,,,,,,,2015-03-16,,no exact prior-year row in supplied split,False
+OBS000135,1302028,2016,1,,,,,,,2017-03-10,,no exact prior-year row in supplied split,False
+OBS000136,1302028,2017,1,2016.0,OBS000135,47267000.0,-0.218053007687049,-0.0970408877198841,-0.0854820925614406,2018-04-11,2017-03-10,eligible for relative-date sensitivity experiment only,True
+OBS000137,1304730,2018,1,,,,,,,2018-10-15,,no exact prior-year row in supplied split,False
+OBS000145,1326252,2010,1,,,,,,,2012-06-12,,no exact prior-year row in supplied split,False
+OBS000146,1326252,2011,1,2010.0,OBS000145,,,-75.38099878613804,-74.99622164093621,2012-06-12,2012-06-12,eligible for relative-date sensitivity experiment only,True
+OBS000147,1326396,2010,1,,,,,,,2012-04-13,,no exact prior-year row in supplied split,False
+OBS000148,1329011,2010,1,,,,,,,2012-03-12,,no exact prior-year row in supplied split,False
+OBS000149,1329011,2011,1,2010.0,OBS000148,,,0.0317478112979516,-0.0354239562674403,2012-03-12,2012-03-12,eligible for relative-date sensitivity experiment only,True
+OBS000150,1329011,2012,1,2011.0,OBS000149,,-0.0300751036753601,0.0284706460843613,-0.0398632298071604,2013-03-06,2012-03-12,eligible for relative-date sensitivity experiment only,True
+OBS000157,1334478,2014,1,,,,,,,2015-02-17,,no exact prior-year row in supplied split,False
+OBS000158,1334478,2015,1,2014.0,OBS000157,52856000.0,0.0729233715873589,0.0641325668931149,-0.1453207007020653,2016-02-26,2015-02-17,eligible for relative-date sensitivity experiment only,True
+OBS000159,1334478,2016,1,2015.0,OBS000158,60044000.0,0.1988820930028387,0.0809976310255796,-0.0816231467433256,2017-03-31,2016-02-26,eligible for relative-date sensitivity experiment only,True
+OBS000161,1336917,2010,1,,,,,,,2011-02-24,,no exact prior-year row in supplied split,False
+OBS000162,1336917,2015,1,,,,,,,2016-02-22,,no exact prior-year row in supplied split,False
+OBS000163,1336917,2016,1,2015.0,OBS000162,433638000.0,0.3693490902269742,0.0937041887532652,0.1114737903010546,2017-02-23,2016-02-22,eligible for relative-date sensitivity experiment only,True
+OBS000164,1336917,2017,1,2016.0,OBS000163,622685000.0,0.270288612360138,0.0789098375291771,-0.0145881514105671,2018-02-28,2017-02-23,eligible for relative-date sensitivity experiment only,True
+OBS000165,1340122,2017,1,,,,,,,2018-04-02,,no exact prior-year row in supplied split,False
+OBS000166,1340122,2018,1,2017.0,OBS000165,265400000.0,-0.0133568178482312,-0.0383450314000738,-0.0285555966014037,2019-03-07,2018-04-02,eligible for relative-date sensitivity experiment only,True
+OBS000168,1355128,2010,1,,,,,,,2012-05-14,,no exact prior-year row in supplied split,False
+OBS000169,1355128,2011,1,2010.0,OBS000168,31687000.0,,-0.3363653675968141,-0.0382327571721426,2012-05-14,2012-05-14,eligible for relative-date sensitivity experiment only,True
+OBS000170,1355128,2012,1,2011.0,OBS000169,72543000.0,3.0182258118719822,-0.0788754654308751,0.3234978971900029,2013-10-07,2012-05-14,eligible for relative-date sensitivity experiment only,True
+OBS000171,1357615,2013,1,,,,,,,2014-02-27,,no exact prior-year row in supplied split,False
+OBS000172,1360886,2017,1,,,,,,,2018-03-28,,no exact prior-year row in supplied split,False
+OBS000173,1361538,2013,1,,,,,,,2014-03-03,,no exact prior-year row in supplied split,False
+OBS000174,1361538,2014,1,2013.0,OBS000173,304955000.0,0.128313038883943,0.0753620263383621,-0.0031010646349462,2015-03-16,2014-03-03,eligible for relative-date sensitivity experiment only,True
+OBS000175,1365555,2013,1,,,,,,,2014-03-03,,no exact prior-year row in supplied split,False
+OBS000176,1365916,2018,1,,,,,,,2019-10-04,,no exact prior-year row in supplied split,False
+OBS000177,1375365,2015,1,,,,,,,2015-09-10,,no exact prior-year row in supplied split,False
+OBS000178,1375365,2016,1,2015.0,OBS000177,322594000.0,0.3685480174551847,0.1080124741932439,0.1553431516530639,2016-08-26,2015-09-10,eligible for relative-date sensitivity experiment only,True
+OBS000179,1375365,2017,1,2016.0,OBS000178,288941000.0,0.069545213886103,0.0638651348824093,-0.031469236843517,2019-05-17,2016-08-26,eligible for relative-date sensitivity experiment only,True
+OBS000180,1376339,2013,1,,,,,,,2014-03-04,,no exact prior-year row in supplied split,False
+OBS000181,1376339,2017,1,,,,,,,2020-03-17,,no exact prior-year row in supplied split,False
+OBS000182,1382231,2018,1,,,,,,,2019-10-18,,no exact prior-year row in supplied split,False
+OBS000187,1390478,2013,1,,,,,,,2014-03-17,,no exact prior-year row in supplied split,False
+OBS000191,1413257,2010,1,,,,,,,2012-11-09,,no exact prior-year row in supplied split,False
+OBS000192,1413257,2011,1,2010.0,OBS000191,284000.0,-0.1936058715362187,-0.0326559513320306,-0.0275730338256846,2012-01-13,2012-11-09,source reference later than target reference,False
+OBS000193,1413257,2012,1,2011.0,OBS000192,1122810000.0,,,,2012-11-09,2012-01-13,eligible for relative-date sensitivity experiment only,True
+OBS000194,1413257,2013,1,2012.0,OBS000193,152816000.0,,-0.0030622093426595,-0.0380634081805778,2013-10-18,2012-11-09,eligible for relative-date sensitivity experiment only,True
+OBS000195,1415684,2010,1,,,,,,,2011-09-27,,no exact prior-year row in supplied split,False
+OBS000196,1415684,2011,1,2010.0,OBS000195,426761.0,9.190825571248263,-13.098689283476752,-10.558195760084391,2012-04-16,2011-09-27,eligible for relative-date sensitivity experiment only,True
+OBS000197,1415684,2012,1,2011.0,OBS000196,2569092.0,0.8545252612936289,-5.994753002693795,-4.50082237805598,2013-04-01,2012-04-16,eligible for relative-date sensitivity experiment only,True
+OBS000198,1415684,2013,1,2012.0,OBS000197,3302344.0,0.3409741092576328,-3.208842400926787,-3.0907342890435885,2014-03-31,2013-04-01,eligible for relative-date sensitivity experiment only,True
+OBS000199,1415684,2014,1,2013.0,OBS000198,13741180.0,6.707965165433746,-0.6013785149835069,-0.2628913650966086,2015-03-16,2014-03-31,eligible for relative-date sensitivity experiment only,True
+OBS000200,1415684,2015,1,2014.0,OBS000199,16644000.0,0.2722187728537701,-0.2334244980428253,-0.1636772850287278,2016-03-17,2015-03-16,eligible for relative-date sensitivity experiment only,True
+OBS000201,1415684,2017,1,,,,,,,2018-04-02,,no exact prior-year row in supplied split,False
+OBS000202,1415684,2018,1,2017.0,OBS000201,16668000.0,-0.0079188174565931,-0.323105915609081,-0.1720208474426548,2020-08-25,2018-04-02,eligible for relative-date sensitivity experiment only,True
+OBS000203,1418121,2010,1,,,,,,,2012-03-12,,no exact prior-year row in supplied split,False
+OBS000204,1418121,2011,1,2010.0,OBS000203,,,0.0093113058738491,-0.0128875987862139,2012-03-12,2012-03-12,eligible for relative-date sensitivity experiment only,True
+OBS000205,1418121,2012,1,2011.0,OBS000204,,-0.0257597331411925,0.0406091370558375,-0.0267230727588108,2013-03-07,2012-03-12,eligible for relative-date sensitivity experiment only,True
+OBS000206,1422109,2013,1,,,,,,,2014-03-03,,no exact prior-year row in supplied split,False
+OBS000207,1422109,2014,1,2013.0,OBS000206,5844119.0,4.78250339567695,-0.5025442673237683,-0.2664027769733055,2015-03-16,2014-03-03,eligible for relative-date sensitivity experiment only,True
+OBS000220,1429393,2018,1,,,,,,,2019-04-10,,no exact prior-year row in supplied split,False
+OBS000225,1441693,2013,1,,,,,,,2014-03-25,,no exact prior-year row in supplied split,False
+OBS000226,1441693,2014,1,2013.0,OBS000225,6215000.0,1.0391675054769376,-0.5550327790603661,0.10746466388069,2015-11-10,2014-03-25,eligible for relative-date sensitivity experiment only,True
+OBS000227,1444144,2011,1,,,,,,,2012-04-16,,no exact prior-year row in supplied split,False
+OBS000228,1444144,2012,1,2011.0,OBS000227,,49.63793103448276,-52.90217028380634,1.669449081803005,2013-04-11,2012-04-16,eligible for relative-date sensitivity experiment only,True
+OBS000229,1444144,2013,1,2012.0,OBS000228,,-1.0,-1741.090909090909,-1702.4174327545113,2014-04-15,2013-04-11,eligible for relative-date sensitivity experiment only,True
+OBS000230,1444144,2015,1,,,,,,,2016-08-12,,no exact prior-year row in supplied split,False
+OBS000231,1444144,2016,1,2015.0,OBS000230,,-0.2368144976069465,-25.08513422319633,-25.036023399872764,2017-04-17,2016-08-12,eligible for relative-date sensitivity experiment only,True
+OBS000233,1462418,2013,1,,,,,,,2014-02-13,,no exact prior-year row in supplied split,False
+OBS000235,1467858,2013,1,,,,,,,2014-02-06,,no exact prior-year row in supplied split,False
+OBS000236,1467858,2014,1,2013.0,OBS000235,,0.1132497222631205,0.0338605169650944,-0.046135429400252,2015-02-04,2014-02-06,eligible for relative-date sensitivity experiment only,True
+OBS000239,1492091,2014,1,,,,,,,2015-05-20,,no exact prior-year row in supplied split,False
+OBS000240,1492091,2015,1,2014.0,OBS000239,,13.9,-487.7735849056603,-425.748427672956,2016-04-15,2015-05-20,eligible for relative-date sensitivity experiment only,True
+OBS000242,1498068,2018,1,,,,,,,2019-09-05,,no exact prior-year row in supplied split,False
+OBS000243,1498291,2018,1,,,,,,,2019-05-24,,no exact prior-year row in supplied split,False
+OBS000245,1498301,2012,1,,,,,,,2012-09-26,,no exact prior-year row in supplied split,False
+OBS000247,1504747,2011,1,,,,,,,2013-02-26,,no exact prior-year row in supplied split,False
+OBS000249,1507385,2011,1,,,,,,,2013-02-28,,no exact prior-year row in supplied split,False
+OBS000250,1507385,2012,1,2011.0,OBS000249,,470.6401539862215,-0.0390565793022304,-0.0530107746257458,2013-02-28,2013-02-28,eligible for relative-date sensitivity experiment only,True
+OBS000251,1507385,2013,1,2012.0,OBS000250,,0.9460940409329616,-0.0375493357410034,-0.0688559267380369,2014-02-27,2013-02-28,eligible for relative-date sensitivity experiment only,True
+OBS000252,1507385,2014,1,2013.0,OBS000251,,20.784288609710664,-0.1393488563421803,-0.1369036825010498,2015-03-30,2014-02-27,eligible for relative-date sensitivity experiment only,True
+OBS000253,1507385,2016,1,,,,,,,2017-02-23,,no exact prior-year row in supplied split,False
+OBS000254,1510295,2018,1,,,,,,,2019-02-28,,no exact prior-year row in supplied split,False
+OBS000259,1513153,2011,1,,,,,,,2012-03-06,,no exact prior-year row in supplied split,False
+OBS000260,1513153,2012,1,2011.0,OBS000259,845000000.0,0.0590707777370307,0.0050142481367821,-0.1211091626479614,2013-03-07,2012-03-06,eligible for relative-date sensitivity experiment only,True
+OBS000261,1513153,2013,1,2012.0,OBS000260,1179000000.0,0.0913086327677596,0.0424892375882008,-0.1057900501821331,2014-03-06,2013-03-07,eligible for relative-date sensitivity experiment only,True
+OBS000262,1513153,2014,1,2013.0,OBS000261,1161000000.0,0.1195723804642308,0.0634953535772273,-0.0640020266924609,2015-03-04,2014-03-06,eligible for relative-date sensitivity experiment only,True
+OBS000269,1516522,2014,1,,,,,,,2015-04-15,,no exact prior-year row in supplied split,False
+OBS000271,1517175,2012,1,,,,,,,2013-03-13,,no exact prior-year row in supplied split,False
+OBS000272,1517175,2013,1,2012.0,OBS000271,56694000.0,0.9478855744452066,0.0912607071431266,0.038489113618354,2014-03-12,2013-03-13,eligible for relative-date sensitivity experiment only,True
+OBS000275,1518715,2011,1,,,,,,,2013-03-15,,no exact prior-year row in supplied split,False
+OBS000276,1518715,2014,1,,,,,,,2015-03-25,,no exact prior-year row in supplied split,False
+OBS000277,1520592,2016,1,,,,,,,2016-09-27,,no exact prior-year row in supplied split,False
+OBS000278,1522704,2011,1,,,,,,,2013-04-01,,no exact prior-year row in supplied split,False
+OBS000279,1522704,2012,1,2011.0,OBS000278,,,-0.9338594704684318,-0.3283350305498981,2013-04-01,2013-04-01,eligible for relative-date sensitivity experiment only,True
+OBS000280,1522704,2013,1,2012.0,OBS000279,,-0.8429735234215886,-7.665859883823271,-4.568869917268087,2014-04-15,2013-04-01,eligible for relative-date sensitivity experiment only,True
+OBS000281,1522704,2014,1,2013.0,OBS000280,,2.1102464332036317,-9.057431366361628,-9.258598927106345,2015-04-15,2014-04-15,eligible for relative-date sensitivity experiment only,True
+OBS000282,1522704,2015,1,2014.0,OBS000281,2255.0,-0.1485613010842368,-16.48251590742722,-14.27997071907202,2016-04-14,2015-04-15,eligible for relative-date sensitivity experiment only,True
+OBS000283,1525896,2011,1,,,,,,,2012-08-23,,no exact prior-year row in supplied split,False
+OBS000284,1525896,2012,1,2011.0,OBS000283,,,,,2012-08-23,2012-08-23,eligible for relative-date sensitivity experiment only,True
+OBS000285,1525896,2013,1,2012.0,OBS000284,,-0.7871111111111111,-2.580432392817882,-0.6412605349945035,2013-08-19,2012-08-23,eligible for relative-date sensitivity experiment only,True
+OBS000290,1562594,2013,1,,,,,,,2014-03-31,,no exact prior-year row in supplied split,False
+OBS000291,1060955,2009,1,,,,,,,2011-03-22,,no exact prior-year row in supplied split,False
+OBS000292,1060955,2010,1,2009.0,OBS000291,191924000.0,,0.1038080224747302,-0.1769829964398865,2011-03-22,2011-03-22,eligible for relative-date sensitivity experiment only,True
+OBS000293,1060955,2011,1,2010.0,OBS000292,164907000.0,0.0452885189091125,0.0937287398489506,-0.0003842974139044,2012-03-02,2011-03-22,eligible for relative-date sensitivity experiment only,True
+OBS000294,1060955,2012,1,2011.0,OBS000293,201338000.0,0.0904955883808757,0.0230528386578371,0.0027093130747781,2013-03-06,2012-03-02,eligible for relative-date sensitivity experiment only,True
+OBS000295,1580608,2015,1,,,,,,,2016-03-31,,no exact prior-year row in supplied split,False
+OBS000296,1581068,2013,1,,,,,,,2015-02-19,,no exact prior-year row in supplied split,False
+OBS000297,1581068,2014,1,2013.0,OBS000296,178505000.0,0.0591631646415677,-0.0120231729483412,-0.0455988161195248,2015-02-19,2015-02-19,eligible for relative-date sensitivity experiment only,True
+OBS000298,1581068,2015,1,2014.0,OBS000297,182424000.0,-0.0461578723221859,0.0133691128420104,-0.0348549318774108,2016-02-29,2015-02-19,eligible for relative-date sensitivity experiment only,True
+OBS000301,1585689,2016,1,,,,,,,2017-02-15,,no exact prior-year row in supplied split,False
+OBS000302,1585689,2017,1,2016.0,OBS000301,1005000000.0,0.0192487167522166,0.0134034317407129,-0.0385926396672251,2018-02-14,2017-02-15,eligible for relative-date sensitivity experiment only,True
+OBS000303,1585689,2018,1,2017.0,OBS000302,998000000.0,-0.4541223150585631,0.0621436856783237,0.0165354525037636,2019-02-13,2018-02-14,eligible for relative-date sensitivity experiment only,True
+OBS000306,1603923,2016,1,,,,,,,2017-02-15,,no exact prior-year row in supplied split,False
+OBS000307,1604028,2013,1,,,,,,,2016-03-29,,no exact prior-year row in supplied split,False
+OBS000308,1604028,2014,1,2013.0,OBS000307,,,0.0217298701571892,-0.0575252559780808,2016-03-29,2016-03-29,eligible for relative-date sensitivity experiment only,True
+OBS000309,1604028,2015,1,2014.0,OBS000308,150713000.0,-0.0138520033867464,0.009137028956343,-0.0675538562562223,2016-03-29,2016-03-29,eligible for relative-date sensitivity experiment only,True
+OBS000310,1604643,2017,1,,,,,,,2018-12-11,,no exact prior-year row in supplied split,False
+OBS000314,1613011,2013,1,,,,,,,2016-04-14,,no exact prior-year row in supplied split,False
+OBS000315,1613011,2014,1,2013.0,OBS000314,,,-1.2305691616187997,-0.0352915448490523,2016-04-14,2016-04-14,eligible for relative-date sensitivity experiment only,True
+OBS000316,1613011,2015,1,2014.0,OBS000315,,0.4031117367423156,-1.201476528567541,-0.4892935775601584,2016-04-14,2016-04-14,eligible for relative-date sensitivity experiment only,True
+OBS000317,1633917,2015,1,,,,,,,2016-02-11,,no exact prior-year row in supplied split,False
+OBS000325,1675634,2018,1,,,,,,,2018-11-29,,no exact prior-year row in supplied split,False
+OBS000329,1680873,2018,1,,,,,,,2019-04-01,,no exact prior-year row in supplied split,False
+OBS000332,1681941,2017,1,,,,,,,2017-06-29,,no exact prior-year row in supplied split,False
+OBS000335,1688568,2018,1,,,,,,,2018-05-29,,no exact prior-year row in supplied split,False
+OBS000339,1698514,2018,1,,,,,,,2020-03-18,,no exact prior-year row in supplied split,False
+OBS000344,1739104,2018,1,,,,,,,2019-02-20,,no exact prior-year row in supplied split,False
+OBS000348,1753886,2018,1,,,,,,,2020-04-07,,no exact prior-year row in supplied split,False
+OBS000353,1760173,2016,1,,,,,,,2020-06-08,,no exact prior-year row in supplied split,False
+OBS000354,1760173,2017,1,2016.0,OBS000353,40937000.0,,-0.0375181747768069,-0.0791618540310635,2020-06-08,2020-06-08,eligible for relative-date sensitivity experiment only,True
+OBS000355,1760173,2018,1,2017.0,OBS000354,35198000.0,-0.0603062874536288,0.0193521268844925,0.0031328812419436,2020-06-08,2020-06-08,eligible for relative-date sensitivity experiment only,True
+OBS000366,19617,2009,1,,,,,,,2010-02-24,,no exact prior-year row in supplied split,False
+OBS000367,19617,2010,1,2009.0,OBS000366,,-0.0657745194137887,0.0055754151195579,-0.0523736279251854,2011-02-28,2010-02-24,eligible for relative-date sensitivity experiment only,True
+OBS000368,19617,2011,1,2010.0,OBS000367,,0.0421340863557824,0.0083719033717515,0.0101802730580389,2012-02-29,2011-02-28,eligible for relative-date sensitivity experiment only,True
+OBS000369,19617,2012,1,2011.0,OBS000368,,0.0699785842968825,0.0086581251937709,-0.0351124938033219,2013-02-28,2012-02-29,eligible for relative-date sensitivity experiment only,True
+OBS000371,23082,2009,1,,,,,,,2010-05-21,,no exact prior-year row in supplied split,False
+OBS000372,23082,2010,1,2009.0,OBS000371,3786000000.0,,0.0713874127665023,-0.0557654139189448,2010-05-21,2010-05-21,eligible for relative-date sensitivity experiment only,True
+OBS000373,23082,2011,1,2010.0,OBS000372,3849000000.0,0.0535245534285164,0.050944690403442,-0.0515058926233086,2011-06-15,2010-05-21,eligible for relative-date sensitivity experiment only,True
+OBS000374,23082,2012,1,2011.0,OBS000373,3719000000.0,-0.0203585536311151,0.0454336147352264,-0.0505909439754412,2012-05-29,2011-06-15,eligible for relative-date sensitivity experiment only,True
+OBS000375,29915,2011,1,,,,,,,2012-02-15,,no exact prior-year row in supplied split,False
+OBS000376,29915,2012,1,2011.0,OBS000375,4900000000.0,-0.0052307869172846,0.0395066708930063,-0.0163818690026798,2013-02-15,2012-02-15,eligible for relative-date sensitivity experiment only,True
+OBS000377,29915,2013,1,2012.0,OBS000376,5074000000.0,0.0055038714896566,0.0170281425350611,-0.0416771711962198,2014-02-14,2013-02-15,eligible for relative-date sensitivity experiment only,True
+OBS000378,29915,2014,1,2013.0,OBS000377,4935000000.0,-0.0014941455355218,0.0688252124279326,-0.0436501660604143,2015-02-13,2014-02-14,eligible for relative-date sensitivity experiment only,True
+OBS000379,29915,2015,1,2014.0,OBS000378,4685000000.0,-0.0101437389390081,0.0545492671569159,-0.0394802490292631,2016-02-12,2015-02-13,eligible for relative-date sensitivity experiment only,True
+OBS000386,3116,2014,1,,,,,,,2015-03-17,,no exact prior-year row in supplied split,False
+OBS000389,313216,2018,1,,,,,,,2019-02-27,,no exact prior-year row in supplied split,False
+OBS000390,315545,2012,1,,,,,,,2013-03-14,,no exact prior-year row in supplied split,False
+OBS000391,315545,2013,1,2012.0,OBS000390,,-0.5352434225980738,-1.2854738286925265,-0.133946425439146,2014-03-13,2013-03-14,eligible for relative-date sensitivity experiment only,True
+OBS000392,315545,2014,1,2013.0,OBS000391,,2.2247973157451764,-2.1133102773003367,-1.3585245176548646,2015-03-12,2014-03-13,eligible for relative-date sensitivity experiment only,True
+OBS000393,315545,2015,1,2014.0,OBS000392,,0.3086723912574973,-0.4434929928428396,0.1560614094864469,2016-03-30,2015-03-12,eligible for relative-date sensitivity experiment only,True
+OBS000394,315545,2016,1,2015.0,OBS000393,,-0.2193824983793636,-1.0510619323064938,-0.3042264740647353,2017-03-31,2016-03-30,eligible for relative-date sensitivity experiment only,True
+OBS000395,317788,2011,1,,,,,,,2012-06-29,,no exact prior-year row in supplied split,False
+OBS000396,317788,2017,1,,,,,,,2017-06-14,,no exact prior-year row in supplied split,False
+OBS000397,318996,2013,1,,,,,,,2014-02-25,,no exact prior-year row in supplied split,False
+OBS000398,318996,2015,1,,,,,,,2016-03-04,,no exact prior-year row in supplied split,False
+OBS000399,319201,2015,1,,,,,,,2015-08-07,,no exact prior-year row in supplied split,False
+OBS000400,319815,2011,1,,,,,,,2012-02-16,,no exact prior-year row in supplied split,False
+OBS000401,319815,2012,1,2011.0,OBS000400,36131000.0,0.0475599255061376,0.0055355064597208,0.0387941854362063,2013-08-01,2012-02-16,eligible for relative-date sensitivity experiment only,True
+OBS000407,36369,2012,1,,,,,,,2012-09-06,,no exact prior-year row in supplied split,False
+OBS000426,47217,2009,1,,,,,,,2009-12-17,,no exact prior-year row in supplied split,False
+OBS000427,47217,2011,1,,,,,,,2011-12-14,,no exact prior-year row in supplied split,False
+OBS000429,49534,2011,1,,,,,,,2012-05-11,,no exact prior-year row in supplied split,False
+OBS000432,63271,2012,1,,,,,,,2012-06-28,,no exact prior-year row in supplied split,False
+OBS000433,63276,2017,1,,,,,,,2018-02-27,,no exact prior-year row in supplied split,False
+OBS000434,64803,2009,1,,,,,,,2010-02-26,,no exact prior-year row in supplied split,False
+OBS000438,707549,2015,1,,,,,,,2015-08-13,,no exact prior-year row in supplied split,False
+OBS000442,708819,2018,1,,,,,,,2019-02-25,,no exact prior-year row in supplied split,False
+OBS000443,715787,2015,1,,,,,,,2016-03-02,,no exact prior-year row in supplied split,False
+OBS000444,715787,2016,1,2015.0,OBS000443,130322000.0,-0.0236994040629024,0.094573620126637,-0.0692370628608069,2017-03-02,2016-03-02,eligible for relative-date sensitivity experiment only,True
+OBS000447,721371,2012,1,,,,,,,2012-08-22,,no exact prior-year row in supplied split,False
+OBS000448,721371,2016,1,,,,,,,2016-08-12,,no exact prior-year row in supplied split,False
+OBS000449,723254,2018,1,,,,,,,2018-07-27,,no exact prior-year row in supplied split,False
+OBS000452,731288,2010,1,,,,,,,2012-02-29,,no exact prior-year row in supplied split,False
+OBS000453,731288,2012,1,,,,,,,2013-02-27,,no exact prior-year row in supplied split,False
+OBS000454,740260,2009,1,,,,,,,2010-02-19,,no exact prior-year row in supplied split,False
+OBS000455,740260,2011,1,,,,,,,2012-02-22,,no exact prior-year row in supplied split,False
+OBS000456,740260,2012,1,2011.0,OBS000455,,1.9996260868100344,0.0315468596063097,-0.0356002803482129,2013-02-19,2012-02-22,eligible for relative-date sensitivity experiment only,True
+OBS000462,749251,2015,1,,,,,,,2016-02-24,,no exact prior-year row in supplied split,False
+OBS000463,749251,2017,1,,,,,,,2018-02-22,,no exact prior-year row in supplied split,False
+OBS000464,75208,2011,1,,,,,,,2012-02-29,,no exact prior-year row in supplied split,False
+OBS000465,75362,2009,1,,,,,,,2010-02-26,,no exact prior-year row in supplied split,False
+OBS000466,75362,2010,1,2009.0,OBS000465,,-0.103435119201467,0.0072618012382052,-0.081859124949706,2011-03-01,2010-02-26,eligible for relative-date sensitivity experiment only,True
+OBS000467,75362,2012,1,,,,,,,2013-02-27,,no exact prior-year row in supplied split,False
+OBS000474,790703,2012,1,,,,,,,2014-02-05,,no exact prior-year row in supplied split,False
+OBS000475,790703,2013,1,2012.0,OBS000474,3215920000.0,0.1807202176229962,0.0279406656966048,0.0087984047402511,2014-04-09,2014-02-05,eligible for relative-date sensitivity experiment only,True
+OBS000476,795403,2009,1,,,,,,,2011-03-01,,no exact prior-year row in supplied split,False
+OBS000477,79879,2016,1,,,,,,,2017-02-16,,no exact prior-year row in supplied split,False
+OBS000478,79879,2017,1,2016.0,OBS000477,2324000000.0,-0.0765401733427032,0.0534023443446491,-0.0272796468260009,2018-02-15,2017-02-16,eligible for relative-date sensitivity experiment only,True
+OBS000479,79879,2018,1,2017.0,OBS000478,2559000000.0,0.0487665673156192,0.0984925867459064,0.0014238400346674,2019-02-21,2018-02-15,eligible for relative-date sensitivity experiment only,True
+OBS000480,806172,2010,1,,,,,,,2012-05-11,,no exact prior-year row in supplied split,False
+OBS000484,808461,2011,1,,,,,,,2012-03-14,,no exact prior-year row in supplied split,False
+OBS000485,808461,2013,1,,,,,,,2014-03-26,,no exact prior-year row in supplied split,False
+OBS000486,811222,2017,1,,,,,,,2018-05-02,,no exact prior-year row in supplied split,False
+OBS000487,814453,2016,1,,,,,,,2017-03-01,,no exact prior-year row in supplied split,False
+OBS000488,814453,2017,1,2016.0,OBS000487,2746900000.0,3.6492855179994503,0.0256740158820882,-0.0632705427393562,2018-03-01,2017-03-01,eligible for relative-date sensitivity experiment only,True
+OBS000489,814586,2017,1,,,,,,,2018-03-30,,no exact prior-year row in supplied split,False
+OBS000490,823277,2014,1,,,,,,,2014-11-05,,no exact prior-year row in supplied split,False
+OBS000491,823277,2015,1,2014.0,OBS000490,2153929000.0,0.1216436727050036,0.0754895537014808,-0.0241466611106552,2015-11-23,2014-11-05,eligible for relative-date sensitivity experiment only,True
+OBS000492,823277,2016,1,2015.0,OBS000491,1793147000.0,0.0053695855787481,0.0514263385986985,0.0138951755227628,2016-11-03,2015-11-23,eligible for relative-date sensitivity experiment only,True
+OBS000493,823277,2017,1,2016.0,OBS000492,1804646000.0,0.1372047670155431,0.0260672111039318,-0.051576565995579,2017-11-09,2016-11-03,eligible for relative-date sensitivity experiment only,True
+OBS000494,823277,2018,1,2017.0,OBS000493,1234500000.0,-0.0776057040801413,0.0076810678052167,-0.0483689738496037,2018-12-03,2017-11-09,eligible for relative-date sensitivity experiment only,True
+OBS000495,826083,2010,1,,,,,,,2011-03-15,,no exact prior-year row in supplied split,False
+OBS000496,826083,2011,1,2010.0,OBS000495,6493000000.0,0.1470046356828718,0.0729401669181049,-0.0369268245422208,2012-03-13,2011-03-15,eligible for relative-date sensitivity experiment only,True
+OBS000497,826154,2011,1,,,,,,,2012-03-15,,no exact prior-year row in supplied split,False
+OBS000498,826773,2011,1,,,,,,,2012-03-07,,no exact prior-year row in supplied split,False
+OBS000501,837852,2015,1,,,,,,,2016-03-30,,no exact prior-year row in supplied split,False
+OBS000502,837852,2016,1,2015.0,OBS000501,1689415.0,-0.163625560102538,-0.3924145803512007,-0.0967331333337468,2017-03-31,2016-03-30,eligible for relative-date sensitivity experiment only,True
+OBS000503,844161,2018,1,,,,,,,2019-04-23,,no exact prior-year row in supplied split,False
+OBS000508,854775,2010,1,,,,,,,2011-11-29,,no exact prior-year row in supplied split,False
+OBS000514,865941,2016,1,,,,,,,2016-09-13,,no exact prior-year row in supplied split,False
+OBS000515,873860,2012,1,,,,,,,2013-03-01,,no exact prior-year row in supplied split,False
+OBS000516,873860,2013,1,2012.0,OBS000515,88748000.0,0.1973177160900514,0.0347626711745435,-0.3141367805423728,2014-03-03,2013-03-01,eligible for relative-date sensitivity experiment only,True
+OBS000517,882154,2013,1,,,,,,,2014-03-10,,no exact prior-year row in supplied split,False
+OBS000518,882154,2014,1,2013.0,OBS000517,89801000.0,0.6109948663813958,0.0212354283183966,0.0316509919813636,2015-03-04,2014-03-10,eligible for relative-date sensitivity experiment only,True
+OBS000519,884624,2011,1,,,,,,,2012-02-29,,no exact prior-year row in supplied split,False
+OBS000520,884624,2012,1,2011.0,OBS000519,146538000.0,0.151595476076551,-0.0016513535558736,-0.1013497083583421,2013-03-01,2012-02-29,eligible for relative-date sensitivity experiment only,True
+OBS000523,885074,2016,1,,,,,,,2017-04-05,,no exact prior-year row in supplied split,False
+OBS000524,885074,2017,1,2016.0,OBS000523,2142514.0,11.41252197934182,0.1885878994659552,-0.0951610196293527,2017-10-13,2017-04-05,eligible for relative-date sensitivity experiment only,True
+OBS000525,885074,2018,1,2017.0,OBS000524,1020988.0,-0.6762028240913218,-0.937753401589448,-0.9534531587724272,2018-09-25,2017-10-13,eligible for relative-date sensitivity experiment only,True
+OBS000527,885590,2014,1,,,,,,,2015-02-25,,no exact prior-year row in supplied split,False
+OBS000528,885590,2015,1,2014.0,OBS000527,2075800000.0,-0.0578387880760065,0.033583808583925,-0.0508985040202547,2016-04-29,2015-02-25,eligible for relative-date sensitivity experiment only,True
+OBS000529,887153,2017,1,,,,,,,2019-08-05,,no exact prior-year row in supplied split,False
+OBS000530,887247,2016,1,,,,,,,2017-03-30,,no exact prior-year row in supplied split,False
+OBS000534,895516,2011,1,,,,,,,2012-09-27,,no exact prior-year row in supplied split,False
+OBS000535,896493,2016,1,,,,,,,2017-04-10,,no exact prior-year row in supplied split,False
+OBS000536,896493,2018,1,,,,,,,2019-04-16,,no exact prior-year row in supplied split,False
+OBS000541,902791,2012,1,,,,,,,2013-03-15,,no exact prior-year row in supplied split,False
+OBS000542,902791,2013,1,2012.0,OBS000541,63921000.0,0.025836295423067,0.05810716925024,-0.1439337283552896,2014-03-14,2013-03-15,eligible for relative-date sensitivity experiment only,True
+OBS000543,908255,2016,1,,,,,,,2017-02-09,,no exact prior-year row in supplied split,False
+OBS000544,909724,2018,1,,,,,,,2019-03-08,,no exact prior-year row in supplied split,False
+OBS000548,912844,2010,1,,,,,,,2012-03-14,,no exact prior-year row in supplied split,False
+OBS000549,912844,2011,1,2010.0,OBS000548,,,0.6621099883471823,0.6651880003588303,2012-03-14,2012-03-14,eligible for relative-date sensitivity experiment only,True
+OBS000550,912844,2012,1,2011.0,OBS000549,,0.3392390621790275,0.5136035002531869,0.5497546420822733,2013-03-25,2012-03-14,eligible for relative-date sensitivity experiment only,True
+OBS000551,912844,2013,1,2012.0,OBS000550,,-0.0658508993048551,-0.1954517253750049,-0.1896790605533582,2014-04-22,2013-03-25,eligible for relative-date sensitivity experiment only,True
+OBS000552,913142,2017,1,,,,,,,2018-02-13,,no exact prior-year row in supplied split,False
+OBS000555,913760,2013,1,,,,,,,2014-01-15,,no exact prior-year row in supplied split,False
+OBS000556,914712,2009,1,,,,,,,2013-01-11,,no exact prior-year row in supplied split,False
+OBS000557,914712,2010,1,2009.0,OBS000556,,,,,2013-01-11,2013-01-11,eligible for relative-date sensitivity experiment only,True
+OBS000558,914712,2011,1,2010.0,OBS000557,159768000.0,,-0.045330179620908,-0.1236564557621482,2013-01-11,2013-01-11,eligible for relative-date sensitivity experiment only,True
+OBS000564,922475,2013,1,,,,,,,2014-10-16,,no exact prior-year row in supplied split,False
+OBS000565,929994,2011,1,,,,,,,2012-03-12,,no exact prior-year row in supplied split,False
+OBS000566,929994,2012,1,2011.0,OBS000565,4609000.0,-0.043394818430687,0.0513297589334535,-0.0638777357170626,2013-03-14,2012-03-12,eligible for relative-date sensitivity experiment only,True
+OBS000569,943110,2012,1,,,,,,,2012-12-21,,no exact prior-year row in supplied split,False
+OBS000570,944148,2012,1,,,,,,,2013-03-15,,no exact prior-year row in supplied split,False
+OBS000571,945114,2010,1,,,,,,,2012-03-08,,no exact prior-year row in supplied split,False
+OBS000572,1399352,2013,1,,,,,,,2014-04-02,,no exact prior-year row in supplied split,False
+OBS000573,1399352,2016,1,,,,,,,2017-04-17,,no exact prior-year row in supplied split,False
+OBS000574,1339048,2011,0,,,,,,,2012-02-29,,no exact prior-year row in supplied split,False
+OBS000579,1330568,2013,0,,,,,,,2014-02-28,,no exact prior-year row in supplied split,False
+OBS000580,12927,2012,0,2011.0,OBS000781,5793000000.0,0.166571866112448,0.0540958997246736,-6.731694838809567e-05,2013-02-11,2012-02-09,eligible for relative-date sensitivity experiment only,True
+OBS000584,911216,2016,0,,,,,,,2016-09-19,,no exact prior-year row in supplied split,False
+OBS000587,820237,2011,0,,,,,,,2012-02-23,,no exact prior-year row in supplied split,False
+OBS000588,96223,2011,0,2010.0,OBS000787,150328000.0,0.3826966427716698,0.2407190072006723,0.187187691270381,2012-02-27,2011-02-25,eligible for relative-date sensitivity experiment only,True
+OBS000589,27419,2010,0,,,,,,,2011-03-11,,no exact prior-year row in supplied split,False
+OBS000590,29989,2010,0,2009.0,OBS001881,5574100000.0,0.0347780395417589,0.0450068248054008,-0.0532703729663924,2011-02-24,2010-02-19,eligible for relative-date sensitivity experiment only,True
+OBS000592,1390777,2012,0,2011.0,OBS000790,,0.3154869994621025,0.0089742805991004,0.0012506004104624,2013-02-28,2012-02-28,eligible for relative-date sensitivity experiment only,True
+OBS000593,102212,2016,0,,,,,,,2017-03-03,,no exact prior-year row in supplied split,False
+OBS000594,4828,2012,0,2011.0,OBS000794,78215000.0,,0.9165523108231683,0.8530065242618496,2012-11-08,2012-11-08,eligible for relative-date sensitivity experiment only,True
+OBS000596,106532,2012,0,,,,,,,2013-03-14,,no exact prior-year row in supplied split,False
+OBS000597,868725,2011,0,,,,,,,2011-12-14,,no exact prior-year row in supplied split,False
+OBS000598,765880,2014,0,,,,,,,2015-02-10,,no exact prior-year row in supplied split,False
+OBS000600,1100397,2012,0,2011.0,OBS000800,,0.96180768826782,-1.9060545239243811,0.1942523428358847,2013-02-14,2012-01-26,eligible for relative-date sensitivity experiment only,True
+OBS000602,1490161,2018,0,,,,,,,2019-03-22,,no exact prior-year row in supplied split,False
+OBS000603,1138723,2012,0,2011.0,OBS000801,59858000.0,,-0.0594821231109472,-0.086694574623067,2012-09-10,2012-09-10,eligible for relative-date sensitivity experiment only,True
+OBS000604,1397911,2015,0,,,,,,,2016-02-25,,no exact prior-year row in supplied split,False
+OBS000606,316709,2010,0,,,,,,,2011-02-25,,no exact prior-year row in supplied split,False
+OBS000608,1419612,2017,0,,,,,,,2018-02-20,,no exact prior-year row in supplied split,False
+OBS000614,884905,2011,0,2010.0,OBS000811,1664000000.0,0.0668436124886497,0.0807678010205805,-0.0479875637862863,2012-02-29,2011-02-23,eligible for relative-date sensitivity experiment only,True
+OBS000615,1027207,2014,0,,,,,,,2015-03-02,,no exact prior-year row in supplied split,False
+OBS000617,1334036,2012,0,,,,,,,2013-02-25,,no exact prior-year row in supplied split,False
+OBS000619,1592592,2014,0,,,,,,,2016-04-14,,no exact prior-year row in supplied split,False
+OBS000620,1665918,2018,0,2017.0,OBS000814,1301631000.0,0.0103648631274142,0.04941649267407,-0.03382934384956,2019-02-14,2018-02-27,eligible for relative-date sensitivity experiment only,True
+OBS000621,93410,2018,0,,,,,,,2019-02-22,,no exact prior-year row in supplied split,False
+OBS000622,1393772,2018,0,2017.0,OBS000820,0.0,,-2.661309492417485,-2.149056169693023,2019-04-16,2019-04-16,eligible for relative-date sensitivity experiment only,True
+OBS000624,1655075,2015,0,2014.0,OBS001914,,,-0.0355477855477855,-0.0509324009324009,2017-03-06,2017-03-06,eligible for relative-date sensitivity experiment only,True
+OBS000625,1294924,2011,0,,,,,,,2012-06-19,,no exact prior-year row in supplied split,False
+OBS000626,1615165,2018,0,,,,,,,2019-03-18,,no exact prior-year row in supplied split,False
+OBS000627,1668673,2018,0,,,,,,,2019-03-12,,no exact prior-year row in supplied split,False
+OBS000628,101778,2010,0,,,,,,,2011-02-28,,no exact prior-year row in supplied split,False
+OBS000631,790526,2018,0,,,,,,,2019-03-18,,no exact prior-year row in supplied split,False
+OBS000638,895126,2009,0,,,,,,,2010-03-01,,no exact prior-year row in supplied split,False
+OBS000641,2969,2010,0,2009.0,OBS000829,1363200000.0,0.036416281530152,0.049319541882158,-0.0540304057749097,2010-11-23,2009-11-25,eligible for relative-date sensitivity experiment only,True
+OBS000642,49600,2012,0,2011.0,OBS000830,,0.0872492977124526,0.0184906259312525,-0.0515938184268148,2013-02-19,2012-02-23,eligible for relative-date sensitivity experiment only,True
+OBS000643,1129260,2012,0,,,,,,,2013-03-12,,no exact prior-year row in supplied split,False
+OBS000645,313478,2010,0,,,,,,,2012-03-02,,no exact prior-year row in supplied split,False
+OBS000647,1303652,2015,0,2014.0,OBS000840,99910000.0,1.4389860450177077,0.0096232228866555,-0.1369469985392298,2016-02-25,2015-02-27,eligible for relative-date sensitivity experiment only,True
+OBS000650,872589,2012,0,,,,,,,2013-02-15,,no exact prior-year row in supplied split,False
+OBS000653,75288,2010,0,,,,,,,2012-03-30,,no exact prior-year row in supplied split,False
+OBS000654,1442999,2011,0,,,,,,,2014-02-27,,no exact prior-year row in supplied split,False
+OBS000655,1157602,2014,0,,,,,,,2015-03-31,,no exact prior-year row in supplied split,False
+OBS000659,1528172,2013,0,,,,,,,2015-06-15,,no exact prior-year row in supplied split,False
+OBS000661,62996,2018,0,,,,,,,2019-02-07,,no exact prior-year row in supplied split,False
+OBS000663,841501,2012,0,,,,,,,2013-03-27,,no exact prior-year row in supplied split,False
+OBS000664,21665,2009,0,,,,,,,2010-02-25,,no exact prior-year row in supplied split,False
+OBS000665,1369568,2012,0,,,,,,,2013-04-01,,no exact prior-year row in supplied split,False
+OBS000666,1019737,2011,0,2010.0,OBS001948,179058000.0,0.059482227870941,0.0284819568100018,-0.0209686967228641,2012-02-17,2011-02-18,eligible for relative-date sensitivity experiment only,True
+OBS000667,1055726,2013,0,,,,,,,2014-03-17,,no exact prior-year row in supplied split,False
+OBS000668,18230,2014,0,,,,,,,2015-02-17,,no exact prior-year row in supplied split,False
+OBS000671,1041177,2012,0,,,,,,,2012-09-14,,no exact prior-year row in supplied split,False
+OBS000672,1003078,2010,0,,,,,,,2011-10-26,,no exact prior-year row in supplied split,False
+OBS000675,1100682,2010,0,2009.0,OBS001959,196947000.0,,0.0519220377724533,-0.045885541127348,2011-02-23,2011-02-23,eligible for relative-date sensitivity experiment only,True
+OBS000676,93751,2011,0,2010.0,OBS001961,,0.0162017398351335,0.0097723040593372,0.00460353398168,2012-02-27,2011-02-28,eligible for relative-date sensitivity experiment only,True
+OBS000677,1477294,2011,0,,,,,,,2012-02-10,,no exact prior-year row in supplied split,False
+OBS000678,85961,2013,0,2012.0,OBS001965,775765000.0,0.0920397987092134,0.0263514401310073,-0.1159761292313507,2014-02-14,2013-02-14,eligible for relative-date sensitivity experiment only,True
+OBS000679,32604,2015,0,,,,,,,2015-11-18,,no exact prior-year row in supplied split,False
+OBS000680,75679,2011,0,,,,,,,2012-03-14,,no exact prior-year row in supplied split,False
+OBS000681,95521,2012,0,,,,,,,2013-04-24,,no exact prior-year row in supplied split,False
+OBS000682,913165,2016,0,,,,,,,2017-03-08,,no exact prior-year row in supplied split,False
+OBS000685,1048477,2014,0,,,,,,,2015-03-02,,no exact prior-year row in supplied split,False
+OBS000686,203077,2010,0,,,,,,,2011-03-02,,no exact prior-year row in supplied split,False
+OBS000688,701811,2014,0,2013.0,OBS000876,454483000.0,0.091002381274337,0.0850870268014434,0.0030443418946657,2015-03-16,2014-03-17,eligible for relative-date sensitivity experiment only,True
+OBS000689,935494,2014,0,,,,,,,2015-02-19,,no exact prior-year row in supplied split,False
+OBS000690,858339,2018,0,,,,,,,2019-02-22,,no exact prior-year row in supplied split,False
+OBS000691,1100441,2018,0,2017.0,OBS001969,35081000.0,-0.0601172183864946,0.0175701777607828,0.0106928202348386,2019-03-05,2018-03-02,eligible for relative-date sensitivity experiment only,True
+OBS000692,1493594,2016,0,,,,,,,2016-11-17,,no exact prior-year row in supplied split,False
+OBS000695,1031316,2010,0,,,,,,,2012-02-21,,no exact prior-year row in supplied split,False
+OBS000697,732026,2011,0,,,,,,,2012-10-09,,no exact prior-year row in supplied split,False
+OBS000699,1537169,2012,0,2011.0,OBS001981,,,-0.0666666666666666,0.0,2013-03-15,2013-03-15,eligible for relative-date sensitivity experiment only,True
+OBS000700,1460602,2016,0,,,,,,,2017-02-28,,no exact prior-year row in supplied split,False
+OBS000701,1332896,2010,0,,,,,,,2012-03-30,,no exact prior-year row in supplied split,False
+OBS000702,1727263,2018,0,,,,,,,2019-02-28,,no exact prior-year row in supplied split,False
+OBS000703,1367920,2014,0,,,,,,,2015-03-02,,no exact prior-year row in supplied split,False
+OBS000704,743238,2014,0,,,,,,,2015-03-05,,no exact prior-year row in supplied split,False
+OBS000708,106640,2010,0,2009.0,OBS001993,2500000000.0,,0.021730488936001,-0.0809593215847356,2011-02-14,2011-02-14,eligible for relative-date sensitivity experiment only,True
+OBS000709,1157408,2013,0,,,,,,,2013-08-29,,no exact prior-year row in supplied split,False
+OBS000710,1520744,2011,0,,,,,,,2012-03-23,,no exact prior-year row in supplied split,False
+OBS000711,1320461,2015,0,,,,,,,2016-02-23,,no exact prior-year row in supplied split,False
+OBS000715,828146,2016,0,,,,,,,2017-03-02,,no exact prior-year row in supplied split,False
+OBS000719,754737,2011,0,,,,,,,2012-02-29,,no exact prior-year row in supplied split,False
+OBS000720,1337619,2014,0,2013.0,OBS002002,19848000.0,0.3623359749752153,0.019080338128615,-0.1313571802805226,2015-03-02,2014-03-17,eligible for relative-date sensitivity experiment only,True
+OBS000721,911002,2011,0,,,,,,,2012-03-15,,no exact prior-year row in supplied split,False
+OBS000722,873044,2011,0,,,,,,,2012-03-01,,no exact prior-year row in supplied split,False
+OBS000723,318154,2014,0,2013.0,OBS002005,2697000000.0,0.2178164941618476,0.0843858731305481,-0.0200958288699002,2015-02-19,2014-02-24,eligible for relative-date sensitivity experiment only,True
+OBS000724,808326,2012,0,,,,,,,2012-12-13,,no exact prior-year row in supplied split,False
+OBS000725,67215,2018,0,2017.0,OBS000905,369800000.0,0.1044306152876404,0.0868836699849655,-0.054835794080336,2019-03-04,2017-09-01,eligible for relative-date sensitivity experiment only,True
+OBS000726,25232,2011,0,2010.0,OBS002006,,-0.0806341314282036,-0.0101808208230026,-0.065857119204257,2012-03-20,2012-03-20,eligible for relative-date sensitivity experiment only,True
+OBS000727,1096325,2016,0,,,,,,,2017-02-17,,no exact prior-year row in supplied split,False
+OBS000728,1522690,2018,0,,,,,,,2019-07-09,,no exact prior-year row in supplied split,False
+OBS000729,355999,2015,0,2014.0,OBS002007,702527000.0,0.1200376714044175,0.0531373518832759,0.0187521829810064,2016-02-19,2015-02-18,eligible for relative-date sensitivity experiment only,True
+OBS000731,1551182,2015,0,,,,,,,2016-02-24,,no exact prior-year row in supplied split,False
+OBS000733,1565248,2014,0,,,,,,,2015-04-15,,no exact prior-year row in supplied split,False
+OBS000734,1337009,2011,0,,,,,,,2012-04-13,,no exact prior-year row in supplied split,False
+OBS000735,101295,2015,0,,,,,,,2016-03-24,,no exact prior-year row in supplied split,False
+OBS000736,1453684,2013,0,,,,,,,2014-05-19,,no exact prior-year row in supplied split,False
+OBS000737,78239,2018,0,,,,,,,2019-03-29,,no exact prior-year row in supplied split,False
+OBS000739,1040792,2010,0,,,,,,,2012-03-13,,no exact prior-year row in supplied split,False
+OBS000740,24741,2017,0,,,,,,,2018-02-15,,no exact prior-year row in supplied split,False
+OBS000741,1328670,2015,0,,,,,,,2015-07-06,,no exact prior-year row in supplied split,False
+OBS000743,1353970,2014,0,2013.0,OBS000916,282320819.0,0.7592122822104646,0.1586246682165144,0.0215613839471542,2015-03-16,2014-03-26,eligible for relative-date sensitivity experiment only,True
+OBS000744,1659617,2018,0,2017.0,OBS000918,,0.1884997293956372,-0.5466059477862821,-0.1383099802608634,2019-02-21,2018-03-28,eligible for relative-date sensitivity experiment only,True
+OBS000745,937098,2013,0,,,,,,,2015-03-30,,no exact prior-year row in supplied split,False
+OBS000747,1108524,2016,0,,,,,,,2017-03-06,,no exact prior-year row in supplied split,False
+OBS000748,1381435,2018,0,,,,,,,2019-04-15,,no exact prior-year row in supplied split,False
+OBS000749,25445,2009,0,,,,,,,2011-02-28,,no exact prior-year row in supplied split,False
+OBS000750,1090872,2011,0,,,,,,,2011-12-16,,no exact prior-year row in supplied split,False
+OBS000751,912463,2015,0,,,,,,,2016-03-25,,no exact prior-year row in supplied split,False
+OBS000754,203077,2013,0,2012.0,OBS000930,1349000000.0,0.0295170797560917,0.0822928495009874,-0.0637988447594091,2014-02-26,2013-02-26,eligible for relative-date sensitivity experiment only,True
+OBS000758,1411494,2011,0,,,,,,,2012-03-09,,no exact prior-year row in supplied split,False
+OBS000760,744825,2016,0,,,,,,,2017-03-27,,no exact prior-year row in supplied split,False
+OBS000763,1405660,2016,0,,,,,,,2017-01-13,,no exact prior-year row in supplied split,False
+OBS000764,1545654,2011,0,2010.0,OBS002032,,,0.0246738725307491,0.0234811777860603,2013-02-28,2013-02-28,eligible for relative-date sensitivity experiment only,True
+OBS000765,1455650,2011,0,,,,,,,2012-03-02,,no exact prior-year row in supplied split,False
+OBS000766,804753,2017,0,,,,,,,2018-02-12,,no exact prior-year row in supplied split,False
+OBS000767,1467373,2011,0,2010.0,OBS002034,2534598000.0,0.0472855399766345,0.1419359071048102,-0.1044968059646278,2011-10-21,2010-10-26,eligible for relative-date sensitivity experiment only,True
+OBS000768,1693317,2017,0,,,,,,,2018-02-21,,no exact prior-year row in supplied split,False
+OBS000769,320431,2016,0,,,,,,,2016-12-16,,no exact prior-year row in supplied split,False
+OBS000776,1471781,2012,0,,,,,,,2013-04-15,,no exact prior-year row in supplied split,False
+OBS000777,8858,2012,0,,,,,,,2012-08-10,,no exact prior-year row in supplied split,False
+OBS000779,1065598,2012,0,,,,,,,2013-06-12,,no exact prior-year row in supplied split,False
+OBS000780,1553079,2012,0,,,,,,,2015-02-27,,no exact prior-year row in supplied split,False
+OBS000781,12927,2011,0,,,,,,,2012-02-09,,no exact prior-year row in supplied split,False
+OBS000782,818479,2015,0,,,,,,,2016-02-12,,no exact prior-year row in supplied split,False
+OBS000783,1329099,2014,0,,,,,,,2015-03-27,,no exact prior-year row in supplied split,False
+OBS000784,1332639,2011,0,,,,,,,2012-04-23,,no exact prior-year row in supplied split,False
+OBS000785,1479247,2011,0,,,,,,,2012-03-15,,no exact prior-year row in supplied split,False
+OBS000787,96223,2010,0,,,,,,,2011-02-25,,no exact prior-year row in supplied split,False
+OBS000789,1444307,2012,0,,,,,,,2012-10-15,,no exact prior-year row in supplied split,False
+OBS000790,1390777,2011,0,2010.0,OBS002056,,0.1650850045235223,0.0112343655804458,-0.0063941429824389,2012-02-28,2011-02-28,eligible for relative-date sensitivity experiment only,True
+OBS000792,1707502,2017,0,,,,,,,2019-03-13,,no exact prior-year row in supplied split,False
+OBS000794,4828,2011,0,,,,,,,2012-11-08,,no exact prior-year row in supplied split,False
+OBS000795,1576197,2017,0,,,,,,,2018-04-18,,no exact prior-year row in supplied split,False
+OBS000797,1397187,2015,0,,,,,,,2016-03-30,,no exact prior-year row in supplied split,False
+OBS000799,40533,2014,0,2013.0,OBS002064,4402000000.0,0.0331982861639803,0.0675774474246312,-0.0214745473572544,2015-02-09,2014-02-07,eligible for relative-date sensitivity experiment only,True
+OBS000800,1100397,2011,0,,,,,,,2012-01-26,,no exact prior-year row in supplied split,False
+OBS000801,1138723,2011,0,,,,,,,2012-09-10,,no exact prior-year row in supplied split,False
+OBS000803,100493,2018,0,,,,,,,2018-11-13,,no exact prior-year row in supplied split,False
+OBS000804,1086434,2017,0,2016.0,OBS002066,25448000.0,-0.0149826151090506,0.0861898746271191,-0.0111678467924287,2018-03-26,2017-03-20,eligible for relative-date sensitivity experiment only,True
+OBS000805,1587246,2013,0,,,,,,,2015-03-30,,no exact prior-year row in supplied split,False
+OBS000806,230211,2011,0,,,,,,,2012-07-16,,no exact prior-year row in supplied split,False
+OBS000807,1041803,2013,0,,,,,,,2013-10-30,,no exact prior-year row in supplied split,False
+OBS000808,1002047,2016,0,2015.0,OBS000978,778900000.0,0.0197414092329053,0.0601383428927412,-0.0760671091920689,2016-06-22,2015-06-12,eligible for relative-date sensitivity experiment only,True
+OBS000810,94845,2017,0,2016.0,OBS000981,479018000.0,0.0356057336113813,0.0991407463623805,-0.0052790679573552,2018-02-07,2017-02-09,eligible for relative-date sensitivity experiment only,True
+OBS000811,884905,2010,0,2009.0,OBS002076,1579000000.0,0.0967519534242378,0.091629827189361,-0.0667860143947974,2011-02-23,2010-02-24,eligible for relative-date sensitivity experiment only,True
+OBS000812,1586727,2014,0,2013.0,OBS002078,,,-0.0098522167487684,,2014-10-08,2014-10-08,eligible for relative-date sensitivity experiment only,True
+OBS000813,1073362,2013,0,,,,,,,2013-09-13,,no exact prior-year row in supplied split,False
+OBS000814,1665918,2017,0,2016.0,OBS002079,1226032000.0,-0.0319187727200556,0.0230748134233042,-0.0380391149071132,2018-02-27,2017-02-28,eligible for relative-date sensitivity experiment only,True
+OBS000815,105016,2010,0,,,,,,,2011-03-01,,no exact prior-year row in supplied split,False
+OBS000818,1497764,2013,0,,,,,,,2014-08-08,,no exact prior-year row in supplied split,False
+OBS000819,1059786,2012,0,,,,,,,2012-09-10,,no exact prior-year row in supplied split,False
+OBS000820,1393772,2017,0,,,,,,,2019-04-16,,no exact prior-year row in supplied split,False
+OBS000821,1011395,2014,0,,,,,,,2016-04-14,,no exact prior-year row in supplied split,False
+OBS000823,87347,2009,0,,,,,,,2010-02-05,,no exact prior-year row in supplied split,False
+OBS000824,1559289,2013,0,,,,,,,2014-03-10,,no exact prior-year row in supplied split,False
+OBS000825,1339048,2013,0,,,,,,,2014-03-03,,no exact prior-year row in supplied split,False
+OBS000828,1500122,2010,0,,,,,,,2012-03-27,,no exact prior-year row in supplied split,False
+OBS000829,2969,2009,0,,,,,,,2009-11-25,,no exact prior-year row in supplied split,False
+OBS000830,49600,2011,0,2010.0,OBS002102,,0.0040372739321759,0.0155178648095473,-0.0495665583027139,2012-02-23,2011-02-28,eligible for relative-date sensitivity experiment only,True
+OBS000831,916793,2018,0,,,,,,,2019-04-25,,no exact prior-year row in supplied split,False
+OBS000833,1625791,2018,0,,,,,,,2019-03-26,,no exact prior-year row in supplied split,False
+OBS000838,1099977,2010,0,,,,,,,2012-03-28,,no exact prior-year row in supplied split,False
+OBS000839,921547,2014,0,,,,,,,2015-03-06,,no exact prior-year row in supplied split,False
+OBS000840,1303652,2014,0,,,,,,,2015-02-27,,no exact prior-year row in supplied split,False
+OBS000841,703339,2011,0,,,,,,,2012-10-15,,no exact prior-year row in supplied split,False
+OBS000842,17843,2017,0,,,,,,,2017-08-11,,no exact prior-year row in supplied split,False
+OBS000844,911216,2018,0,,,,,,,2018-09-13,,no exact prior-year row in supplied split,False
+OBS000845,1174907,2011,0,,,,,,,2012-03-14,,no exact prior-year row in supplied split,False
+OBS000846,90168,2018,0,,,,,,,2018-12-06,,no exact prior-year row in supplied split,False
+OBS000848,1136174,2013,0,,,,,,,2014-03-31,,no exact prior-year row in supplied split,False
+OBS000851,29989,2012,0,2011.0,OBS002122,6632000000.0,0.0480065010400641,0.0475450132887463,-0.0181026415282682,2013-02-19,2012-02-17,eligible for relative-date sensitivity experiment only,True
+OBS000853,1659166,2015,0,,,,,,,2017-02-28,,no exact prior-year row in supplied split,False
+OBS000856,1085621,2017,0,2016.0,OBS002128,21033000.0,0.0079396815241346,0.1550789832961226,0.1643923519298299,2018-03-30,2017-03-31,eligible for relative-date sensitivity experiment only,True
+OBS000859,1508262,2011,0,2010.0,OBS001031,,,-0.52275,-0.05,2012-03-22,2012-03-22,eligible for relative-date sensitivity experiment only,True
+OBS000861,851968,2011,0,,,,,,,2012-02-29,,no exact prior-year row in supplied split,False
+OBS000865,1329394,2017,0,,,,,,,2018-04-30,,no exact prior-year row in supplied split,False
+OBS000867,1086745,2016,0,,,,,,,2016-07-28,,no exact prior-year row in supplied split,False
+OBS000868,1174922,2018,0,2017.0,OBS001039,224128000.0,0.0609175996734696,0.0606593888703427,-0.09168925755956,2019-02-28,2018-02-28,eligible for relative-date sensitivity experiment only,True
+OBS000871,1140310,2017,0,,,,,,,2017-09-27,,no exact prior-year row in supplied split,False
+OBS000872,1395400,2012,0,,,,,,,2012-07-31,,no exact prior-year row in supplied split,False
+OBS000874,1593204,2018,0,,,,,,,2019-08-06,,no exact prior-year row in supplied split,False
+OBS000876,701811,2013,0,2012.0,OBS002147,412245000.0,0.1254995405226755,0.0841855132299886,-0.0003343488192662,2014-03-17,2013-03-15,eligible for relative-date sensitivity experiment only,True
+OBS000877,1145057,2017,0,,,,,,,2018-02-22,,no exact prior-year row in supplied split,False
+OBS000881,1447362,2018,0,,,,,,,2020-03-10,,no exact prior-year row in supplied split,False
+OBS000882,1687542,2018,0,,,,,,,2019-05-10,,no exact prior-year row in supplied split,False
+OBS000885,882095,2015,0,,,,,,,2016-02-24,,no exact prior-year row in supplied split,False
+OBS000886,1541401,2012,0,,,,,,,2015-02-27,,no exact prior-year row in supplied split,False
+OBS000887,1310067,2010,0,,,,,,,2011-03-11,,no exact prior-year row in supplied split,False
+OBS000888,1110361,2013,0,2012.0,OBS001053,66600.0,-0.1092067310333416,-0.1140341507358263,-0.0081176829892515,2014-04-03,2013-03-25,eligible for relative-date sensitivity experiment only,True
+OBS000889,903129,2016,0,,,,,,,2017-02-23,,no exact prior-year row in supplied split,False
+OBS000893,1335105,2010,0,,,,,,,2012-03-29,,no exact prior-year row in supplied split,False
+OBS000894,1021561,2013,0,2012.0,OBS001058,36850000.0,0.1634290523494483,0.2067716080738368,-0.083336481855417,2014-03-18,2013-02-27,eligible for relative-date sensitivity experiment only,True
+OBS000895,886346,2011,0,,,,,,,2012-03-14,,no exact prior-year row in supplied split,False
+OBS000896,1066134,2013,0,,,,,,,2013-09-03,,no exact prior-year row in supplied split,False
+OBS000897,1412100,2017,0,2016.0,OBS002171,,0.0942750205866833,0.0081865668099399,-0.070391771848506,2018-03-01,2017-03-06,eligible for relative-date sensitivity experiment only,True
+OBS000898,37996,2014,0,2013.0,OBS002173,,0.0602034069082779,0.0364511691884456,-0.0167558204697131,2015-02-13,2014-02-18,eligible for relative-date sensitivity experiment only,True
+OBS000900,1497645,2012,0,,,,,,,2013-02-26,,no exact prior-year row in supplied split,False
+OBS000902,1528172,2015,0,2014.0,OBS002177,,-0.3805253217017923,-16.101324025440082,-0.8423755265056804,2016-04-05,2015-06-15,eligible for relative-date sensitivity experiment only,True
+OBS000903,31462,2017,0,2016.0,OBS002178,2341200000.0,-0.016709849423604,0.0674620454994198,-0.0374662919676835,2018-02-23,2017-02-24,eligible for relative-date sensitivity experiment only,True
+OBS000904,1018005,2010,0,,,,,,,2012-03-16,,no exact prior-year row in supplied split,False
+OBS000905,67215,2017,0,,,,,,,2017-09-01,,no exact prior-year row in supplied split,False
+OBS000906,894158,2010,0,,,,,,,2012-03-30,,no exact prior-year row in supplied split,False
+OBS000909,1090012,2010,0,2009.0,OBS001077,1208000000.0,-0.0696377084116836,-0.0804948533948111,-0.2343085365457674,2011-02-25,2010-02-25,eligible for relative-date sensitivity experiment only,True
+OBS000911,781902,2016,0,,,,,,,2017-01-27,,no exact prior-year row in supplied split,False
+OBS000916,1353970,2013,0,,,,,,,2014-03-26,,no exact prior-year row in supplied split,False
+OBS000917,1100682,2012,0,2011.0,OBS002195,184810000.0,-0.1009898042717868,0.06682093378696,-0.0588542127106021,2013-02-27,2012-02-27,eligible for relative-date sensitivity experiment only,True
+OBS000918,1659617,2017,0,,,,,,,2018-03-28,,no exact prior-year row in supplied split,False
+OBS000919,1364099,2018,0,,,,,,,2019-02-27,,no exact prior-year row in supplied split,False
+OBS000921,93751,2013,0,2012.0,OBS001087,,0.0265418974574198,0.0093807819138888,0.0010696185103172,2014-02-21,2013-02-22,eligible for relative-date sensitivity experiment only,True
+OBS000923,1477294,2013,0,,,,,,,2014-02-06,,no exact prior-year row in supplied split,False
+OBS000924,1015820,2014,0,,,,,,,2015-03-02,,no exact prior-year row in supplied split,False
+OBS000926,85961,2015,0,2014.0,OBS001093,794864000.0,0.0628534382743348,0.0232777103529713,-0.1226230270789287,2016-02-12,2015-02-13,eligible for relative-date sensitivity experiment only,True
+OBS000927,75679,2013,0,,,,,,,2014-03-27,,no exact prior-year row in supplied split,False
+OBS000928,95521,2014,0,,,,,,,2015-04-28,,no exact prior-year row in supplied split,False
+OBS000929,1610950,2017,0,,,,,,,2018-02-28,,no exact prior-year row in supplied split,False
+OBS000930,203077,2012,0,2011.0,OBS002206,1366877000.0,0.0512166769704316,0.0939915628824877,-0.052476601360112,2013-02-26,2012-02-29,eligible for relative-date sensitivity experiment only,True
+OBS000932,924717,2013,0,,,,,,,2013-12-11,,no exact prior-year row in supplied split,False
+OBS000933,1413754,2011,0,,,,,,,2012-07-16,,no exact prior-year row in supplied split,False
+OBS000935,1378992,2017,0,2016.0,OBS001107,704000000.0,0.5220763723150359,0.0372210393502089,-0.0979418026969481,2017-11-21,2016-11-30,eligible for relative-date sensitivity experiment only,True
+OBS000937,230557,2014,0,,,,,,,2015-02-26,,no exact prior-year row in supplied split,False
+OBS000940,1220606,2012,0,,,,,,,2013-03-19,,no exact prior-year row in supplied split,False
+OBS000941,1388320,2012,0,2011.0,OBS001112,,0.0,68.59333333333333,65.0,2013-03-29,2012-04-12,eligible for relative-date sensitivity experiment only,True
+OBS000943,1532063,2016,0,,,,,,,2017-02-14,,no exact prior-year row in supplied split,False
+OBS000944,1320461,2017,0,2016.0,OBS002225,460503000.0,0.0813308382791764,0.05796003914934,-0.0937069562639152,2018-02-20,2017-02-17,eligible for relative-date sensitivity experiment only,True
+OBS000946,1023313,2017,0,,,,,,,2018-03-09,,no exact prior-year row in supplied split,False
+OBS000949,1649904,2016,0,,,,,,,2018-03-12,,no exact prior-year row in supplied split,False
+OBS000952,759944,2013,0,,,,,,,2015-03-03,,no exact prior-year row in supplied split,False
+OBS000953,1337013,2013,0,,,,,,,2014-03-11,,no exact prior-year row in supplied split,False
+OBS000954,1232524,2014,0,,,,,,,2015-02-24,,no exact prior-year row in supplied split,False
+OBS000956,1465509,2014,0,,,,,,,2015-04-08,,no exact prior-year row in supplied split,False
+OBS000957,1607678,2017,0,2016.0,OBS002232,,-0.0585134382483231,-0.9829467815493482,-0.2442423406773106,2018-03-07,2017-03-21,eligible for relative-date sensitivity experiment only,True
+OBS000958,1466085,2016,0,,,,,,,2017-03-03,,no exact prior-year row in supplied split,False
+OBS000961,1387135,2010,0,,,,,,,2012-03-27,,no exact prior-year row in supplied split,False
+OBS000962,1617669,2018,0,,,,,,,2019-03-07,,no exact prior-year row in supplied split,False
+OBS000964,100378,2017,0,,,,,,,2017-08-31,,no exact prior-year row in supplied split,False
+OBS000967,937098,2015,0,2014.0,OBS002246,,0.6363712399058226,0.0081940472205963,-0.0731478793666202,2016-04-01,2015-03-30,eligible for relative-date sensitivity experiment only,True
+OBS000968,860748,2014,0,,,,,,,2015-02-12,,no exact prior-year row in supplied split,False
+OBS000971,1108524,2018,0,,,,,,,2019-03-08,,no exact prior-year row in supplied split,False
+OBS000972,1500217,2010,0,,,,,,,2012-03-09,,no exact prior-year row in supplied split,False
+OBS000973,1088213,2010,0,,,,,,,2012-03-27,,no exact prior-year row in supplied split,False
+OBS000974,862923,2010,0,,,,,,,2012-03-29,,no exact prior-year row in supplied split,False
+OBS000976,1754323,2018,0,,,,,,,2019-04-30,,no exact prior-year row in supplied split,False
+OBS000978,1002047,2015,0,,,,,,,2015-06-12,,no exact prior-year row in supplied split,False
+OBS000979,24545,2017,0,,,,,,,2018-02-14,,no exact prior-year row in supplied split,False
+OBS000980,797468,2010,0,2009.0,OBS002265,4142000000.0,0.0648096877482726,0.067975654688338,-0.0675792271995895,2011-02-24,2010-02-25,eligible for relative-date sensitivity experiment only,True
+OBS000981,94845,2016,0,2015.0,OBS002266,498196000.0,-0.0135694286702144,0.0721140238699774,-0.0030631140603684,2017-02-09,2016-02-11,eligible for relative-date sensitivity experiment only,True
+OBS000984,773910,2009,0,,,,,,,2010-02-23,,no exact prior-year row in supplied split,False
+OBS000985,802967,2014,0,,,,,,,2015-03-23,,no exact prior-year row in supplied split,False
+OBS000986,1733186,2017,0,,,,,,,2019-02-22,,no exact prior-year row in supplied split,False
+OBS000989,1053374,2012,0,,,,,,,2013-03-15,,no exact prior-year row in supplied split,False
+OBS000991,1050797,2016,0,,,,,,,2017-02-23,,no exact prior-year row in supplied split,False
+OBS000993,77776,2013,0,,,,,,,2014-02-26,,no exact prior-year row in supplied split,False
+OBS000994,1626696,2016,0,,,,,,,2016-12-23,,no exact prior-year row in supplied split,False
+OBS000995,313143,2011,0,,,,,,,2011-05-26,,no exact prior-year row in supplied split,False
+OBS000997,1549872,2012,0,,,,,,,2013-05-16,,no exact prior-year row in supplied split,False
+OBS001000,52988,2013,0,,,,,,,2013-11-22,,no exact prior-year row in supplied split,False
+OBS001001,12927,2013,0,2012.0,OBS000580,5608000000.0,0.1113944940364564,0.0461860944327992,-0.0427280586444973,2014-02-14,2013-02-11,eligible for relative-date sensitivity experiment only,True
+OBS001003,1050550,2011,0,,,,,,,2012-03-06,,no exact prior-year row in supplied split,False
+OBS001004,1021860,2016,0,,,,,,,2017-02-17,,no exact prior-year row in supplied split,False
+OBS001007,1735707,2018,0,,,,,,,2019-03-01,,no exact prior-year row in supplied split,False
+OBS001011,915778,2012,0,,,,,,,2013-03-18,,no exact prior-year row in supplied split,False
+OBS001013,1090514,2011,0,,,,,,,2013-01-07,,no exact prior-year row in supplied split,False
+OBS001014,59478,2015,0,,,,,,,2016-02-19,,no exact prior-year row in supplied split,False
+OBS001015,1390777,2013,0,2012.0,OBS000592,,0.1036812946941887,0.0071464481129869,0.0023850722536594,2014-02-28,2013-02-28,eligible for relative-date sensitivity experiment only,True
+OBS001017,1428875,2017,0,,,,,,,2018-02-28,,no exact prior-year row in supplied split,False
+OBS001018,102212,2017,0,2016.0,OBS000593,,0.469213402138116,0.0054866547425808,-0.0038821493003003,2018-03-01,2017-03-03,eligible for relative-date sensitivity experiment only,True
+OBS001019,1312910,2015,0,,,,,,,2016-03-28,,no exact prior-year row in supplied split,False
+OBS001021,1594109,2016,0,,,,,,,2017-02-28,,no exact prior-year row in supplied split,False
+OBS001022,1579214,2016,0,,,,,,,2018-02-22,,no exact prior-year row in supplied split,False
+OBS001023,1142750,2018,0,,,,,,,2019-02-21,,no exact prior-year row in supplied split,False
+OBS001024,1100397,2013,0,2012.0,OBS000600,,-0.3235076575702917,-2.5527133646258564,-1.5865182360356669,2014-01-29,2013-02-14,eligible for relative-date sensitivity experiment only,True
+OBS001026,1263872,2012,0,,,,,,,2013-04-15,,no exact prior-year row in supplied split,False
+OBS001028,1397911,2016,0,2015.0,OBS000604,,0.1160377221091224,0.0393800599016291,-0.0258204159703147,2017-02-24,2016-02-25,eligible for relative-date sensitivity experiment only,True
+OBS001029,831259,2016,0,,,,,,,2017-02-24,,no exact prior-year row in supplied split,False
+OBS001030,316709,2011,0,2010.0,OBS000606,,0.2271877610001194,0.0054047940761552,0.0055119375710569,2012-02-24,2011-02-25,eligible for relative-date sensitivity experiment only,True
+OBS001031,1508262,2010,0,,,,,,,2012-03-22,,no exact prior-year row in supplied split,False
+OBS001033,1332349,2014,0,,,,,,,2015-02-25,,no exact prior-year row in supplied split,False
+OBS001035,1499200,2015,0,,,,,,,2016-02-19,,no exact prior-year row in supplied split,False
+OBS001036,1027207,2015,0,2014.0,OBS000615,117854000.0,-0.0127430357283749,-0.0017994216817526,-0.0956358304290685,2016-03-01,2015-03-02,eligible for relative-date sensitivity experiment only,True
+OBS001037,1089907,2010,0,,,,,,,2012-03-30,,no exact prior-year row in supplied split,False
+OBS001039,1174922,2017,0,,,,,,,2018-02-28,,no exact prior-year row in supplied split,False
+OBS001041,866439,2013,0,,,,,,,2014-03-17,,no exact prior-year row in supplied split,False
+OBS001042,1001902,2010,0,,,,,,,2012-02-21,,no exact prior-year row in supplied split,False
+OBS001048,1208261,2017,0,,,,,,,2018-04-02,,no exact prior-year row in supplied split,False
+OBS001050,1141391,2014,0,,,,,,,2015-02-13,,no exact prior-year row in supplied split,False
+OBS001052,2969,2011,0,2010.0,OBS000641,1481900000.0,0.0365950065622338,0.0775654795553043,-0.0371810815903523,2011-11-22,2010-11-23,eligible for relative-date sensitivity experiment only,True
+OBS001053,1110361,2012,0,,,,,,,2013-03-25,,no exact prior-year row in supplied split,False
+OBS001054,895655,2015,0,,,,,,,2016-02-26,,no exact prior-year row in supplied split,False
+OBS001055,801898,2012,0,,,,,,,2012-12-18,,no exact prior-year row in supplied split,False
+OBS001058,1021561,2012,0,,,,,,,2013-02-27,,no exact prior-year row in supplied split,False
+OBS001059,1571804,2014,0,,,,,,,2015-05-18,,no exact prior-year row in supplied split,False
+OBS001061,1133421,2018,0,,,,,,,2019-01-31,,no exact prior-year row in supplied split,False
+OBS001062,911148,2016,0,,,,,,,2017-03-31,,no exact prior-year row in supplied split,False
+OBS001063,915778,2015,0,,,,,,,2016-03-15,,no exact prior-year row in supplied split,False
+OBS001065,1596783,2014,0,,,,,,,2014-09-08,,no exact prior-year row in supplied split,False
+OBS001066,1649338,2016,0,,,,,,,2016-12-23,,no exact prior-year row in supplied split,False
+OBS001067,1572699,2013,0,,,,,,,2014-06-13,,no exact prior-year row in supplied split,False
+OBS001068,914122,2017,0,,,,,,,2018-04-19,,no exact prior-year row in supplied split,False
+OBS001069,1386926,2013,0,2012.0,OBS001235,,-0.033345830594498,0.0409535233431143,0.0206462302042436,2014-02-27,2013-02-28,eligible for relative-date sensitivity experiment only,True
+OBS001072,1390213,2013,0,,,,,,,2014-03-14,,no exact prior-year row in supplied split,False
+OBS001077,1090012,2009,0,,,,,,,2010-02-25,,no exact prior-year row in supplied split,False
+OBS001078,1560905,2016,0,,,,,,,2016-07-14,,no exact prior-year row in supplied split,False
+OBS001079,1041177,2013,0,2012.0,OBS000671,7023880.0,0.1188854637274201,0.0293914312885693,-0.0026892193072892,2013-09-20,2012-09-14,eligible for relative-date sensitivity experiment only,True
+OBS001081,822411,2015,0,,,,,,,2016-03-30,,no exact prior-year row in supplied split,False
+OBS001082,1592782,2015,0,,,,,,,2016-02-03,,no exact prior-year row in supplied split,False
+OBS001084,851968,2013,0,2012.0,OBS001248,679473000.0,0.0157029358251099,0.0400095540240411,-0.0539303553853936,2014-02-28,2013-02-27,eligible for relative-date sensitivity experiment only,True
+OBS001087,93751,2012,0,2011.0,OBS000676,,0.3509049562318931,0.0101767144053512,-0.0077067410132191,2013-02-22,2012-02-27,eligible for relative-date sensitivity experiment only,True
+OBS001088,1361394,2012,0,,,,,,,2013-02-28,,no exact prior-year row in supplied split,False
+OBS001090,936402,2014,0,,,,,,,2015-02-24,,no exact prior-year row in supplied split,False
+OBS001092,1042825,2012,0,,,,,,,2013-02-28,,no exact prior-year row in supplied split,False
+OBS001093,85961,2014,0,2013.0,OBS000678,777370000.0,0.0943388605741162,0.0272967068767114,-0.1131037727028454,2015-02-13,2014-02-14,eligible for relative-date sensitivity experiment only,True
+OBS001095,42888,2017,0,,,,,,,2018-02-20,,no exact prior-year row in supplied split,False
+OBS001096,790070,2010,0,2009.0,OBS001253,,0.123035823674348,0.0429335355801687,-0.0886352201563104,2011-02-28,2010-02-26,eligible for relative-date sensitivity experiment only,True
+OBS001101,903127,2011,0,,,,,,,2012-02-28,,no exact prior-year row in supplied split,False
+OBS001105,1356104,2016,0,,,,,,,2017-02-17,,no exact prior-year row in supplied split,False
+OBS001106,895126,2013,0,,,,,,,2014-02-27,,no exact prior-year row in supplied split,False
+OBS001107,1378992,2016,0,,,,,,,2016-11-30,,no exact prior-year row in supplied split,False
+OBS001108,352915,2014,0,2013.0,OBS001267,1116961000.0,0.0135205612398627,0.0618599192881348,-0.0452392438582834,2015-02-26,2014-02-27,eligible for relative-date sensitivity experiment only,True
+OBS001109,1129260,2016,0,,,,,,,2017-03-15,,no exact prior-year row in supplied split,False
+OBS001110,1507986,2017,0,,,,,,,2018-03-28,,no exact prior-year row in supplied split,False
+OBS001111,319671,2014,0,,,,,,,2015-04-15,,no exact prior-year row in supplied split,False
+OBS001112,1388320,2011,0,,,,,,,2012-04-12,,no exact prior-year row in supplied split,False
+OBS001116,1590364,2016,0,,,,,,,2017-02-24,,no exact prior-year row in supplied split,False
+OBS001117,1258602,2012,0,2011.0,OBS001277,,-0.0016094529165411,0.0078975986387691,-0.0041172950800996,2013-02-28,2012-02-28,eligible for relative-date sensitivity experiment only,True
+OBS001121,895051,2013,0,,,,,,,2014-03-21,,no exact prior-year row in supplied split,False
+OBS001125,1403161,2015,0,,,,,,,2015-11-20,,no exact prior-year row in supplied split,False
+OBS001126,754737,2012,0,2011.0,OBS000719,756000000.0,0.0436458975940776,0.0292053429929816,-0.0319975850879178,2013-02-28,2012-02-29,eligible for relative-date sensitivity experiment only,True
+OBS001127,318154,2015,0,2014.0,OBS000723,2546000000.0,0.0436143667296786,0.0763390412479464,-0.0502760223185874,2016-02-16,2015-02-19,eligible for relative-date sensitivity experiment only,True
+OBS001128,1369568,2016,0,2015.0,OBS001291,,0.3688041423622974,-0.3890592235013256,-0.0426448290531794,2017-03-15,2016-03-15,eligible for relative-date sensitivity experiment only,True
+OBS001130,1180145,2017,0,,,,,,,2017-08-24,,no exact prior-year row in supplied split,False
+OBS001134,1406587,2010,0,,,,,,,2012-03-07,,no exact prior-year row in supplied split,False
+OBS001135,1353970,2015,0,2014.0,OBS000743,203998138.0,0.2080834787830678,0.1016768055736526,-0.023548510599008,2016-03-15,2015-03-16,eligible for relative-date sensitivity experiment only,True
+OBS001136,102729,2009,0,,,,,,,2011-02-23,,no exact prior-year row in supplied split,False
+OBS001137,856135,2014,0,,,,,,,2014-06-27,,no exact prior-year row in supplied split,False
+OBS001138,1477294,2015,0,,,,,,,2016-02-02,,no exact prior-year row in supplied split,False
+OBS001141,1619954,2016,0,,,,,,,2017-02-23,,no exact prior-year row in supplied split,False
+OBS001144,95521,2016,0,,,,,,,2017-04-25,,no exact prior-year row in supplied split,False
+OBS001148,1468679,2017,0,,,,,,,2018-01-16,,no exact prior-year row in supplied split,False
+OBS001149,203077,2014,0,2013.0,OBS000754,1422000000.0,0.1053823751483118,0.0740816640196731,-0.0243864952097955,2015-02-26,2014-02-26,eligible for relative-date sensitivity experiment only,True
+OBS001150,1800,2011,0,,,,,,,2012-02-21,,no exact prior-year row in supplied split,False
+OBS001151,880984,2017,0,,,,,,,2018-03-26,,no exact prior-year row in supplied split,False
+OBS001155,875320,2012,0,,,,,,,2013-03-01,,no exact prior-year row in supplied split,False
+OBS001156,1142801,2016,0,,,,,,,2017-04-17,,no exact prior-year row in supplied split,False
+OBS001158,1499875,2011,0,,,,,,,2012-02-29,,no exact prior-year row in supplied split,False
+OBS001159,1071760,2010,0,,,,,,,2012-03-15,,no exact prior-year row in supplied split,False
+OBS001160,97134,2017,0,,,,,,,2018-02-28,,no exact prior-year row in supplied split,False
+OBS001163,1046568,2013,0,,,,,,,2014-02-27,,no exact prior-year row in supplied split,False
+OBS001164,230557,2016,0,2015.0,OBS001319,,0.0490588083354224,0.0245975395341963,-0.0319915871167863,2017-02-22,2016-02-24,eligible for relative-date sensitivity experiment only,True
+OBS001170,884144,2017,0,,,,,,,2018-03-16,,no exact prior-year row in supplied split,False
+OBS001172,8858,2013,0,2012.0,OBS000777,4607324000.0,0.0264797509360643,0.0564944664428385,0.0038160882778657,2013-08-09,2012-08-10,eligible for relative-date sensitivity experiment only,True
+OBS001176,1329099,2015,0,2014.0,OBS000783,590602000.0,0.3698188711323606,0.1529675512929181,-0.055100207877105,2016-04-08,2015-03-27,eligible for relative-date sensitivity experiment only,True
+OBS001178,1011659,2010,0,,,,,,,2012-03-26,,no exact prior-year row in supplied split,False
+OBS001179,1000697,2010,0,,,,,,,2011-02-25,,no exact prior-year row in supplied split,False
+OBS001182,919465,2011,0,,,,,,,2011-12-19,,no exact prior-year row in supplied split,False
+OBS001184,1639669,2015,0,,,,,,,2016-02-24,,no exact prior-year row in supplied split,False
+OBS001187,1479247,2012,0,2011.0,OBS000785,,2.4317554164081177,-0.2982049410602779,0.1100034950356359,2013-03-13,2012-03-15,eligible for relative-date sensitivity experiment only,True
+OBS001189,1444307,2013,0,2012.0,OBS000789,,0.3092458695346434,,,2013-09-27,2012-10-15,eligible for relative-date sensitivity experiment only,True
+OBS001192,931059,2013,0,,,,,,,2013-06-27,,no exact prior-year row in supplied split,False
+OBS001193,73124,2009,0,,,,,,,2010-02-26,,no exact prior-year row in supplied split,False
+OBS001197,1122904,2013,0,,,,,,,2014-02-25,,no exact prior-year row in supplied split,False
+OBS001198,1346022,2013,0,,,,,,,2013-12-06,,no exact prior-year row in supplied split,False
+OBS001199,1563665,2018,0,,,,,,,2019-03-29,,no exact prior-year row in supplied split,False
+OBS001200,1622345,2018,0,,,,,,,2019-04-01,,no exact prior-year row in supplied split,False
+OBS001204,1053374,2014,0,,,,,,,2015-03-13,,no exact prior-year row in supplied split,False
+OBS001206,1103795,2013,0,,,,,,,2014-03-17,,no exact prior-year row in supplied split,False
+OBS001208,30554,2011,0,,,,,,,2012-02-09,,no exact prior-year row in supplied split,False
+OBS001210,87347,2010,0,2009.0,OBS000823,6088000000.0,0.0460754587227658,0.0957589831337081,-0.0665179662674162,2011-02-04,2010-02-05,eligible for relative-date sensitivity experiment only,True
+OBS001211,1405495,2018,0,,,,,,,2019-02-21,,no exact prior-year row in supplied split,False
+OBS001212,40729,2010,0,,,,,,,2012-02-28,,no exact prior-year row in supplied split,False
+OBS001215,875729,2012,0,,,,,,,2012-09-25,,no exact prior-year row in supplied split,False
+OBS001216,1297336,2012,0,,,,,,,2013-03-11,,no exact prior-year row in supplied split,False
+OBS001217,1549802,2016,0,,,,,,,2017-05-01,,no exact prior-year row in supplied split,False
+OBS001218,1573683,2014,0,,,,,,,2015-03-27,,no exact prior-year row in supplied split,False
+OBS001219,940332,2011,0,,,,,,,2012-03-15,,no exact prior-year row in supplied split,False
+OBS001222,1482512,2014,0,2013.0,OBS001374,,0.3664728247279909,-0.0080374666347328,-0.03055028442434,2015-03-03,2014-03-03,eligible for relative-date sensitivity experiment only,True
+OBS001223,703339,2012,0,2011.0,OBS000841,,,-99.88945607412492,-57.368715682910086,2012-10-15,2012-10-15,eligible for relative-date sensitivity experiment only,True
+OBS001224,1643721,2018,0,,,,,,,2018-09-28,,no exact prior-year row in supplied split,False
+OBS001226,1391407,2014,0,,,,,,,2015-05-01,,no exact prior-year row in supplied split,False
+OBS001228,904163,2011,0,,,,,,,2012-03-06,,no exact prior-year row in supplied split,False
+OBS001229,89270,2012,0,,,,,,,2013-03-28,,no exact prior-year row in supplied split,False
+OBS001230,1575879,2014,0,,,,,,,2015-03-16,,no exact prior-year row in supplied split,False
+OBS001231,1479247,2015,0,,,,,,,2016-03-11,,no exact prior-year row in supplied split,False
+OBS001232,1007587,2017,0,,,,,,,2018-03-02,,no exact prior-year row in supplied split,False
+OBS001233,887226,2018,0,,,,,,,2018-08-30,,no exact prior-year row in supplied split,False
+OBS001235,1386926,2012,0,,,,,,,2013-02-28,,no exact prior-year row in supplied split,False
+OBS001236,1519177,2011,0,,,,,,,2012-06-28,,no exact prior-year row in supplied split,False
+OBS001237,833795,2012,0,,,,,,,2013-02-15,,no exact prior-year row in supplied split,False
+OBS001240,6494,2018,0,,,,,,,2019-03-29,,no exact prior-year row in supplied split,False
+OBS001243,1452751,2014,0,,,,,,,2015-04-02,,no exact prior-year row in supplied split,False
+OBS001244,1581607,2014,0,,,,,,,2015-03-16,,no exact prior-year row in supplied split,False
+OBS001248,851968,2012,0,2011.0,OBS000861,686165000.0,0.017593589428696,0.0282681549536072,-0.0206532969843368,2013-02-27,2012-02-29,eligible for relative-date sensitivity experiment only,True
+OBS001252,1424151,2012,0,,,,,,,2013-04-15,,no exact prior-year row in supplied split,False
+OBS001253,790070,2009,0,,,,,,,2010-02-26,,no exact prior-year row in supplied split,False
+OBS001255,354655,2012,0,,,,,,,2012-10-10,,no exact prior-year row in supplied split,False
+OBS001256,87347,2013,0,,,,,,,2014-01-31,,no exact prior-year row in supplied split,False
+OBS001257,1294016,2014,0,,,,,,,2015-02-25,,no exact prior-year row in supplied split,False
+OBS001259,1398529,2015,0,,,,,,,2016-05-23,,no exact prior-year row in supplied split,False
+OBS001260,1446714,2017,0,,,,,,,2018-02-21,,no exact prior-year row in supplied split,False
+OBS001261,1677897,2018,0,,,,,,,2020-07-08,,no exact prior-year row in supplied split,False
+OBS001262,885721,2009,0,,,,,,,2010-02-24,,no exact prior-year row in supplied split,False
+OBS001265,1141391,2016,0,2015.0,OBS001426,1079000000.0,0.0613216778654837,0.2410279131590607,-0.0148743591366542,2017-02-15,2016-02-12,eligible for relative-date sensitivity experiment only,True
+OBS001266,1201663,2012,0,,,,,,,2013-03-04,,no exact prior-year row in supplied split,False
+OBS001267,352915,2013,0,,,,,,,2014-02-27,,no exact prior-year row in supplied split,False
+OBS001268,1399356,2012,0,,,,,,,2013-04-15,,no exact prior-year row in supplied split,False
+OBS001271,1638058,2016,0,,,,,,,2017-02-24,,no exact prior-year row in supplied split,False
+OBS001272,1362004,2011,0,,,,,,,2012-03-02,,no exact prior-year row in supplied split,False
+OBS001274,912183,2012,0,,,,,,,2013-02-27,,no exact prior-year row in supplied split,False
+OBS001276,1021561,2014,0,2013.0,OBS000894,68652000.0,0.5795393730803959,0.2453878974528651,-0.1111565049938314,2015-03-02,2014-03-18,eligible for relative-date sensitivity experiment only,True
+OBS001277,1258602,2011,0,,,,,,,2012-02-28,,no exact prior-year row in supplied split,False
+OBS001279,1420720,2012,0,,,,,,,2012-10-15,,no exact prior-year row in supplied split,False
+OBS001282,915778,2017,0,,,,,,,2018-03-16,,no exact prior-year row in supplied split,False
+OBS001283,1644509,2016,0,,,,,,,2017-03-03,,no exact prior-year row in supplied split,False
+OBS001284,1378706,2013,0,,,,,,,2014-04-09,,no exact prior-year row in supplied split,False
+OBS001285,1457543,2010,0,,,,,,,2013-01-31,,no exact prior-year row in supplied split,False
+OBS001286,31462,2018,0,2017.0,OBS000903,2574100000.0,0.0890443093910595,0.0795140575463666,-0.0297133127549448,2019-03-01,2018-02-23,eligible for relative-date sensitivity experiment only,True
+OBS001287,1618921,2017,0,2016.0,OBS001445,6260000000.0,0.056788113169143,0.0589948398953841,-0.0519403407082773,2017-10-25,2016-10-20,eligible for relative-date sensitivity experiment only,True
+OBS001289,872821,2010,0,,,,,,,2011-03-01,,no exact prior-year row in supplied split,False
+OBS001290,1123360,2017,0,,,,,,,2018-02-23,,no exact prior-year row in supplied split,False
+OBS001291,1369568,2015,0,,,,,,,2016-03-15,,no exact prior-year row in supplied split,False
+OBS001292,1053369,2015,0,2014.0,OBS001449,732076.0,1.185836519886998,-5.449632711586016,-5.211679251008419,2015-06-15,2014-06-30,eligible for relative-date sensitivity experiment only,True
+OBS001293,106532,2018,0,,,,,,,2019-03-14,,no exact prior-year row in supplied split,False
+OBS001298,1560905,2018,0,,,,,,,2018-07-12,,no exact prior-year row in supplied split,False
+OBS001300,1567094,2014,0,,,,,,,2015-03-04,,no exact prior-year row in supplied split,False
+OBS001304,1237831,2012,0,,,,,,,2013-03-05,,no exact prior-year row in supplied split,False
+OBS001306,1604416,2015,0,,,,,,,2016-01-14,,no exact prior-year row in supplied split,False
+OBS001309,1502966,2017,0,,,,,,,2017-12-29,,no exact prior-year row in supplied split,False
+OBS001312,1677940,2016,0,2015.0,OBS001468,,,-0.7265268915223336,-0.1276207839562443,2017-04-28,2017-04-28,eligible for relative-date sensitivity experiment only,True
+OBS001313,920465,2013,0,,,,,,,2014-03-31,,no exact prior-year row in supplied split,False
+OBS001315,1408057,2013,0,,,,,,,2014-02-24,,no exact prior-year row in supplied split,False
+OBS001316,1420565,2018,0,,,,,,,2019-03-29,,no exact prior-year row in supplied split,False
+OBS001318,1040719,2012,0,,,,,,,2013-03-18,,no exact prior-year row in supplied split,False
+OBS001319,230557,2015,0,2014.0,OBS000937,,0.0496605355197705,0.0220712869561428,-0.0141515688172478,2016-02-24,2015-02-26,eligible for relative-date sensitivity experiment only,True
+OBS001321,1024628,2016,0,,,,,,,2017-06-08,,no exact prior-year row in supplied split,False
+OBS001322,872589,2018,0,,,,,,,2019-02-07,,no exact prior-year row in supplied split,False
+OBS001323,1008817,2010,0,,,,,,,2011-02-25,,no exact prior-year row in supplied split,False
+OBS001324,1532063,2017,0,2016.0,OBS000943,7062100000.0,-0.0281425080714381,0.0648530025279031,-0.0288603862148317,2018-02-27,2017-02-14,eligible for relative-date sensitivity experiment only,True
+OBS001325,1051470,2012,0,,,,,,,2013-02-12,,no exact prior-year row in supplied split,False
+OBS001326,1320461,2018,0,2017.0,OBS000944,494049000.0,0.0938900398201711,0.0518665606102715,-0.0683032574007877,2019-02-25,2018-02-20,eligible for relative-date sensitivity experiment only,True
+OBS001328,839470,2018,0,,,,,,,2019-02-15,,no exact prior-year row in supplied split,False
+OBS001331,1457543,2013,0,,,,,,,2013-08-09,,no exact prior-year row in supplied split,False
+OBS001332,1342803,2010,0,,,,,,,2011-06-07,,no exact prior-year row in supplied split,False
+OBS001333,1113232,2014,0,,,,,,,2015-03-12,,no exact prior-year row in supplied split,False
+OBS001334,898770,2013,0,,,,,,,2013-08-29,,no exact prior-year row in supplied split,False
+OBS001338,96536,2018,0,,,,,,,2018-08-29,,no exact prior-year row in supplied split,False
+OBS001340,896841,2013,0,,,,,,,2014-09-12,,no exact prior-year row in supplied split,False
+OBS001341,792935,2015,0,,,,,,,2016-04-18,,no exact prior-year row in supplied split,False
+OBS001344,1130258,2010,0,,,,,,,2012-02-17,,no exact prior-year row in supplied split,False
+OBS001348,945394,2009,0,,,,,,,2011-02-22,,no exact prior-year row in supplied split,False
+OBS001351,1088213,2011,0,2010.0,OBS000973,0.0,,-39.35725458596009,-29.373607621936767,2012-03-27,2012-03-27,eligible for relative-date sensitivity experiment only,True
+OBS001354,24545,2018,0,2017.0,OBS000979,728300000.0,0.0308573181330198,0.0474656141128139,-0.0151740942868074,2019-02-12,2018-02-14,eligible for relative-date sensitivity experiment only,True
+OBS001356,802967,2015,0,2014.0,OBS000985,125121000.0,-0.2021407107829844,-0.2242931484544806,-0.1700964870879595,2016-03-22,2015-03-23,eligible for relative-date sensitivity experiment only,True
+OBS001357,1733186,2018,0,2017.0,OBS000986,448000000.0,,-0.1305655836341757,-0.1299638989169675,2019-02-22,2019-02-22,eligible for relative-date sensitivity experiment only,True
+OBS001358,31667,2018,0,,,,,,,2019-05-29,,no exact prior-year row in supplied split,False
+OBS001359,875320,2014,0,,,,,,,2015-02-13,,no exact prior-year row in supplied split,False
+OBS001360,54681,2012,0,,,,,,,2013-04-01,,no exact prior-year row in supplied split,False
+OBS001362,31277,2011,0,,,,,,,2012-02-24,,no exact prior-year row in supplied split,False
+OBS001364,1615780,2014,0,,,,,,,2015-03-31,,no exact prior-year row in supplied split,False
+OBS001366,230557,2018,0,2017.0,OBS001510,,0.0449415213582444,0.0224468646007696,-0.0268452672630257,2019-02-15,2018-02-20,eligible for relative-date sensitivity experiment only,True
+OBS001373,12927,2014,0,2013.0,OBS001001,6546000000.0,0.0423753599712022,0.0505069977252573,-0.0395904361667557,2015-02-12,2014-02-14,eligible for relative-date sensitivity experiment only,True
+OBS001374,1482512,2013,0,,,,,,,2014-03-03,,no exact prior-year row in supplied split,False
+OBS001375,1011659,2012,0,2011.0,OBS001538,,0.1337471711948619,0.009219484159196,-0.0127390044616141,2013-03-11,2012-03-26,eligible for relative-date sensitivity experiment only,True
+OBS001377,1316317,2016,0,2015.0,OBS001546,21864000.0,-0.0661596375444208,-0.0317126568296754,0.0527586668053553,2017-04-27,2016-04-29,eligible for relative-date sensitivity experiment only,True
+OBS001379,1311370,2015,0,,,,,,,2016-02-25,,no exact prior-year row in supplied split,False
+OBS001380,1639669,2017,0,,,,,,,2018-01-31,,no exact prior-year row in supplied split,False
+OBS001383,936468,2011,0,,,,,,,2012-02-23,,no exact prior-year row in supplied split,False
+OBS001385,721683,2017,0,,,,,,,2018-02-23,,no exact prior-year row in supplied split,False
+OBS001387,1499807,2017,0,,,,,,,2018-03-01,,no exact prior-year row in supplied split,False
+OBS001388,929940,2013,0,,,,,,,2013-08-15,,no exact prior-year row in supplied split,False
+OBS001389,1317880,2013,0,,,,,,,2013-09-30,,no exact prior-year row in supplied split,False
+OBS001390,73124,2011,0,2010.0,OBS001556,,0.0207252119817631,0.0080669745652328,-0.0014543447797215,2012-02-24,2011-02-25,eligible for relative-date sensitivity experiment only,True
+OBS001392,1301787,2011,0,,,,,,,2012-02-27,,no exact prior-year row in supplied split,False
+OBS001393,849399,2012,0,,,,,,,2012-05-21,,no exact prior-year row in supplied split,False
+OBS001396,1281895,2017,0,,,,,,,2018-03-07,,no exact prior-year row in supplied split,False
+OBS001397,1170650,2009,0,,,,,,,2010-02-23,,no exact prior-year row in supplied split,False
+OBS001398,1122904,2015,0,,,,,,,2016-02-19,,no exact prior-year row in supplied split,False
+OBS001400,1117297,2013,0,,,,,,,2013-08-20,,no exact prior-year row in supplied split,False
+OBS001402,783005,2017,0,,,,,,,2018-05-10,,no exact prior-year row in supplied split,False
+OBS001407,317540,2011,0,,,,,,,2012-03-16,,no exact prior-year row in supplied split,False
+OBS001409,355429,2014,0,,,,,,,2015-02-26,,no exact prior-year row in supplied split,False
+OBS001410,1434621,2017,0,,,,,,,2018-02-26,,no exact prior-year row in supplied split,False
+OBS001411,1024795,2010,0,,,,,,,2012-03-14,,no exact prior-year row in supplied split,False
+OBS001412,866439,2014,0,2013.0,OBS001041,,0.5698584020979118,1.1301133221276365,1.4511521986661606,2015-03-30,2014-03-17,eligible for relative-date sensitivity experiment only,True
+OBS001413,926326,2010,0,,,,,,,2012-03-08,,no exact prior-year row in supplied split,False
+OBS001415,30554,2013,0,2012.0,OBS001574,4069000000.0,0.0256537160768786,0.0567658915991367,-0.0419635949016573,2014-02-05,2013-02-07,eligible for relative-date sensitivity experiment only,True
+OBS001416,40729,2012,0,2011.0,OBS001576,,0.0700606948514022,-0.0008818565045342,-0.0317356003224112,2013-03-01,2012-02-28,eligible for relative-date sensitivity experiment only,True
+OBS001419,1551182,2011,0,2010.0,OBS001577,,,0.0538488291212613,-0.0204613957801994,2013-02-28,2013-02-28,eligible for relative-date sensitivity experiment only,True
+OBS001420,1635581,2014,0,,,,,,,2016-01-28,,no exact prior-year row in supplied split,False
+OBS001422,1645113,2018,0,,,,,,,2019-02-28,,no exact prior-year row in supplied split,False
+OBS001424,813672,2009,0,,,,,,,2011-02-24,,no exact prior-year row in supplied split,False
+OBS001426,1141391,2015,0,2014.0,OBS001050,1109000000.0,0.0763235500631933,0.2446315647086673,0.0142031043928172,2016-02-12,2015-02-13,eligible for relative-date sensitivity experiment only,True
+OBS001427,69499,2014,0,,,,,,,2015-03-02,,no exact prior-year row in supplied split,False
+OBS001428,1411059,2010,0,,,,,,,2012-03-13,,no exact prior-year row in supplied split,False
+OBS001429,1286345,2010,0,,,,,,,2012-04-24,,no exact prior-year row in supplied split,False
+OBS001430,67347,2017,0,,,,,,,2017-05-26,,no exact prior-year row in supplied split,False
+OBS001431,1392522,2010,0,,,,,,,2012-02-03,,no exact prior-year row in supplied split,False
+OBS001433,801898,2013,0,2012.0,OBS001055,1229083000.0,0.1319760929714499,0.1317366097618805,0.0551757187421367,2013-12-13,2012-12-18,eligible for relative-date sensitivity experiment only,True
+OBS001438,886035,2017,0,,,,,,,2018-02-28,,no exact prior-year row in supplied split,False
+OBS001439,1364479,2012,0,,,,,,,2013-03-04,,no exact prior-year row in supplied split,False
+OBS001440,1575879,2016,0,,,,,,,2017-02-15,,no exact prior-year row in supplied split,False
+OBS001441,911148,2017,0,2016.0,OBS001062,,-0.0200084969096625,-0.0160566039793857,0.0625517312737986,2018-03-12,2017-03-31,eligible for relative-date sensitivity experiment only,True
+OBS001442,20212,2011,0,,,,,,,2012-03-12,,no exact prior-year row in supplied split,False
+OBS001443,1143908,2011,0,,,,,,,2012-10-30,,no exact prior-year row in supplied split,False
+OBS001444,1408146,2017,0,,,,,,,2018-02-28,,no exact prior-year row in supplied split,False
+OBS001445,1618921,2016,0,,,,,,,2016-10-20,,no exact prior-year row in supplied split,False
+OBS001446,1453001,2014,0,2013.0,OBS001595,,-0.1120026699926933,-0.3655271306801589,-0.3102366437924535,2015-04-15,2014-03-28,eligible for relative-date sensitivity experiment only,True
+OBS001447,1538849,2016,0,,,,,,,2017-02-28,,no exact prior-year row in supplied split,False
+OBS001449,1053369,2014,0,,,,,,,2014-06-30,,no exact prior-year row in supplied split,False
+OBS001452,802681,2017,0,2016.0,OBS001602,,0.1288463828898545,0.0111695774384206,-0.005638721077804,2018-03-02,2017-03-10,eligible for relative-date sensitivity experiment only,True
+OBS001453,1580808,2017,0,,,,,,,2018-08-29,,no exact prior-year row in supplied split,False
+OBS001455,1041177,2014,0,2013.0,OBS001079,7331291.0,0.1625655289086784,0.0360639591490971,0.0797296615716777,2014-12-15,2013-09-20,eligible for relative-date sensitivity experiment only,True
+OBS001457,1370702,2016,0,,,,,,,2018-02-28,,no exact prior-year row in supplied split,False
+OBS001460,884905,2016,0,,,,,,,2017-03-01,,no exact prior-year row in supplied split,False
+OBS001462,1333172,2011,0,,,,,,,2012-03-28,,no exact prior-year row in supplied split,False
+OBS001463,790070,2011,0,2010.0,OBS001096,,0.1499806262143115,0.065920219982598,-0.0919016328255942,2012-02-24,2011-02-28,eligible for relative-date sensitivity experiment only,True
+OBS001464,1343979,2012,0,,,,,,,2013-04-17,,no exact prior-year row in supplied split,False
+OBS001468,1677940,2015,0,,,,,,,2017-04-28,,no exact prior-year row in supplied split,False
+OBS001469,1492633,2015,0,,,,,,,2016-02-19,,no exact prior-year row in supplied split,False
+OBS001471,945989,2018,0,,,,,,,2019-04-01,,no exact prior-year row in supplied split,False
+OBS001473,1129260,2017,0,2016.0,OBS001109,24142000.0,0.1220995803058035,-0.1002921581952406,-0.1657286239523253,2018-03-05,2017-03-15,eligible for relative-date sensitivity experiment only,True
+OBS001476,1286131,2018,0,,,,,,,2019-04-03,,no exact prior-year row in supplied split,False
+OBS001477,1021561,2016,0,2015.0,OBS001633,35464000.0,-0.0672625824282689,0.0852783262511629,-0.1211834718520182,2017-02-27,2016-02-18,eligible for relative-date sensitivity experiment only,True
+OBS001479,1054374,2009,0,,,,,,,2010-02-03,,no exact prior-year row in supplied split,False
+OBS001480,876367,2011,0,,,,,,,2012-09-28,,no exact prior-year row in supplied split,False
+OBS001482,1433660,2013,0,,,,,,,2014-03-07,,no exact prior-year row in supplied split,False
+OBS001484,1084580,2010,0,,,,,,,2011-02-02,,no exact prior-year row in supplied split,False
+OBS001485,1403161,2016,0,2015.0,OBS001125,847000000.0,0.0432212398558427,0.1605989467673371,-0.0064970496795888,2016-11-15,2015-11-20,eligible for relative-date sensitivity experiment only,True
+OBS001486,29989,2018,0,,,,,,,2019-02-12,,no exact prior-year row in supplied split,False
+OBS001487,77360,2015,0,,,,,,,2016-02-26,,no exact prior-year row in supplied split,False
+OBS001488,754737,2013,0,2012.0,OBS001126,780000000.0,0.0799468006502142,,,2014-02-28,2013-02-28,eligible for relative-date sensitivity experiment only,True
+OBS001490,1176334,2018,0,,,,,,,2019-02-19,,no exact prior-year row in supplied split,False
+OBS001492,1406587,2011,0,2010.0,OBS001134,,,0.0064928977200743,-0.0106749573052384,2012-03-07,2012-03-07,eligible for relative-date sensitivity experiment only,True
+OBS001493,900349,2010,0,,,,,,,2012-04-12,,no exact prior-year row in supplied split,False
+OBS001494,1381640,2017,0,,,,,,,2018-04-12,,no exact prior-year row in supplied split,False
+OBS001500,95521,2017,0,2016.0,OBS001144,386000000.0,-0.1807780320366132,0.1635220125786163,0.0727044025157232,2018-04-24,2017-04-25,eligible for relative-date sensitivity experiment only,True
+OBS001502,203077,2015,0,2014.0,OBS001149,1215000000.0,-0.0040007806401248,0.0979711561965289,-0.0295282327059398,2016-02-23,2015-02-26,eligible for relative-date sensitivity experiment only,True
+OBS001503,761648,2010,0,,,,,,,2012-03-06,,no exact prior-year row in supplied split,False
+OBS001504,802257,2014,0,,,,,,,2015-04-15,,no exact prior-year row in supplied split,False
+OBS001505,1024732,2013,0,,,,,,,2014-02-12,,no exact prior-year row in supplied split,False
+OBS001507,1370637,2014,0,,,,,,,2016-03-01,,no exact prior-year row in supplied split,False
+OBS001508,1085280,2009,0,,,,,,,2011-01-28,,no exact prior-year row in supplied split,False
+OBS001509,18230,2009,0,,,,,,,2010-02-19,,no exact prior-year row in supplied split,False
+OBS001510,230557,2017,0,2016.0,OBS001164,,0.0653804591919422,0.0222288747325526,-0.0200960976855925,2018-02-20,2017-02-22,eligible for relative-date sensitivity experiment only,True
+OBS001511,1060749,2010,0,,,,,,,2011-03-01,,no exact prior-year row in supplied split,False
+OBS001512,944075,2010,0,,,,,,,2012-03-12,,no exact prior-year row in supplied split,False
+OBS001517,1269238,2017,0,,,,,,,2018-04-23,,no exact prior-year row in supplied split,False
+OBS001518,1544229,2012,0,,,,,,,2013-03-21,,no exact prior-year row in supplied split,False
+OBS001520,1403802,2015,0,,,,,,,2016-03-30,,no exact prior-year row in supplied split,False
+OBS001522,1095858,2014,0,,,,,,,2015-05-15,,no exact prior-year row in supplied split,False
+OBS001523,1559356,2013,0,,,,,,,2014-03-31,,no exact prior-year row in supplied split,False
+OBS001525,1494502,2010,0,,,,,,,2012-04-17,,no exact prior-year row in supplied split,False
+OBS001527,350907,2013,0,,,,,,,2014-02-18,,no exact prior-year row in supplied split,False
+OBS001528,895051,2017,0,,,,,,,2018-03-29,,no exact prior-year row in supplied split,False
+OBS001529,1508677,2010,0,,,,,,,2012-02-24,,no exact prior-year row in supplied split,False
+OBS001531,102037,2012,0,,,,,,,2012-05-25,,no exact prior-year row in supplied split,False
+OBS001532,724445,2012,0,,,,,,,2013-05-29,,no exact prior-year row in supplied split,False
+OBS001534,1329099,2016,0,2015.0,OBS001176,606263000.0,0.4209861741477894,0.2672787868604562,0.1130731825081272,2017-03-31,2016-04-08,eligible for relative-date sensitivity experiment only,True
+OBS001537,1500308,2013,0,,,,,,,2014-04-29,,no exact prior-year row in supplied split,False
+OBS001538,1011659,2011,0,2010.0,OBS001178,,,0.0072442696941729,-0.0049685828792495,2012-03-26,2012-03-26,eligible for relative-date sensitivity experiment only,True
+OBS001539,754737,2016,0,2015.0,OBS001695,505000000.0,0.017446000474721,,,2017-02-24,2016-02-26,eligible for relative-date sensitivity experiment only,True
+OBS001540,1524741,2016,0,,,,,,,2017-02-23,,no exact prior-year row in supplied split,False
+OBS001541,1000697,2011,0,2010.0,OBS001179,358237000.0,0.2199969495752205,,,2012-02-24,2011-02-25,eligible for relative-date sensitivity experiment only,True
+OBS001544,1431934,2012,0,,,,,,,2013-04-16,,no exact prior-year row in supplied split,False
+OBS001545,717423,2009,0,,,,,,,2010-02-26,,no exact prior-year row in supplied split,False
+OBS001546,1316317,2015,0,,,,,,,2016-04-29,,no exact prior-year row in supplied split,False
+OBS001547,1048477,2009,0,,,,,,,2011-02-24,,no exact prior-year row in supplied split,False
+OBS001548,880177,2011,0,,,,,,,2013-02-19,,no exact prior-year row in supplied split,False
+OBS001549,1429260,2013,0,,,,,,,2014-03-14,,no exact prior-year row in supplied split,False
+OBS001553,937098,2018,0,,,,,,,2019-02-14,,no exact prior-year row in supplied split,False
+OBS001554,72573,2011,0,,,,,,,2012-03-30,,no exact prior-year row in supplied split,False
+OBS001555,882095,2011,0,2010.0,OBS001709,1621966000.0,0.195294063788239,0.2725312334600007,0.0063259971061268,2012-02-23,2011-02-28,eligible for relative-date sensitivity experiment only,True
+OBS001556,73124,2010,0,2009.0,OBS001193,,0.0010712509871595,0.0105265017043748,-0.0018331850341453,2011-02-25,2010-02-26,eligible for relative-date sensitivity experiment only,True
+OBS001557,749037,2012,0,,,,,,,2013-02-22,,no exact prior-year row in supplied split,False
+OBS001558,1566044,2018,0,,,,,,,2019-02-28,,no exact prior-year row in supplied split,False
+OBS001559,1478121,2014,0,,,,,,,2015-03-16,,no exact prior-year row in supplied split,False
+OBS001561,1800,2015,0,,,,,,,2016-02-19,,no exact prior-year row in supplied split,False
+OBS001562,719413,2016,0,,,,,,,2017-02-23,,no exact prior-year row in supplied split,False
+OBS001564,831547,2017,0,,,,,,,2018-03-07,,no exact prior-year row in supplied split,False
+OBS001565,1002135,2014,0,,,,,,,2014-05-23,,no exact prior-year row in supplied split,False
+OBS001568,1053374,2015,0,2014.0,OBS001204,10063000.0,0.0061730643164106,0.1266031895870964,0.3959299634205008,2016-03-11,2015-03-13,eligible for relative-date sensitivity experiment only,True
+OBS001569,1515115,2011,0,,,,,,,2012-06-13,,no exact prior-year row in supplied split,False
+OBS001570,1056757,2016,0,,,,,,,2017-06-14,,no exact prior-year row in supplied split,False
+OBS001571,1358099,2012,0,2011.0,OBS001729,,,-0.0323155172922599,-0.0120356750320634,2013-04-16,2012-04-05,eligible for relative-date sensitivity experiment only,True
+OBS001572,14177,2017,0,,,,,,,2018-01-12,,no exact prior-year row in supplied split,False
+OBS001574,30554,2012,0,2011.0,OBS001208,4598000000.0,0.1999999999999999,0.0781534723628264,-0.037749431958786,2013-02-07,2012-02-09,eligible for relative-date sensitivity experiment only,True
+OBS001575,1587264,2018,0,2017.0,OBS001732,,0.0622128200305462,-0.037439113486725,-0.0497140476912097,2019-03-20,2018-03-02,eligible for relative-date sensitivity experiment only,True
+OBS001576,40729,2011,0,2010.0,OBS001212,,,0.0062497093158457,-0.061229710246035,2012-02-28,2012-02-28,eligible for relative-date sensitivity experiment only,True
+OBS001577,1551182,2010,0,,,,,,,2013-02-28,,no exact prior-year row in supplied split,False
+OBS001580,1572552,2013,0,,,,,,,2014-03-17,,no exact prior-year row in supplied split,False
+OBS001581,1549802,2017,0,2016.0,OBS001217,2515398000.0,0.7568952653800287,-0.0302538929834425,-0.0999285437998917,2018-04-27,2017-05-01,eligible for relative-date sensitivity experiment only,True
+OBS001582,752714,2016,0,,,,,,,2017-02-28,,no exact prior-year row in supplied split,False
+OBS001583,887969,2014,0,,,,,,,2015-03-16,,no exact prior-year row in supplied split,False
+OBS001589,1120914,2017,0,,,,,,,2018-03-16,,no exact prior-year row in supplied split,False
+OBS001591,1479247,2016,0,2015.0,OBS001231,,-0.3090790616512504,-0.1626678953010863,0.0083928602685271,2017-03-10,2016-03-11,eligible for relative-date sensitivity experiment only,True
+OBS001592,1394029,2011,0,,,,,,,2012-04-26,,no exact prior-year row in supplied split,False
+OBS001593,1100441,2016,0,,,,,,,2017-03-13,,no exact prior-year row in supplied split,False
+OBS001594,936468,2013,0,2012.0,OBS001763,6563000000.0,0.0197583623509549,0.0717037811010252,0.0309279696989486,2014-02-14,2013-02-28,eligible for relative-date sensitivity experiment only,True
+OBS001595,1453001,2013,0,,,,,,,2014-03-28,,no exact prior-year row in supplied split,False
+OBS001596,1659166,2017,0,,,,,,,2018-02-28,,no exact prior-year row in supplied split,False
+OBS001597,1003124,2009,0,,,,,,,2011-02-25,,no exact prior-year row in supplied split,False
+OBS001600,1177135,2015,0,,,,,,,2017-03-28,,no exact prior-year row in supplied split,False
+OBS001602,802681,2016,0,,,,,,,2017-03-10,,no exact prior-year row in supplied split,False
+OBS001604,1561951,2012,0,,,,,,,2014-03-20,,no exact prior-year row in supplied split,False
+OBS001606,808439,2018,0,,,,,,,2019-03-27,,no exact prior-year row in supplied split,False
+OBS001607,836809,2018,0,,,,,,,2018-10-15,,no exact prior-year row in supplied split,False
+OBS001608,1045986,2015,0,,,,,,,2016-05-16,,no exact prior-year row in supplied split,False
+OBS001610,1654588,2018,0,,,,,,,2019-04-16,,no exact prior-year row in supplied split,False
+OBS001611,1563855,2014,0,,,,,,,2015-03-10,,no exact prior-year row in supplied split,False
+OBS001612,819793,2016,0,2015.0,OBS001780,146383000.0,-0.0191799507239843,0.0561871157790654,-0.0379210796589869,2017-03-01,2016-02-26,eligible for relative-date sensitivity experiment only,True
+OBS001613,1365742,2018,0,,,,,,,2019-04-30,,no exact prior-year row in supplied split,False
+OBS001615,1417663,2017,0,,,,,,,2018-03-29,,no exact prior-year row in supplied split,False
+OBS001617,30554,2015,0,2014.0,OBS001786,4392000000.0,-0.0315151750519427,0.0715166461159062,-0.0017163995067817,2016-02-04,2015-02-05,eligible for relative-date sensitivity experiment only,True
+OBS001618,355999,2013,0,2012.0,OBS001788,658760000.0,0.0402640356672725,0.0549521558021132,-0.0383205661993382,2014-02-19,2013-02-22,eligible for relative-date sensitivity experiment only,True
+OBS001619,887905,2016,0,,,,,,,2017-02-22,,no exact prior-year row in supplied split,False
+OBS001620,917968,2010,0,,,,,,,2012-03-09,,no exact prior-year row in supplied split,False
+OBS001622,1472595,2017,0,,,,,,,2018-03-09,,no exact prior-year row in supplied split,False
+OBS001624,1397187,2010,0,,,,,,,2011-03-17,,no exact prior-year row in supplied split,False
+OBS001628,1428669,2014,0,,,,,,,2015-02-23,,no exact prior-year row in supplied split,False
+OBS001630,40888,2016,0,,,,,,,2017-03-01,,no exact prior-year row in supplied split,False
+OBS001633,1021561,2015,0,2014.0,OBS001276,35834000.0,-0.1134656590494996,0.1101302402913582,0.1430011852728107,2016-02-18,2015-03-02,eligible for relative-date sensitivity experiment only,True
+OBS001635,1419051,2015,0,,,,,,,2016-10-31,,no exact prior-year row in supplied split,False
+OBS001638,1364479,2014,0,2013.0,OBS001812,,0.0559288789273642,0.0144628329631775,-0.1354961075469961,2015-07-16,2014-03-19,eligible for relative-date sensitivity experiment only,True
+OBS001639,1002047,2011,0,2010.0,OBS001813,471500000.0,,0.0616531165311653,-0.0884762256713476,2011-06-23,2011-06-23,eligible for relative-date sensitivity experiment only,True
+OBS001640,20212,2013,0,,,,,,,2014-02-26,,no exact prior-year row in supplied split,False
+OBS001641,1618921,2018,0,2017.0,OBS001287,6528000000.0,-0.0918858683689192,0.0588044442201345,-0.0457544142987952,2018-10-11,2017-10-25,eligible for relative-date sensitivity experiment only,True
+OBS001642,1535955,2017,0,,,,,,,2018-03-12,,no exact prior-year row in supplied split,False
+OBS001643,1140303,2010,0,,,,,,,2012-03-30,,no exact prior-year row in supplied split,False
+OBS001644,753772,2014,0,,,,,,,2015-02-13,,no exact prior-year row in supplied split,False
+OBS001647,1171825,2010,0,,,,,,,2011-03-10,,no exact prior-year row in supplied split,False
+OBS001648,1374690,2018,0,,,,,,,2019-03-14,,no exact prior-year row in supplied split,False
+OBS001649,8146,2017,0,,,,,,,2018-04-10,,no exact prior-year row in supplied split,False
+OBS001651,1425287,2016,0,,,,,,,2017-03-14,,no exact prior-year row in supplied split,False
+OBS001652,708821,2010,0,,,,,,,2012-04-04,,no exact prior-year row in supplied split,False
+OBS001655,1525287,2016,0,,,,,,,2017-03-10,,no exact prior-year row in supplied split,False
+OBS001657,808450,2010,0,,,,,,,2010-12-22,,no exact prior-year row in supplied split,False
+OBS001659,1330568,2010,0,,,,,,,2011-02-25,,no exact prior-year row in supplied split,False
+OBS001662,1620908,2014,0,,,,,,,2015-04-16,,no exact prior-year row in supplied split,False
+OBS001664,1677940,2017,0,2016.0,OBS001312,,0.35897903372835,-0.9282015611716516,0.1304583043511863,2018-04-03,2017-04-28,eligible for relative-date sensitivity experiment only,True
+OBS001665,1492633,2017,0,,,,,,,2018-02-08,,no exact prior-year row in supplied split,False
+OBS001666,884217,2012,0,,,,,,,2013-04-03,,no exact prior-year row in supplied split,False
+OBS001667,722723,2018,0,,,,,,,2019-03-14,,no exact prior-year row in supplied split,False
+OBS001669,1163302,2011,0,2010.0,OBS001840,1921000000.0,-0.0046686551679419,-0.0313271805537501,-0.0066943975042246,2012-02-28,2011-02-22,eligible for relative-date sensitivity experiment only,True
+OBS001672,1013880,2018,0,,,,,,,2019-03-06,,no exact prior-year row in supplied split,False
+OBS001674,1390777,2009,0,,,,,,,2010-02-26,,no exact prior-year row in supplied split,False
+OBS001675,1287151,2015,0,,,,,,,2016-03-14,,no exact prior-year row in supplied split,False
+OBS001676,102212,2013,0,,,,,,,2014-03-04,,no exact prior-year row in supplied split,False
+OBS001677,1074871,2014,0,,,,,,,2014-09-23,,no exact prior-year row in supplied split,False
+OBS001678,1040719,2013,0,2012.0,OBS001318,,1.681798872236012,-0.0029371479012012,-0.0121756152763538,2014-02-27,2013-03-18,eligible for relative-date sensitivity experiment only,True
+OBS001679,765880,2011,0,,,,,,,2012-02-14,,no exact prior-year row in supplied split,False
+OBS001680,1104358,2011,0,,,,,,,2012-03-30,,no exact prior-year row in supplied split,False
+OBS001681,1490161,2015,0,,,,,,,2016-03-30,,no exact prior-year row in supplied split,False
+OBS001683,1258602,2015,0,,,,,,,2016-02-25,,no exact prior-year row in supplied split,False
+OBS001684,886346,2016,0,,,,,,,2017-03-15,,no exact prior-year row in supplied split,False
+OBS001689,1434868,2018,0,,,,,,,2019-02-28,,no exact prior-year row in supplied split,False
+OBS001690,1457543,2014,0,2013.0,OBS001331,429000000.0,0.0076578699340243,0.0451851417170353,-0.0268763570213015,2014-08-11,2013-08-09,eligible for relative-date sensitivity experiment only,True
+OBS001691,1665918,2015,0,,,,,,,2017-02-28,,no exact prior-year row in supplied split,False
+OBS001692,1403161,2018,0,,,,,,,2018-11-16,,no exact prior-year row in supplied split,False
+OBS001694,21665,2016,0,,,,,,,2017-02-23,,no exact prior-year row in supplied split,False
+OBS001695,754737,2015,0,,,,,,,2016-02-26,,no exact prior-year row in supplied split,False
+OBS001697,915324,2012,0,,,,,,,2012-12-14,,no exact prior-year row in supplied split,False
+OBS001701,1304421,2013,0,,,,,,,2014-03-05,,no exact prior-year row in supplied split,False
+OBS001704,58592,2011,0,,,,,,,2012-03-23,,no exact prior-year row in supplied split,False
+OBS001708,1460602,2010,0,,,,,,,2012-02-29,,no exact prior-year row in supplied split,False
+OBS001709,882095,2010,0,,,,,,,2011-02-28,,no exact prior-year row in supplied split,False
+OBS001710,15615,2013,0,,,,,,,2014-02-27,,no exact prior-year row in supplied split,False
+OBS001711,49600,2009,0,,,,,,,2011-02-28,,no exact prior-year row in supplied split,False
+OBS001716,872589,2009,0,,,,,,,2011-02-17,,no exact prior-year row in supplied split,False
+OBS001717,1516805,2012,0,,,,,,,2013-06-25,,no exact prior-year row in supplied split,False
+OBS001719,1711291,2017,0,,,,,,,2019-03-18,,no exact prior-year row in supplied split,False
+OBS001721,1575988,2014,0,2013.0,OBS001879,,,-0.0017161702958937,-0.000472991734596,2015-03-16,2014-03-27,eligible for relative-date sensitivity experiment only,True
+OBS001723,1064116,2011,0,,,,,,,2012-03-22,,no exact prior-year row in supplied split,False
+OBS001725,83246,2012,0,,,,,,,2013-03-04,,no exact prior-year row in supplied split,False
+OBS001726,1034592,2010,0,,,,,,,2012-03-22,,no exact prior-year row in supplied split,False
+OBS001728,1108205,2013,0,,,,,,,2014-03-13,,no exact prior-year row in supplied split,False
+OBS001729,1358099,2011,0,,,,,,,2012-04-05,,no exact prior-year row in supplied split,False
+OBS001730,1509223,2017,0,,,,,,,2018-05-14,,no exact prior-year row in supplied split,False
+OBS001732,1587264,2017,0,,,,,,,2018-03-02,,no exact prior-year row in supplied split,False
+OBS001733,1545061,2011,0,,,,,,,2014-03-12,,no exact prior-year row in supplied split,False
+OBS001734,18230,2011,0,2010.0,OBS001887,8494000000.0,0.0663246610480028,0.0435280272130777,-0.0372245240129616,2012-02-21,2011-02-22,eligible for relative-date sensitivity experiment only,True
+OBS001736,1085621,2015,0,,,,,,,2016-03-15,,no exact prior-year row in supplied split,False
+OBS001737,1499686,2012,0,,,,,,,2013-02-26,,no exact prior-year row in supplied split,False
+OBS001739,1359841,2012,0,,,,,,,2013-02-06,,no exact prior-year row in supplied split,False
+OBS001741,1091883,2012,0,,,,,,,2013-02-28,,no exact prior-year row in supplied split,False
+OBS001744,74303,2015,0,,,,,,,2016-03-01,,no exact prior-year row in supplied split,False
+OBS001745,46250,2012,0,,,,,,,2012-06-01,,no exact prior-year row in supplied split,False
+OBS001746,1364099,2013,0,,,,,,,2014-02-27,,no exact prior-year row in supplied split,False
+OBS001747,885639,2010,0,2009.0,OBS001899,,0.1611081701076406,0.0809177757818241,-0.1014942434882011,2011-03-18,2010-03-19,eligible for relative-date sensitivity experiment only,True
+OBS001748,1217234,2016,0,,,,,,,2017-04-21,,no exact prior-year row in supplied split,False
+OBS001749,1329099,2018,0,,,,,,,2019-03-15,,no exact prior-year row in supplied split,False
+OBS001750,1410402,2014,0,,,,,,,2015-02-24,,no exact prior-year row in supplied split,False
+OBS001751,1426850,2013,0,,,,,,,2014-05-16,,no exact prior-year row in supplied split,False
+OBS001754,32604,2012,0,,,,,,,2012-11-20,,no exact prior-year row in supplied split,False
+OBS001755,1637810,2015,0,,,,,,,2016-02-23,,no exact prior-year row in supplied split,False
+OBS001756,1000697,2013,0,,,,,,,2014-02-27,,no exact prior-year row in supplied split,False
+OBS001757,1311370,2016,0,2015.0,OBS001379,,0.3464730589310001,0.2523015085556955,0.025342620452073,2017-02-24,2016-02-25,eligible for relative-date sensitivity experiment only,True
+OBS001758,1436126,2017,0,,,,,,,2018-03-14,,no exact prior-year row in supplied split,False
+OBS001759,1317833,2010,0,,,,,,,2012-03-30,,no exact prior-year row in supplied split,False
+OBS001760,1289636,2018,0,,,,,,,2019-03-06,,no exact prior-year row in supplied split,False
+OBS001762,1326801,2016,0,,,,,,,2017-02-03,,no exact prior-year row in supplied split,False
+OBS001763,936468,2012,0,2011.0,OBS001383,6064000000.0,0.0810163401488579,0.0727646454265159,-0.0437958204864679,2013-02-28,2012-02-23,eligible for relative-date sensitivity experiment only,True
+OBS001765,859598,2011,0,,,,,,,2012-02-24,,no exact prior-year row in supplied split,False
+OBS001769,930245,2011,0,,,,,,,2012-03-23,,no exact prior-year row in supplied split,False
+OBS001772,1084031,2013,0,,,,,,,2014-03-28,,no exact prior-year row in supplied split,False
+OBS001773,1496264,2014,0,,,,,,,2015-08-14,,no exact prior-year row in supplied split,False
+OBS001776,1117297,2014,0,2013.0,OBS001400,38391000.0,-0.1530345453111444,-0.1438486100776443,-0.2546965059511672,2014-09-12,2013-08-20,eligible for relative-date sensitivity experiment only,True
+OBS001779,317540,2012,0,2011.0,OBS001407,105515000.0,0.0409506722890866,0.0214389131861906,-0.060733095722709,2013-03-14,2012-03-16,eligible for relative-date sensitivity experiment only,True
+OBS001780,819793,2015,0,,,,,,,2016-02-26,,no exact prior-year row in supplied split,False
+OBS001781,875320,2018,0,,,,,,,2019-02-13,,no exact prior-year row in supplied split,False
+OBS001782,1497770,2012,0,,,,,,,2013-03-18,,no exact prior-year row in supplied split,False
+OBS001784,1094847,2010,0,,,,,,,2012-03-30,,no exact prior-year row in supplied split,False
+OBS001786,30554,2014,0,2013.0,OBS001415,4575000000.0,0.0354471610101334,0.0957771521706919,0.0329727860917666,2015-02-05,2014-02-05,eligible for relative-date sensitivity experiment only,True
+OBS001788,355999,2012,0,,,,,,,2013-02-22,,no exact prior-year row in supplied split,False
+OBS001789,946090,2011,0,,,,,,,2012-03-30,,no exact prior-year row in supplied split,False
+OBS001790,40729,2013,0,2012.0,OBS001416,,-0.0093013653230757,0.0065282773753704,-0.0210313149893833,2014-03-03,2013-03-01,eligible for relative-date sensitivity experiment only,True
+OBS001791,1356564,2015,0,,,,,,,2016-03-30,,no exact prior-year row in supplied split,False
+OBS001792,1578845,2014,0,,,,,,,2015-02-18,,no exact prior-year row in supplied split,False
+OBS001793,1551182,2012,0,2011.0,OBS001419,2444000000.0,0.0359958265708324,0.0768683274021352,0.0058078291814946,2013-02-28,2013-02-28,eligible for relative-date sensitivity experiment only,True
+OBS001794,1467373,2018,0,,,,,,,2018-10-24,,no exact prior-year row in supplied split,False
+OBS001795,1034670,2016,0,,,,,,,2017-02-23,,no exact prior-year row in supplied split,False
+OBS001797,1385187,2010,0,,,,,,,2010-11-22,,no exact prior-year row in supplied split,False
+OBS001799,889609,2012,0,,,,,,,2013-02-15,,no exact prior-year row in supplied split,False
+OBS001805,67347,2018,0,2017.0,OBS001430,295200000.0,0.5740036920403953,0.011981100236247,-0.0231184610192372,2018-05-24,2017-05-26,eligible for relative-date sensitivity experiment only,True
+OBS001806,1468666,2016,0,,,,,,,2017-03-29,,no exact prior-year row in supplied split,False
+OBS001807,1714899,2017,0,,,,,,,2019-03-12,,no exact prior-year row in supplied split,False
+OBS001809,1564822,2012,0,,,,,,,2014-03-06,,no exact prior-year row in supplied split,False
+OBS001810,109563,2010,0,,,,,,,2011-08-17,,no exact prior-year row in supplied split,False
+OBS001812,1364479,2013,0,2012.0,OBS001439,,0.3175659844240484,0.0118692178493594,-0.1208462052758616,2014-03-19,2013-03-04,eligible for relative-date sensitivity experiment only,True
+OBS001813,1002047,2010,0,,,,,,,2011-06-23,,no exact prior-year row in supplied split,False
+OBS001814,1069202,2011,0,,,,,,,2012-02-16,,no exact prior-year row in supplied split,False
+OBS001817,1534701,2018,0,,,,,,,2019-02-22,,no exact prior-year row in supplied split,False
+OBS001822,1405495,2011,0,,,,,,,2012-02-27,,no exact prior-year row in supplied split,False
+OBS001823,1561951,2014,0,,,,,,,2015-03-20,,no exact prior-year row in supplied split,False
+OBS001825,1037646,2010,0,,,,,,,2011-02-16,,no exact prior-year row in supplied split,False
+OBS001826,1163165,2018,0,,,,,,,2019-02-19,,no exact prior-year row in supplied split,False
+OBS001829,1518587,2017,0,,,,,,,2018-03-20,,no exact prior-year row in supplied split,False
+OBS001830,884905,2017,0,2016.0,OBS001460,1641000000.0,0.0552977782630055,0.0796791585880853,-0.067621045921755,2018-02-28,2017-03-01,eligible for relative-date sensitivity experiment only,True
+OBS001832,1670541,2016,0,,,,,,,2017-11-22,,no exact prior-year row in supplied split,False
+OBS001834,866439,2018,0,,,,,,,2019-04-16,,no exact prior-year row in supplied split,False
+OBS001835,1021860,2011,0,,,,,,,2012-02-23,,no exact prior-year row in supplied split,False
+OBS001837,785786,2011,0,,,,,,,2011-11-17,,no exact prior-year row in supplied split,False
+OBS001838,1674910,2018,0,,,,,,,2018-11-21,,no exact prior-year row in supplied split,False
+OBS001840,1163302,2010,0,,,,,,,2011-02-22,,no exact prior-year row in supplied split,False
+OBS001841,821026,2016,0,,,,,,,2017-03-01,,no exact prior-year row in supplied split,False
+OBS001842,1168663,2016,0,,,,,,,2017-04-17,,no exact prior-year row in supplied split,False
+OBS001847,40533,2011,0,,,,,,,2012-02-17,,no exact prior-year row in supplied split,False
+OBS001848,1302343,2011,0,,,,,,,2012-03-08,,no exact prior-year row in supplied split,False
+OBS001850,1585364,2018,0,,,,,,,2019-02-27,,no exact prior-year row in supplied split,False
+OBS001853,1002047,2013,0,2012.0,OBS002024,830900000.0,0.121605403115734,0.0671506452739988,-0.0950801670447171,2013-06-17,2012-06-19,eligible for relative-date sensitivity experiment only,True
+OBS001855,1084580,2011,0,2010.0,OBS001484,,0.3028553664974167,0.0074024181534564,0.0213116329404727,2012-01-27,2011-02-02,eligible for relative-date sensitivity experiment only,True
+OBS001859,1617640,2018,0,,,,,,,2019-02-21,,no exact prior-year row in supplied split,False
+OBS001861,1177702,2016,0,,,,,,,2017-02-24,,no exact prior-year row in supplied split,False
+OBS001862,918580,2018,0,,,,,,,2019-03-26,,no exact prior-year row in supplied split,False
+OBS001863,78311,2011,0,,,,,,,2012-04-16,,no exact prior-year row in supplied split,False
+OBS001864,1331612,2011,0,,,,,,,2012-02-14,,no exact prior-year row in supplied split,False
+OBS001865,36270,2011,0,,,,,,,2012-02-23,,no exact prior-year row in supplied split,False
+OBS001866,867773,2011,0,,,,,,,2012-02-29,,no exact prior-year row in supplied split,False
+OBS001867,1558441,2017,0,,,,,,,2018-03-09,,no exact prior-year row in supplied split,False
+OBS001868,1337553,2016,0,,,,,,,2017-03-09,,no exact prior-year row in supplied split,False
+OBS001870,708821,2012,0,,,,,,,2013-03-14,,no exact prior-year row in supplied split,False
+OBS001872,96021,2018,0,2017.0,OBS002043,,0.0618863251835746,,,2018-08-27,2017-08-30,eligible for relative-date sensitivity experiment only,True
+OBS001873,1653821,2016,0,,,,,,,2017-04-13,,no exact prior-year row in supplied split,False
+OBS001874,8670,2016,0,,,,,,,2016-08-05,,no exact prior-year row in supplied split,False
+OBS001875,1383871,2013,0,,,,,,,2014-02-19,,no exact prior-year row in supplied split,False
+OBS001877,19446,2012,0,,,,,,,2012-10-15,,no exact prior-year row in supplied split,False
+OBS001879,1575988,2013,0,,,,,,,2014-03-27,,no exact prior-year row in supplied split,False
+OBS001881,29989,2009,0,,,,,,,2010-02-19,,no exact prior-year row in supplied split,False
+OBS001887,18230,2010,0,2009.0,OBS001509,5611000000.0,-0.1142486205777345,0.0140040682209356,-0.0852448756063214,2011-02-22,2010-02-19,eligible for relative-date sensitivity experiment only,True
+OBS001893,1258602,2017,0,2016.0,OBS002073,,-0.1084368989537951,0.0089047598973072,-0.0023759575679352,2018-02-27,2017-02-27,eligible for relative-date sensitivity experiment only,True
+OBS001894,310056,2012,0,,,,,,,2012-12-21,,no exact prior-year row in supplied split,False
+OBS001897,313616,2018,0,,,,,,,2019-02-21,,no exact prior-year row in supplied split,False
+OBS001899,885639,2009,0,,,,,,,2010-03-19,,no exact prior-year row in supplied split,False
+OBS001900,1650962,2017,0,,,,,,,2018-03-01,,no exact prior-year row in supplied split,False
+OBS001902,46080,2017,0,,,,,,,2018-02-26,,no exact prior-year row in supplied split,False
+OBS001905,21665,2018,0,2017.0,OBS002082,1480000000.0,0.045615771673678,0.1632323884027581,-0.0830678656397435,2019-02-21,2018-02-15,eligible for relative-date sensitivity experiment only,True
+OBS001906,91440,2018,0,,,,,,,2019-02-14,,no exact prior-year row in supplied split,False
+OBS001907,754737,2017,0,2016.0,OBS001539,616000000.0,0.0910416423655662,,,2018-02-23,2017-02-24,eligible for relative-date sensitivity experiment only,True
+OBS001909,1085869,2012,0,,,,,,,2013-03-07,,no exact prior-year row in supplied split,False
+OBS001910,717423,2010,0,2009.0,OBS001545,1463297000.0,0.1441606307523713,0.0700778069208214,-0.0859228083361886,2011-02-28,2010-02-26,eligible for relative-date sensitivity experiment only,True
+OBS001911,1440208,2011,0,,,,,,,2012-03-30,,no exact prior-year row in supplied split,False
+OBS001912,356080,2011,0,,,,,,,2012-03-09,,no exact prior-year row in supplied split,False
+OBS001913,1544227,2014,0,2013.0,OBS002089,,0.4489242396538062,-0.722856182879329,-0.2725270349307482,2015-03-16,2014-02-27,eligible for relative-date sensitivity experiment only,True
+OBS001914,1655075,2014,0,,,,,,,2017-03-06,,no exact prior-year row in supplied split,False
+OBS001915,1361025,2011,0,,,,,,,2012-03-19,,no exact prior-year row in supplied split,False
+OBS001916,1629606,2018,0,,,,,,,2019-04-15,,no exact prior-year row in supplied split,False
+OBS001923,1602065,2017,0,,,,,,,2018-02-07,,no exact prior-year row in supplied split,False
+OBS001924,749037,2013,0,2012.0,OBS001557,164498000.0,-0.1259761091556597,-0.0650756245890744,-0.0978126086431977,2014-02-21,2013-02-22,eligible for relative-date sensitivity experiment only,True
+OBS001925,1173514,2013,0,,,,,,,2014-02-19,,no exact prior-year row in supplied split,False
+OBS001927,885245,2011,0,2010.0,OBS002109,14363000.0,0.012151694712448,0.2738143038809775,-0.092001297081465,2012-03-28,2011-03-30,eligible for relative-date sensitivity experiment only,True
+OBS001929,53669,2009,0,,,,,,,2009-11-25,,no exact prior-year row in supplied split,False
+OBS001931,1527666,2013,0,,,,,,,2013-10-15,,no exact prior-year row in supplied split,False
+OBS001933,1512077,2011,0,,,,,,,2012-03-28,,no exact prior-year row in supplied split,False
+OBS001935,916529,2010,0,,,,,,,2012-04-16,,no exact prior-year row in supplied split,False
+OBS001936,884217,2017,0,,,,,,,2018-03-30,,no exact prior-year row in supplied split,False
+OBS001937,90185,2012,0,,,,,,,2013-02-07,,no exact prior-year row in supplied split,False
+OBS001938,906192,2014,0,,,,,,,2014-08-08,,no exact prior-year row in supplied split,False
+OBS001939,1537561,2018,0,,,,,,,2018-12-18,,no exact prior-year row in supplied split,False
+OBS001940,1358099,2013,0,2012.0,OBS001571,,-0.7029733396012502,-1.3590220690758732,-1.3276317913219815,2014-04-18,2013-04-16,eligible for relative-date sensitivity experiment only,True
+OBS001941,98618,2012,0,,,,,,,2012-10-25,,no exact prior-year row in supplied split,False
+OBS001942,1551152,2015,0,,,,,,,2016-02-19,,no exact prior-year row in supplied split,False
+OBS001943,1058057,2009,0,,,,,,,2010-03-31,,no exact prior-year row in supplied split,False
+OBS001944,315858,2015,0,,,,,,,2016-03-15,,no exact prior-year row in supplied split,False
+OBS001947,704366,2015,0,,,,,,,2016-09-27,,no exact prior-year row in supplied split,False
+OBS001948,1019737,2010,0,2009.0,OBS002125,163608000.0,,0.0267566397844546,-0.0677163530408597,2011-02-18,2011-02-18,eligible for relative-date sensitivity experiment only,True
+OBS001951,1549802,2018,0,2017.0,OBS001581,2514355000.0,0.2246952400425843,-7.001727138100856e-05,-0.1485486663140116,2019-04-15,2018-04-27,eligible for relative-date sensitivity experiment only,True
+OBS001953,93389,2013,0,,,,,,,2014-02-27,,no exact prior-year row in supplied split,False
+OBS001954,814184,2009,0,,,,,,,2011-02-15,,no exact prior-year row in supplied split,False
+OBS001955,1020859,2018,0,,,,,,,2018-09-24,,no exact prior-year row in supplied split,False
+OBS001959,1100682,2009,0,,,,,,,2011-02-23,,no exact prior-year row in supplied split,False
+OBS001961,93751,2010,0,2009.0,OBS002141,,-0.0903352511936232,-0.0113457809196657,0.0144038941181083,2011-02-28,2010-02-22,eligible for relative-date sensitivity experiment only,True
+OBS001965,85961,2012,0,,,,,,,2013-02-14,,no exact prior-year row in supplied split,False
+OBS001966,1311538,2017,0,,,,,,,2017-06-14,,no exact prior-year row in supplied split,False
+OBS001967,1583648,2016,0,,,,,,,2017-03-30,,no exact prior-year row in supplied split,False
+OBS001968,1163609,2010,0,,,,,,,2012-03-30,,no exact prior-year row in supplied split,False
+OBS001969,1100441,2017,0,2016.0,OBS001593,41488000.0,-0.0342041384015849,-0.0384436707711695,-0.0793543150677616,2018-03-02,2017-03-13,eligible for relative-date sensitivity experiment only,True
+OBS001972,936468,2014,0,2013.0,OBS001594,5834000000.0,-0.0638694156297695,0.0796579597835526,-0.0418197608390674,2015-02-09,2014-02-14,eligible for relative-date sensitivity experiment only,True
+OBS001981,1537169,2011,0,,,,,,,2013-03-15,,no exact prior-year row in supplied split,False
+OBS001982,70866,2013,0,2012.0,OBS002156,1086000000.0,0.139509926667859,0.0244106336732987,0.0545059354622972,2014-02-27,2013-03-04,eligible for relative-date sensitivity experiment only,True
+OBS001983,931059,2018,0,,,,,,,2019-10-21,,no exact prior-year row in supplied split,False
+OBS001984,1379661,2012,0,,,,,,,2013-02-19,,no exact prior-year row in supplied split,False
+OBS001985,1411730,2013,0,,,,,,,2013-10-28,,no exact prior-year row in supplied split,False
+OBS001986,749660,2011,0,,,,,,,2012-03-09,,no exact prior-year row in supplied split,False
+OBS001989,1173514,2016,0,2015.0,OBS002159,324100000.0,-0.0222162740899357,0.0673974827446203,-0.0132629584517526,2017-02-28,2016-02-17,eligible for relative-date sensitivity experiment only,True
+OBS001991,1745317,2018,0,,,,,,,2019-04-01,,no exact prior-year row in supplied split,False
+OBS001993,106640,2009,0,,,,,,,2011-02-14,,no exact prior-year row in supplied split,False
+OBS001994,866368,2012,0,2011.0,OBS002165,,0.3192743993579499,0.0500511214264207,-0.0466997688098655,2013-02-22,2012-02-27,eligible for relative-date sensitivity experiment only,True
+OBS001997,1160308,2014,0,2013.0,OBS002168,,0.1762366857657087,-0.4202682349898657,-0.0722218444488746,2015-03-24,2014-03-26,eligible for relative-date sensitivity experiment only,True
+OBS002002,1337619,2013,0,,,,,,,2014-03-17,,no exact prior-year row in supplied split,False
+OBS002004,1106838,2013,0,,,,,,,2014-03-31,,no exact prior-year row in supplied split,False
+OBS002005,318154,2013,0,,,,,,,2014-02-24,,no exact prior-year row in supplied split,False
+OBS002006,25232,2010,0,,,,,,,2012-03-20,,no exact prior-year row in supplied split,False
+OBS002007,355999,2014,0,2013.0,OBS001618,643379000.0,0.0197522749570644,0.0587727531482335,0.0231106661786831,2015-02-18,2014-02-19,eligible for relative-date sensitivity experiment only,True
+OBS002008,946090,2013,0,,,,,,,2014-03-31,,no exact prior-year row in supplied split,False
+OBS002009,77281,2013,0,,,,,,,2014-02-28,,no exact prior-year row in supplied split,False
+OBS002012,1552493,2013,0,,,,,,,2014-03-28,,no exact prior-year row in supplied split,False
+OBS002014,1097149,2011,0,,,,,,,2012-02-29,,no exact prior-year row in supplied split,False
+OBS002015,1361248,2015,0,,,,,,,2016-03-16,,no exact prior-year row in supplied split,False
+OBS002016,100378,2014,0,,,,,,,2014-09-15,,no exact prior-year row in supplied split,False
+OBS002017,14195,2011,0,,,,,,,2011-09-16,,no exact prior-year row in supplied split,False
+OBS002018,32621,2012,0,,,,,,,2012-07-13,,no exact prior-year row in supplied split,False
+OBS002020,40888,2017,0,2016.0,OBS001630,136400000.0,0.1054597277507494,0.0084025767902156,-0.0655400989636822,2018-02-21,2017-03-01,eligible for relative-date sensitivity experiment only,True
+OBS002024,1002047,2012,0,2011.0,OBS001639,742600000.0,0.3086351318058635,0.0897873702745244,-0.0898007096550436,2012-06-19,2011-06-23,eligible for relative-date sensitivity experiment only,True
+OBS002025,1608298,2015,0,2014.0,OBS002209,,8552.13336,-0.0034641124650411,-0.0011165783368147,2016-03-01,2015-03-25,eligible for relative-date sensitivity experiment only,True
+OBS002026,1535955,2018,0,2017.0,OBS001642,,-0.0737979817115697,-0.7967960254639224,-0.1625593594785031,2019-03-06,2018-03-12,eligible for relative-date sensitivity experiment only,True
+OBS002029,1482430,2011,0,,,,,,,2012-03-13,,no exact prior-year row in supplied split,False
+OBS002030,1539680,2016,0,,,,,,,2017-03-22,,no exact prior-year row in supplied split,False
+OBS002032,1545654,2010,0,,,,,,,2013-02-28,,no exact prior-year row in supplied split,False
+OBS002033,813828,2014,0,,,,,,,2015-02-13,,no exact prior-year row in supplied split,False
+OBS002034,1467373,2010,0,2009.0,OBS002217,2251341000.0,,0.129732172711973,-0.1281228035791246,2010-10-26,2010-10-26,eligible for relative-date sensitivity experiment only,True
+OBS002036,924515,2018,0,,,,,,,2019-05-08,,no exact prior-year row in supplied split,False
+OBS002037,1502659,2015,0,,,,,,,2016-06-09,,no exact prior-year row in supplied split,False
+OBS002043,96021,2017,0,,,,,,,2017-08-30,,no exact prior-year row in supplied split,False
+OBS002044,1074447,2013,0,,,,,,,2014-03-31,,no exact prior-year row in supplied split,False
+OBS002047,1001902,2017,0,,,,,,,2018-02-14,,no exact prior-year row in supplied split,False
+OBS002048,1002225,2013,0,,,,,,,2014-02-25,,no exact prior-year row in supplied split,False
+OBS002051,1470157,2013,0,,,,,,,2014-04-29,,no exact prior-year row in supplied split,False
+OBS002052,1068875,2017,0,,,,,,,2018-03-01,,no exact prior-year row in supplied split,False
+OBS002054,1405663,2017,0,,,,,,,2017-07-28,,no exact prior-year row in supplied split,False
+OBS002056,1390777,2010,0,2009.0,OBS001674,,-0.1064704099161305,-0.003619901453297,-0.0204342102922603,2011-02-28,2010-02-26,eligible for relative-date sensitivity experiment only,True
+OBS002057,1277092,2012,0,2011.0,OBS002241,40161898.0,0.5520559021887121,0.0788008777699984,-0.0117625236855952,2013-03-18,2012-03-15,eligible for relative-date sensitivity experiment only,True
+OBS002060,1368148,2015,0,,,,,,,2016-03-11,,no exact prior-year row in supplied split,False
+OBS002061,1509351,2013,0,,,,,,,2014-04-15,,no exact prior-year row in supplied split,False
+OBS002062,102212,2014,0,2013.0,OBS001676,,-0.0491495942670231,0.0094248732319188,-0.0051672449070367,2015-03-09,2014-03-04,eligible for relative-date sensitivity experiment only,True
+OBS002064,40533,2013,0,2012.0,OBS002248,4204000000.0,-0.0164550067368058,-0.009596485142791,-0.0872644236327899,2014-02-07,2013-02-08,eligible for relative-date sensitivity experiment only,True
+OBS002065,765880,2012,0,2011.0,OBS001679,,0.3057737432176888,0.0350607692197088,-0.0120538452364865,2013-02-12,2012-02-14,eligible for relative-date sensitivity experiment only,True
+OBS002066,1086434,2016,0,2015.0,OBS002253,25622000.0,-0.0527187799425103,0.0018759418150505,-0.0881436376869534,2017-03-20,2016-03-29,eligible for relative-date sensitivity experiment only,True
+OBS002067,1075857,2018,0,,,,,,,2019-06-17,,no exact prior-year row in supplied split,False
+OBS002068,1008817,2012,0,,,,,,,2013-02-28,,no exact prior-year row in supplied split,False
+OBS002070,1397911,2013,0,,,,,,,2014-02-26,,no exact prior-year row in supplied split,False
+OBS002072,12659,2018,0,,,,,,,2018-06-15,,no exact prior-year row in supplied split,False
+OBS002073,1258602,2016,0,2015.0,OBS001683,,0.0128832532957265,0.0088465201268822,-0.0040732174251545,2017-02-27,2016-02-25,eligible for relative-date sensitivity experiment only,True
+OBS002076,884905,2009,0,,,,,,,2010-02-24,,no exact prior-year row in supplied split,False
+OBS002078,1586727,2013,0,,,,,,,2014-10-08,,no exact prior-year row in supplied split,False
+OBS002079,1665918,2016,0,2015.0,OBS001691,1233978000.0,,0.0181309114625809,-0.0420213133833202,2017-02-28,2017-02-28,eligible for relative-date sensitivity experiment only,True
+OBS002081,1113232,2016,0,,,,,,,2017-03-14,,no exact prior-year row in supplied split,False
+OBS002082,21665,2017,0,2016.0,OBS001694,1411000000.0,0.0137982940291019,0.2027324446659192,-0.0581371205514721,2018-02-15,2017-02-23,eligible for relative-date sensitivity experiment only,True
+OBS002084,789570,2016,0,,,,,,,2017-03-01,,no exact prior-year row in supplied split,False
+OBS002085,1326160,2016,0,,,,,,,2017-02-24,,no exact prior-year row in supplied split,False
+OBS002086,1556364,2012,0,,,,,,,2014-03-27,,no exact prior-year row in supplied split,False
+OBS002089,1544227,2013,0,,,,,,,2014-02-27,,no exact prior-year row in supplied split,False
+OBS002090,891532,2014,0,,,,,,,2015-03-31,,no exact prior-year row in supplied split,False
+OBS002092,1158895,2013,0,,,,,,,2014-03-21,,no exact prior-year row in supplied split,False
+OBS002095,914156,2017,0,,,,,,,2018-03-16,,no exact prior-year row in supplied split,False
+OBS002099,9984,2009,0,,,,,,,2011-02-18,,no exact prior-year row in supplied split,False
+OBS002100,887733,2012,0,,,,,,,2012-12-13,,no exact prior-year row in supplied split,False
+OBS002102,49600,2010,0,2009.0,OBS001711,,,0.0226207830512559,-0.045756619754641,2011-02-28,2011-02-28,eligible for relative-date sensitivity experiment only,True
+OBS002103,1106213,2011,0,,,,,,,2013-02-01,,no exact prior-year row in supplied split,False
+OBS002107,1599617,2017,0,,,,,,,2018-02-14,,no exact prior-year row in supplied split,False
+OBS002108,8670,2018,0,,,,,,,2018-08-03,,no exact prior-year row in supplied split,False
+OBS002109,885245,2010,0,,,,,,,2011-03-30,,no exact prior-year row in supplied split,False
+OBS002110,1326205,2013,0,,,,,,,2013-07-16,,no exact prior-year row in supplied split,False
+OBS002111,872589,2010,0,2009.0,OBS001716,2865000.0,,-0.0915135145344993,0.005936303463833,2011-02-17,2011-02-17,eligible for relative-date sensitivity experiment only,True
+OBS002113,1114220,2012,0,,,,,,,2013-03-12,,no exact prior-year row in supplied split,False
+OBS002114,1133421,2015,0,,,,,,,2016-02-01,,no exact prior-year row in supplied split,False
+OBS002117,83246,2013,0,2012.0,OBS001725,,-0.0652130492676431,-0.0051370662681548,-0.046268007383611,2014-02-24,2013-03-04,eligible for relative-date sensitivity experiment only,True
+OBS002122,29989,2011,0,2010.0,OBS000590,5977200000.0,0.0918156098813105,0.0441595441595441,-0.0352284003969397,2012-02-17,2011-02-24,eligible for relative-date sensitivity experiment only,True
+OBS002124,1057689,2010,0,,,,,,,2012-02-23,,no exact prior-year row in supplied split,False
+OBS002125,1019737,2009,0,,,,,,,2011-02-18,,no exact prior-year row in supplied split,False
+OBS002127,106532,2013,0,2012.0,OBS000596,49048000.0,0.0431906927768108,0.0678454410919977,0.0034715449627703,2014-03-12,2013-03-14,eligible for relative-date sensitivity experiment only,True
+OBS002128,1085621,2016,0,2015.0,OBS001736,19902000.0,-0.1480047923594799,-0.196385228184387,-0.1952426455183268,2017-03-31,2016-03-15,eligible for relative-date sensitivity experiment only,True
+OBS002130,909832,2010,0,,,,,,,2010-10-18,,no exact prior-year row in supplied split,False
+OBS002131,1091883,2013,0,2012.0,OBS001741,150825000.0,-0.0173586169575225,0.0430002289696922,-0.0414993605602497,2014-02-27,2013-02-28,eligible for relative-date sensitivity experiment only,True
+OBS002132,742278,2015,0,,,,,,,2016-02-29,,no exact prior-year row in supplied split,False
+OBS002133,1544229,2015,0,,,,,,,2016-03-08,,no exact prior-year row in supplied split,False
+OBS002135,1235010,2011,0,,,,,,,2012-02-28,,no exact prior-year row in supplied split,False
+OBS002138,46250,2013,0,2012.0,OBS001745,38069000.0,0.1031107267371151,0.1166066113918259,-0.0565273487095397,2013-05-30,2012-06-01,eligible for relative-date sensitivity experiment only,True
+OBS002140,859163,2017,0,,,,,,,2017-05-19,,no exact prior-year row in supplied split,False
+OBS002141,93751,2009,0,,,,,,,2010-02-22,,no exact prior-year row in supplied split,False
+OBS002142,1296391,2012,0,,,,,,,2013-03-28,,no exact prior-year row in supplied split,False
+OBS002143,1334036,2013,0,2012.0,OBS000617,92278000.0,0.1929461804032768,0.1722428366569601,0.0039171433048913,2014-02-25,2013-02-25,eligible for relative-date sensitivity experiment only,True
+OBS002145,1493761,2012,0,,,,,,,2012-11-28,,no exact prior-year row in supplied split,False
+OBS002146,1317833,2011,0,2010.0,OBS001759,,,-0.082404963241265,-0.0319806407605106,2012-03-30,2012-03-30,eligible for relative-date sensitivity experiment only,True
+OBS002147,701811,2012,0,,,,,,,2013-03-15,,no exact prior-year row in supplied split,False
+OBS002150,1375205,2018,0,,,,,,,2019-03-01,,no exact prior-year row in supplied split,False
+OBS002152,1653606,2015,0,,,,,,,2017-05-23,,no exact prior-year row in supplied split,False
+OBS002155,1460602,2014,0,,,,,,,2015-02-19,,no exact prior-year row in supplied split,False
+OBS002156,70866,2012,0,,,,,,,2013-03-04,,no exact prior-year row in supplied split,False
+OBS002159,1173514,2015,0,,,,,,,2016-02-17,,no exact prior-year row in supplied split,False
+OBS002160,73309,2017,0,,,,,,,2018-02-28,,no exact prior-year row in supplied split,False
+OBS002161,1396877,2018,0,,,,,,,2019-03-26,,no exact prior-year row in supplied split,False
+OBS002164,912183,2010,0,,,,,,,2011-02-23,,no exact prior-year row in supplied split,False
+OBS002165,866368,2011,0,,,,,,,2012-02-27,,no exact prior-year row in supplied split,False
+OBS002166,1320461,2013,0,,,,,,,2014-02-28,,no exact prior-year row in supplied split,False
+OBS002167,4281,2017,0,,,,,,,2018-02-26,,no exact prior-year row in supplied split,False
+OBS002168,1160308,2013,0,,,,,,,2014-03-26,,no exact prior-year row in supplied split,False
+OBS002169,806517,2017,0,,,,,,,2018-03-16,,no exact prior-year row in supplied split,False
+OBS002171,1412100,2016,0,,,,,,,2017-03-06,,no exact prior-year row in supplied split,False
+OBS002173,37996,2013,0,,,,,,,2014-02-18,,no exact prior-year row in supplied split,False
+OBS002177,1528172,2014,0,2013.0,OBS000659,,-0.057720131624435,-38.13986050865558,-34.745975450578136,2015-06-15,2015-06-15,eligible for relative-date sensitivity experiment only,True
+OBS002178,31462,2016,0,,,,,,,2017-02-24,,no exact prior-year row in supplied split,False
+OBS002180,1092791,2011,0,,,,,,,2012-10-16,,no exact prior-year row in supplied split,False
+OBS002182,1019737,2012,0,2011.0,OBS000666,179041000.0,0.0070952263142451,0.0471610493075478,-0.0805361201121866,2013-02-15,2012-02-17,eligible for relative-date sensitivity experiment only,True
+OBS002183,1020214,2011,0,,,,,,,2012-03-05,,no exact prior-year row in supplied split,False
+OBS002184,1578845,2015,0,2014.0,OBS001792,2372300000.0,1.31142000976859,-0.0433326689256527,-0.1029433260248488,2016-02-26,2015-02-18,eligible for relative-date sensitivity experiment only,True
+OBS002186,1402737,2017,0,,,,,,,2018-05-17,,no exact prior-year row in supplied split,False
+OBS002188,1385187,2011,0,2010.0,OBS001797,1708000000.0,0.1895093062605752,0.086979694078772,-0.0294728987901721,2011-11-23,2010-11-22,eligible for relative-date sensitivity experiment only,True
+OBS002191,1662382,2018,0,,,,,,,2019-04-01,,no exact prior-year row in supplied split,False
+OBS002192,722392,2012,0,,,,,,,2012-12-07,,no exact prior-year row in supplied split,False
+OBS002193,814547,2012,0,,,,,,,2012-11-16,,no exact prior-year row in supplied split,False
+OBS002194,103379,2018,0,,,,,,,2019-05-24,,no exact prior-year row in supplied split,False
+OBS002195,1100682,2011,0,2010.0,OBS000675,192972000.0,-0.2135663059589591,-0.1710079528305768,-0.2564618970678096,2012-02-27,2011-02-23,eligible for relative-date sensitivity experiment only,True
+OBS002197,1108524,2014,0,,,,,,,2015-03-06,,no exact prior-year row in supplied split,False
+OBS002199,1192448,2017,0,,,,,,,2018-02-28,,no exact prior-year row in supplied split,False
+OBS002200,1001250,2018,0,,,,,,,2018-08-24,,no exact prior-year row in supplied split,False
+OBS002205,1037390,2012,0,,,,,,,2013-02-14,,no exact prior-year row in supplied split,False
+OBS002206,203077,2011,0,2010.0,OBS000686,1331210000.0,0.3331310242395862,0.1210539385692309,-0.0489500614950688,2012-02-29,2011-03-02,eligible for relative-date sensitivity experiment only,True
+OBS002209,1608298,2014,0,,,,,,,2015-03-25,,no exact prior-year row in supplied split,False
+OBS002210,1031316,2011,0,2010.0,OBS000695,,0.0717870226326089,,,2012-02-21,2012-02-21,eligible for relative-date sensitivity experiment only,True
+OBS002213,1332896,2011,0,2010.0,OBS000701,11383000.0,,-0.1644531867159604,-0.1762963314058204,2012-03-30,2012-03-30,eligible for relative-date sensitivity experiment only,True
+OBS002214,1050377,2011,0,,,,,,,2012-02-28,,no exact prior-year row in supplied split,False
+OBS002215,97517,2017,0,,,,,,,2018-02-28,,no exact prior-year row in supplied split,False
+OBS002216,1156174,2018,0,,,,,,,2019-02-28,,no exact prior-year row in supplied split,False
+OBS002217,1467373,2009,0,,,,,,,2010-10-26,,no exact prior-year row in supplied split,False
+OBS002219,1561951,2015,0,2014.0,OBS001823,1252738000.0,-0.0139852945547133,-0.0079937767953203,-0.0520870522885028,2016-04-01,2015-03-20,eligible for relative-date sensitivity experiment only,True
+OBS002221,1090061,2013,0,,,,,,,2014-01-24,,no exact prior-year row in supplied split,False
+OBS002223,1493712,2018,0,,,,,,,2018-09-13,,no exact prior-year row in supplied split,False
+OBS002224,1335293,2013,0,,,,,,,2014-04-15,,no exact prior-year row in supplied split,False
+OBS002225,1320461,2016,0,2015.0,OBS000711,455187000.0,0.0804236937274442,0.0504298004601696,-0.0714459735604146,2017-02-17,2016-02-23,eligible for relative-date sensitivity experiment only,True
+OBS002226,787253,2017,0,,,,,,,2017-09-18,,no exact prior-year row in supplied split,False
+OBS002228,317540,2016,0,,,,,,,2017-03-14,,no exact prior-year row in supplied split,False
+OBS002230,25232,2012,0,2011.0,OBS000726,,-0.0989927673520107,-0.0985301231348422,-0.1411729323539013,2013-02-13,2012-03-20,eligible for relative-date sensitivity experiment only,True
+OBS002231,355999,2016,0,2015.0,OBS000729,716537000.0,-0.0452945869513213,-0.0191414947650329,-0.0893902884390413,2017-02-27,2016-02-19,eligible for relative-date sensitivity experiment only,True
+OBS002232,1607678,2016,0,,,,,,,2017-03-21,,no exact prior-year row in supplied split,False
+OBS002233,1551182,2016,0,2015.0,OBS000731,3479000000.0,-0.0745026693310269,0.0613692688971499,-0.0120817843866171,2017-02-22,2016-02-24,eligible for relative-date sensitivity experiment only,True
+OBS002235,1092662,2015,0,,,,,,,2016-03-08,,no exact prior-year row in supplied split,False
+OBS002236,1552845,2015,0,,,,,,,2016-03-11,,no exact prior-year row in supplied split,False
+OBS002237,1537435,2018,0,,,,,,,2019-03-29,,no exact prior-year row in supplied split,False
+OBS002239,1131096,2013,0,,,,,,,2014-02-07,,no exact prior-year row in supplied split,False
+OBS002240,1362988,2018,0,,,,,,,2019-02-12,,no exact prior-year row in supplied split,False
+OBS002241,1277092,2011,0,,,,,,,2012-03-15,,no exact prior-year row in supplied split,False
+OBS002245,1230355,2011,0,,,,,,,2012-03-16,,no exact prior-year row in supplied split,False
+OBS002246,937098,2014,0,2013.0,OBS000745,,,0.0091633455028026,-0.0610383219793439,2015-03-30,2015-03-30,eligible for relative-date sensitivity experiment only,True
+OBS002247,1494162,2018,0,,,,,,,2019-04-24,,no exact prior-year row in supplied split,False
+OBS002248,40533,2012,0,2011.0,OBS001847,4452000000.0,0.0718389921646951,0.0749243637657946,-0.0211188230408732,2013-02-08,2012-02-17,eligible for relative-date sensitivity experiment only,True
+OBS002249,1091596,2017,0,,,,,,,2018-04-16,,no exact prior-year row in supplied split,False
+OBS002252,1205727,2011,0,,,,,,,2012-03-07,,no exact prior-year row in supplied split,False
+OBS002253,1086434,2015,0,,,,,,,2016-03-29,,no exact prior-year row in supplied split,False
+OBS002254,1478132,2011,0,,,,,,,2012-04-12,,no exact prior-year row in supplied split,False
+OBS002256,1090872,2012,0,2011.0,OBS000750,860000000.0,-0.0659034653465346,0.1079293979629925,-0.0264491014770969,2012-12-20,2011-12-16,eligible for relative-date sensitivity experiment only,True
+OBS002261,1273931,2018,0,,,,,,,2019-03-06,,no exact prior-year row in supplied split,False
+OBS002265,797468,2009,0,,,,,,,2010-02-25,,no exact prior-year row in supplied split,False
+OBS002266,94845,2015,0,,,,,,,2016-02-11,,no exact prior-year row in supplied split,False
+OBS002269,1405424,2010,0,,,,,,,2012-05-01,,no exact prior-year row in supplied split,False
+OBS002273,34285,2018,0,,,,,,,2019-03-28,,no exact prior-year row in supplied split,False
+OBS002274,1039399,2017,0,,,,,,,2018-02-27,,no exact prior-year row in supplied split,False
+OBS002276,1545654,2012,0,2011.0,OBS000764,6700000.0,0.0336190831159151,0.0172281074740662,0.0096037535280964,2013-02-28,2013-02-28,eligible for relative-date sensitivity experiment only,True

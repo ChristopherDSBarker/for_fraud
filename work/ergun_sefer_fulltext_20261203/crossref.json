@@ -1,0 +1,758 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          24
+        ]
+      ],
+      "date-time": "2026-11-24T22:48:18Z",
+      "timestamp": 1795560498840,
+      "version": "4.11.0"
+    },
+    "reference-count": 87,
+    "publisher": "Wiley",
+    "issue": "4",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              11,
+              30
+            ]
+          ],
+          "date-time": "2025-11-30T00:00:00Z",
+          "timestamp": 1764460800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              11,
+              30
+            ]
+          ],
+          "date-time": "2025-11-30T00:00:00Z",
+          "timestamp": 1764460800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100004410",
+        "name": "T\u00fcrkiye Bilimsel ve Teknolojik Ara\u015ft\u0131rma Kurumu",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "122E706"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "122E706"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100004410",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "onlinelibrary.wiley.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Intelligent Sys in Account"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2025,
+          12
+        ]
+      ]
+    },
+    "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>\n                    With the widespread adoption of Internet\u2010based AI technologies, addressing financial fraud has become increasingly critical, particularly within the realm of machine learning. In this case, deep learning and natural language processing\u00a0(NLP) techniques offer powerful means of detecting fraudulent activity by analyzing financial documents, thereby enhancing both the efficiency and precision of such assessments and supporting financial security. In this study, we introduce deep representation learning\u2010based approaches relying mainly on large language models\u00a0(LLMs) for identifying fraud in financial statements by examining temporal changes in the Management Discussion and Analysis\u00a0(MD&amp;A) sections of corporate disclosures. Departing from conventional techniques that rely only on word frequency analysis, we propose D\n                    <jats:sc>eep</jats:sc>\n                    F\n                    <jats:sc>raud</jats:sc>\n                    that combines time\u2010evolving financial LLM embeddings, such as FinBERT, FinLlama, and FinGPT embeddings, of paragraphs and uses long short\u2010term memory (LSTM) to predict frauds via historical textual embeddings. In addition to LLM embeddings, we also integrate (1) time\u2010evolving word frequencies of words relevant to fraud detection, such as those expressing sentiment or uncertainty, and (2) time\u2010evolving financial ratios. Trajectories of paragraph\u2010level embeddings, frequencies, and ratios are used to construct a fraud detection model, which we evaluate against machine learning methods and deep time\u2010series models. Using 30 years of financial report data\u00a0(from 1995 to 2024), our experiments demonstrate that D\n                    <jats:sc>eep</jats:sc>\n                    F\n                    <jats:sc>raud</jats:sc>\n                    on average enhances fraud detection performance across a number of scenarios and on average outperforms the competing approaches as well as conventional word frequency approaches. Our framework introduces a novel direction for deep feature engineering in the field of financial statement fraud detection.\n                  </jats:p>",
+    "DOI": "10.1002/isaf.70021",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          1
+        ]
+      ],
+      "date-time": "2025-12-01T05:14:33Z",
+      "timestamp": 1764566073000
+    },
+    "update-policy": "https://doi.org/10.1002/crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 10,
+    "title": [
+      "Financial Statement Fraud Detection via Large Language Models"
+    ],
+    "prefix": "10.1002",
+    "volume": "32",
+    "author": [
+      {
+        "given": "Zehra",
+        "family": "Erva\u00a0Ergun",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Ozyegin University Artificial Intelligence and Data Engineering Department  Istanbul Turkey"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9186-0270",
+        "authenticated-orcid": false,
+        "given": "Emre",
+        "family": "Sefer",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Ozyegin University Artificial Intelligence and Data Engineering Department  Istanbul Turkey"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "311",
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          30
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_11_2_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2307/41703508"
+      },
+      {
+        "key": "e_1_2_11_3_1",
+        "unstructured": "AchiamJ. S.Adler S.Agarwal et\u00a0al.2023. \u201cGpt\u20104 Technical Report \u201d arXiv preprint arXiv:2303.08774."
+      },
+      {
+        "key": "e_1_2_11_4_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/BigData59044.2023.10386719"
+      },
+      {
+        "key": "e_1_2_11_5_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.cosrev.2021.100402"
+      },
+      {
+        "key": "e_1_2_11_6_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/app13042272"
+      },
+      {
+        "key": "e_1_2_11_7_1",
+        "unstructured": "Araci D.2019. \u201cFinancial Sentiment Analysis with Pre\u2010trained Language Models \u201d arXiv preprint arXiv:1908.10063."
+      },
+      {
+        "key": "e_1_2_11_8_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1142/S0219622008002958"
+      },
+      {
+        "key": "e_1_2_11_9_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2469/faj.v55.n5.2296"
+      },
+      {
+        "key": "e_1_2_11_10_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Black S. S.Biderman andE.Hallahan et\u00a0al.2022. \u201cGpt\u2010neox\u201020b: An Open\u2010source Autoregressive Language Model \u201d arXiv preprint arXiv:2204.06745.",
+        "DOI": "10.18653/v1/2022.bigscience-1.9"
+      },
+      {
+        "key": "e_1_2_11_11_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/A:1010933404324"
+      },
+      {
+        "key": "e_1_2_11_12_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/j.1475-679X.2010.00396.x"
+      },
+      {
+        "key": "e_1_2_11_13_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1287/mnsc.1100.1174"
+      },
+      {
+        "key": "e_1_2_11_14_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.dss.2010.07.012"
+      },
+      {
+        "key": "e_1_2_11_15_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10614\u2010025\u201010940\u20101"
+      },
+      {
+        "key": "e_1_2_11_16_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1613/jair.953"
+      },
+      {
+        "key": "e_1_2_11_17_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/jofi.12885"
+      },
+      {
+        "key": "e_1_2_11_18_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.dss.2020.113421"
+      },
+      {
+        "key": "e_1_2_11_19_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/j.1911-3846.2010.01041.x"
+      },
+      {
+        "key": "e_1_2_11_20_1",
+        "first-page": "10088",
+        "article-title": "Qlora: Efficient Finetuning of Quantized Llms",
+        "volume": "36",
+        "author": "Dettmers T.",
+        "year": "2023",
+        "journal-title": "Advances in Neural Information Processing Systems"
+      },
+      {
+        "key": "e_1_2_11_21_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Devlin J. M.\u2010W.Chang K.Lee andK.Toutanova.2019. \u201cBert: Pre\u2010training of Deep Bidirectional Transformers for Language Understanding \u201d in: Proceedings of the 2019 conference of the North American chapter of the association for computational linguistics: human language technologies volume 1 (long and short papers) pp. 4171\u20134186.",
+        "DOI": "10.18653/v1/N19-1423"
+      },
+      {
+        "key": "e_1_2_11_22_1",
+        "first-page": "73",
+        "volume-title": "IFIP International Conference on Artificial Intelligence Applications and Innovations",
+        "author": "Dolu U.",
+        "year": "2022"
+      },
+      {
+        "key": "e_1_2_11_23_1",
+        "volume-title": "Report to the Nations, Global Study on Occupational Fraud and Abuse",
+        "author": "Dorris B.",
+        "year": "2018"
+      },
+      {
+        "key": "e_1_2_11_24_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/0015198X.2019.1707592"
+      },
+      {
+        "key": "e_1_2_11_25_1",
+        "unstructured": "Gee J.andM.Button.2019. \u201cThe Financial Cost of Fraud.\u201d The latest data from around the world."
+      },
+      {
+        "key": "e_1_2_11_26_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/isaf.1392"
+      },
+      {
+        "key": "e_1_2_11_27_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Graves A.2012. \u201cLong Short\u2010term Memory. Supervised Sequence Labelling with Recurrent Neural Networks \u201d 37\u201345.",
+        "DOI": "10.1007/978-3-642-24797-2_4"
+      },
+      {
+        "key": "e_1_2_11_28_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.knosys.2017.05.001"
+      },
+      {
+        "key": "e_1_2_11_29_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1162/neco.1997.9.8.1735"
+      },
+      {
+        "key": "e_1_2_11_30_1",
+        "first-page": "3",
+        "article-title": "Lora: Low\u2010Rank Adaptation of Large Language Models",
+        "volume": "2",
+        "author": "Hu E. J.",
+        "year": "2022",
+        "journal-title": "ICLR"
+      },
+      {
+        "key": "e_1_2_11_31_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICDM58522.2023.00025"
+      },
+      {
+        "key": "e_1_2_11_32_1",
+        "unstructured": "Huang J. M.Xiao D.Li et\u00a0al.2024. \u201cOpen\u2010finllms: Open Multimodal Large Language Models for Financial Applications \u201d arXiv preprint arXiv:2408.11878."
+      },
+      {
+        "key": "e_1_2_11_33_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.eswa.2014.01.012"
+      },
+      {
+        "key": "e_1_2_11_34_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/BigData59044.2023.10386306"
+      },
+      {
+        "key": "e_1_2_11_35_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.dss.2010.08.009"
+      },
+      {
+        "key": "e_1_2_11_36_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Iacovides G. T.Konstantinidis M.Xu andD.Mandic.2024. \u201cFinllama: Llm\u2010based Financial Sentiment Analysis for Algorithmic Trading \u201d in: Proceedings of the 5th ACM International Conference on AI in Finance pp. 134\u2013141.",
+        "DOI": "10.1145/3677052.3698696"
+      },
+      {
+        "key": "e_1_2_11_37_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICDM58522.2023.00027"
+      },
+      {
+        "key": "e_1_2_11_38_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/BigData59044.2023.10386839"
+      },
+      {
+        "key": "e_1_2_11_39_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.eswa.2016.06.016"
+      },
+      {
+        "key": "e_1_2_11_40_1",
+        "unstructured": "Kingma D. P.andJ.Ba.2014. \u201cAdam: A Method for Dtochastic Optimization \u201d arXiv preprint arXiv:1412.6980."
+      },
+      {
+        "key": "e_1_2_11_41_1",
+        "unstructured": "Koroteev M. V.2021. \u201cBert: A Review of Applications in Natural Language Processing and Understanding \u201d arXiv preprint arXiv:2103.11943."
+      },
+      {
+        "key": "e_1_2_11_42_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jacceco.2008.02.003"
+      },
+      {
+        "key": "e_1_2_11_43_1",
+        "unstructured": "Liu F. Y.Liu L.Shi et\u00a0al.2024. \u201cExploring and Evaluating Hallucinations in llm\u2010powered Code Generation \u201d arXiv preprint arXiv:2404.00971."
+      },
+      {
+        "key": "e_1_2_11_44_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/poms.13888"
+      },
+      {
+        "key": "e_1_2_11_45_1",
+        "unstructured": "Liu X.\u2010Y. G.Wang H.Yang andD.Zha.2023. \u201cFingpt: Democratizing Internet\u2010scale Data for Financial Large Language Models \u201d arXiv preprint arXiv:2307.10485."
+      },
+      {
+        "key": "e_1_2_11_46_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-981-99-1600-9"
+      },
+      {
+        "key": "e_1_2_11_47_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/j.1540-6261.2010.01625.x"
+      },
+      {
+        "key": "e_1_2_11_48_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Loukas L. M.Fergadiotis I.Androutsopoulos P.Malakasiotis.2021. \u201cEdgar\u2010corpus: Billions of Tokens make the World go Round \u201d arXiv preprint arXiv:2109.14394.",
+        "DOI": "10.18653/v1/2021.econlp-1.2"
+      },
+      {
+        "key": "e_1_2_11_49_1",
+        "article-title": "A Unified Approach to Interpreting Model Predictions",
+        "volume": "30",
+        "author": "Lundberg S. M.",
+        "year": "2017",
+        "journal-title": "Advances in Neural Information Processing Systems"
+      },
+      {
+        "issue": "1",
+        "key": "e_1_2_11_50_1",
+        "first-page": "163",
+        "article-title": "Certified Fraud Examiners: A Survey of Their Training, Experience and Curriculum Recommendations",
+        "volume": "7",
+        "author": "Meservy R. D.",
+        "year": "2006",
+        "journal-title": "Journal of Forensic Accounting"
+      },
+      {
+        "key": "e_1_2_11_51_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/BigData59044.2023.10386477"
+      },
+      {
+        "key": "e_1_2_11_52_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/2339530.2339541"
+      },
+      {
+        "key": "e_1_2_11_53_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-642-23038-7_21"
+      },
+      {
+        "key": "e_1_2_11_54_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.19030/jabr.v11i3.5858"
+      },
+      {
+        "key": "e_1_2_11_55_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/1911-3846.12089"
+      },
+      {
+        "key": "e_1_2_11_56_1",
+        "first-page": "1",
+        "volume-title": "International Conference of Advanced Informatics: Concepts, Theory and Applications (ICAICTA)",
+        "author": "Purwarianti A.",
+        "year": "2019"
+      },
+      {
+        "key": "e_1_2_11_57_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S1045-2354(03)00072-8"
+      },
+      {
+        "key": "e_1_2_11_58_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Ribeiro M. T. S.Singh andC.Guestrin.2016. \u201cWhy Should I Trust You? Explaining the Predictions of any Classifier \u201d InProceedings of the 22nd ACM SIGKDD international conference on knowledge discovery and data mining 1135\u20131144.",
+        "DOI": "10.1145/2939672.2939778"
+      },
+      {
+        "key": "e_1_2_11_59_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.21203/rs.3.rs-4215447/v1"
+      },
+      {
+        "key": "e_1_2_11_60_1",
+        "unstructured": "Schreyer M. T.Sattarov B.Reimer andD.Borth.2019. \u201cAdversarial Learning of Deepfakes in Accounting \u201d arXiv preprint arXiv:1910.03810."
+      },
+      {
+        "key": "e_1_2_11_61_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s41109-021-00396-1"
+      },
+      {
+        "key": "e_1_2_11_62_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TCBB.2022.3165092"
+      },
+      {
+        "key": "e_1_2_11_63_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s12864-022-08498-5"
+      },
+      {
+        "key": "e_1_2_11_64_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1137/1.9781611978520.6"
+      },
+      {
+        "key": "e_1_2_11_65_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-642-20036-6_37"
+      },
+      {
+        "key": "e_1_2_11_66_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1089/cmb.2020.0425"
+      },
+      {
+        "key": "e_1_2_11_67_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Seyhan B.andE.Sefer.2023. \u201cNft Primary Sale Price and Secondary Sale Prediction via Deep Learning \u201d in: Proceedings of the Fourth ACM International Conference on AI in Finance pp. 116\u2013123.",
+        "DOI": "10.1145/3604237.3626896"
+      },
+      {
+        "key": "e_1_2_11_68_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.techfore.2023.122527"
+      },
+      {
+        "key": "e_1_2_11_69_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/9781118269183"
+      },
+      {
+        "key": "e_1_2_11_70_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2174/0115748936283134240109054157"
+      },
+      {
+        "key": "e_1_2_11_71_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/0261927X09351676"
+      },
+      {
+        "key": "e_1_2_11_72_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.dss.2015.04.006"
+      },
+      {
+        "key": "e_1_2_11_73_1",
+        "unstructured": "Touvron H. T.Lavril G.Izacard et\u00a0al.2023. \u201cLlama: Open and Efficient Foundation Language Models \u201d arXiv preprint arXiv:2302.13971."
+      },
+      {
+        "key": "e_1_2_11_74_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Tuncer T. U.Kaya E.Sefer O.Alacam andT.Hoser.2022. \u201cAsset Price and Direction Prediction via Deep 2d Transformer and Convolutional Neural Networks \u201d InProceedings of the Third ACM International Conference on AI in Finance 79\u201386.",
+        "DOI": "10.1145/3533271.3561738"
+      },
+      {
+        "key": "e_1_2_11_75_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/BigData55660.2022.10021008"
+      },
+      {
+        "key": "e_1_2_11_76_1",
+        "first-page": "22419",
+        "article-title": "Autoformer: Decomposition Transformers With Auto\u2010Correlation for Long\u2010Term Series Forecasting",
+        "volume": "34",
+        "author": "Wu H.",
+        "year": "2021",
+        "journal-title": "Advances in Neural Information Processing Systems"
+      },
+      {
+        "key": "e_1_2_11_77_1",
+        "unstructured": "Wu S. O.Irsoy S.Lu et\u00a0al.2023. \u201cBloomberggpt: A Large Language Model for Finance \u201d arXiv preprint arXiv:2303.17564."
+      },
+      {
+        "key": "e_1_2_11_78_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ACCESS.2022.3153478"
+      },
+      {
+        "key": "e_1_2_11_79_1",
+        "unstructured": "Xu H. A.Sharaf Y.Chen et\u00a0al.2024. \u201cContrastive Preference Optimization: Pushing the Boundaries of llm Performance in Machine Translation \u201d arXiv preprint arXiv:2401.08417."
+      },
+      {
+        "key": "e_1_2_11_80_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Xue B. A. S.Said Z.Xu et\u00a0al.2023. \u201cAssisting Clinical Decisions for Scarcely Available Treatment via Disentangled Latent Representation \u201d InProceedings of the 29th ACM SIGKDD Conference on Knowledge Discovery and Data Mining 5360\u20135371.",
+        "DOI": "10.1145/3580305.3599774"
+      },
+      {
+        "key": "e_1_2_11_81_1",
+        "unstructured": "Yang B. J.Gu K.Liu et\u00a0al.2023. \u201cEmpowering General\u2010purpose User Representation with Full\u2010life Cycle Behavior Modeling \u201d InProceedings of the 29th ACM SIGKDD Conference on Knowledge Discovery and Data Mining 2908\u20132917."
+      },
+      {
+        "key": "e_1_2_11_82_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICDM58522.2023.00085"
+      },
+      {
+        "key": "e_1_2_11_83_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.47065/bits.v4i1.1670"
+      },
+      {
+        "key": "e_1_2_11_84_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/poms.13743"
+      },
+      {
+        "key": "e_1_2_11_85_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Zhou H. S.Zhang J.Peng et\u00a0al.2021. \u201cInformer: Beyond Efficient Transformer forLong Sequence Time\u2010series Forecasting \u201d InProceedings of the AAAI conference on artificial intelligence Vol. 35 11106\u201311115.",
+        "DOI": "10.1609/aaai.v35i12.17325"
+      },
+      {
+        "key": "e_1_2_11_86_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3491206"
+      },
+      {
+        "key": "e_1_2_11_87_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/B:GRUP.0000011944.62889.6f"
+      },
+      {
+        "key": "e_1_2_11_88_1",
+        "first-page": "50117",
+        "article-title": "Toolqa: A Dataset for llm Question Answering With External Tools",
+        "volume": "36",
+        "author": "Zhuang Y.",
+        "year": "2023",
+        "journal-title": "Advances in Neural Information Processing Systems"
+      }
+    ],
+    "container-title": [
+      "Intelligent Systems in Accounting, Finance and Management"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/isaf.70021",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1002/isaf.70021",
+        "content-type": "application/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/isaf.70021",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          16
+        ]
+      ],
+      "date-time": "2026-02-16T08:57:31Z",
+      "timestamp": 1771232251000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://onlinelibrary.wiley.com/doi/10.1002/isaf.70021"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          30
+        ]
+      ]
+    },
+    "references-count": 87,
+    "journal-issue": {
+      "issue": "4",
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1002/isaf.70021"
+    ],
+    "URL": "https://doi.org/10.1002/isaf.70021",
+    "archive": [
+      "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+      "1550-1949",
+      "2160-0074"
+    ],
+    "issn-type": [
+      {
+        "value": "1550-1949",
+        "type": "print"
+      },
+      {
+        "value": "2160-0074",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          30
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2025-04-03",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2025-11-21",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2025-11-30",
+        "order": 3,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ],
+    "article-number": "e70021"
+  }
+}

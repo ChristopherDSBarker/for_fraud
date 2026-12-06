@@ -1,0 +1,57 @@
+{
+  "stage": "Exploratory follow-up after regularization results",
+  "choices": [
+    [
+      "accounts_receivable",
+      "asset_growth",
+      "roa",
+      "accruals"
+    ],
+    [
+      "accounts_receivable",
+      "asset_growth",
+      "roa",
+      "accruals",
+      "revenue"
+    ],
+    [
+      "accounts_receivable",
+      "asset_growth",
+      "roa",
+      "accruals",
+      "receivables_to_revenue"
+    ],
+    [
+      "accounts_receivable",
+      "asset_growth",
+      "roa",
+      "accruals",
+      "inventory_to_sales"
+    ],
+    [
+      "accounts_receivable",
+      "asset_growth",
+      "roa",
+      "accruals",
+      "leverage"
+    ]
+  ],
+  "outer_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "selection": "Inner AP; frozen forest hyperparameters otherwise unchanged",
+  "rationale": {
+    "revenue": "Activity and scale; may proxy company size",
+    "receivables_to_revenue": "Receivable intensity; credit terms and collection are alternatives",
+    "inventory_to_sales": "Inventory intensity; product mix and seasonality are alternatives",
+    "leverage": "Financing pressure; capital structure is a legitimate alternative"
+  },
+  "status": "Candidates only, not team-approved final inputs",
+  "timing": "Existing supplied snapshot fields; historical availability not authenticated"
+}

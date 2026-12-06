@@ -1,0 +1,9 @@
+{
+  "rows": 994840,
+  "arms": 152,
+  "repeats_per_arm": 5,
+  "rows_per_arm_repeat": 1309,
+  "max_abs_difference_from_saved_npz": 0.0,
+  "IDs_CIK_labels_match_official_training": true,
+  "VM_last_observed_state": "Stopped"
+}

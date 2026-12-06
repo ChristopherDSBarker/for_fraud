@@ -1,0 +1,27 @@
+{
+  "created_utc": "2026-11-21T05:29:56.934558+00:00",
+  "seed": 20261120,
+  "permutations_per_model_per_null": 20,
+  "source_hashes": {
+    "train.csv": "75a6c92670ec336dc8509e81e670daebeebbe6d7d06c2ce9920a3843fd611441",
+    "validation.csv": "22be9aa3f61bb12642bb77d043e6d305141cc14588afdc62429d76c2d3b470b1"
+  },
+  "fitted_pipeline_parameters": {
+    "model1": {
+      "model__C": 0.01,
+      "model__class_weight": null
+    },
+    "model2": {
+      "model__min_samples_leaf": 10,
+      "model__max_features": "sqrt",
+      "model__max_depth": 6,
+      "model__class_weight": null
+    }
+  },
+  "blind_data_or_outcomes_opened": false,
+  "frozen_files_changed": false,
+  "scope": "Exploratory diagnostics after earlier blind scoring; not a new freeze or unbiased selection-adjusted test",
+  "null_limitations": "20 repeats give coarse bands. Row shuffle breaks firm dependence. Equal-size firm-block shuffle preserves label sequences but needs exchangeability assumptions. Fixed folds/parameters were selected earlier; no formal confirmatory p-value is claimed.",
+  "learning_curve_limitations": "Fixed original settings; company subsets, not a new tuning search. Higher-sample behavior cannot be extrapolated as a proven ceiling.",
+  "operational_limitations": "Validation case/control prevalence; no cost optimum, calibrated replacement, blind performance, or promised AUROC improvement."
+}

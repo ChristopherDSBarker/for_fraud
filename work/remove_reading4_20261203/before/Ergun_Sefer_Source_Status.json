@@ -1,0 +1,24 @@
+{
+  "paper": "Zehra Erva Ergun and Emre Sefer (2025), Financial Statement Fraud Detection via Large Language Models",
+  "doi": "10.1002/isaf.70021",
+  "checked_date": "2026-12-03",
+  "primary_source": "https://onlinelibrary.wiley.com/doi/full/10.1002/isaf.70021",
+  "author_listing": "https://ozu-mlfinbio-lab.github.io/publications.html",
+  "accessible_scope": "Publisher abstract and author publication listing",
+  "quantitative_benchmarks_verified": false,
+  "reason": "Full-text route exposes the abstract; PDF-direct retrieval failed. No matching full paper located in accessible project/CS330/Downloads files.",
+  "supported_claim": "DeepFraud combines temporal paragraph-level financial-language-model representations, an LSTM, word-frequency trajectories and financial ratios; abstract reports average outperformance across scenarios.",
+  "unsupported_claims": [
+    "Exact named baseline results",
+    "AP/AUROC/F1 values from the paper",
+    "Direct numerical superiority of this project over DeepFraud"
+  ],
+  "next_evidence_needed": "Authenticated full text with table/page locators and evaluation-population definitions. Do not use similarly titled FSFDLLM or Yu et al. papers as this paper.",
+  "latest_open_source_recheck": "2026-12-03: exact-title web search and current author-lab publication listing still did not yield the original full-paper benchmark tables. No other paper substituted.",
+  "required_reading": true,
+  "authority": "Faculty handout section 7.3",
+  "implementation_required": false,
+  "reading_completion_status": "REQUIRED; FULL-PAPER FINDINGS NOT YET VERIFIED",
+  "collaboration_source_policy": "read-only/ preserves collaboration work; generated reading briefs are derived analysis, not primary sources or proof of a completed team activity",
+  "current_user_priority": "Further retrieval deferred by user on December 3; user reports Accounting members also did not obtain the paper. This is not a faculty waiver or evidence of completed full-paper reading."
+}

@@ -1,0 +1,95 @@
+{
+  "created_utc": "2026-11-18T03:22:56.421467+00:00",
+  "state": "engineering_audit_complete_timing_unverified",
+  "rubric_status": "PARTIAL: structural audit executed; historical timing/provenance pending",
+  "source_hashes": {
+    "train.csv": "75a6c92670ec336dc8509e81e670daebeebbe6d7d06c2ce9920a3843fd611441",
+    "validation.csv": "22be9aa3f61bb12642bb77d043e6d305141cc14588afdc62429d76c2d3b470b1",
+    "sec_filing_reference.csv": "9e532d57695b27aff5485c479b43cfd15280719bd0d5c6dd3ac5c3402ba97722"
+  },
+  "selected_features": [
+    "accounts_receivable",
+    "asset_growth",
+    "roa",
+    "accruals"
+  ],
+  "selection_source": "Workshop photos; preliminary KEEP #10 #25 #32 #39",
+  "splits": [
+    {
+      "split": "train",
+      "rows": 1309,
+      "firms": 848,
+      "first_year": 2009,
+      "last_year": 2018,
+      "positives": 324,
+      "base_rate": 0.2475171886936593,
+      "duplicate_firm_years": 0
+    },
+    {
+      "split": "validation",
+      "rows": 277,
+      "firms": 180,
+      "first_year": 2009,
+      "last_year": 2018,
+      "positives": 76,
+      "base_rate": 0.2743682310469314,
+      "duplicate_firm_years": 0
+    }
+  ],
+  "train_validation_firm_overlap": 0,
+  "calendar_years_overlap": [
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+  ],
+  "validation_interpretation": "Unseen companies from overlapping calendar years; NOT an out-of-time estimate",
+  "lag_history_coverage": [
+    {
+      "split": "train",
+      "policy": "exact t-1 present in this split; not a PIT proof",
+      "eligible_rows": 364,
+      "no_history_rows": 945,
+      "eligible_positives": 132,
+      "eligible_base_rate": 0.3626373626373626
+    },
+    {
+      "split": "validation",
+      "policy": "exact t-1 present in this split; not a PIT proof",
+      "eligible_rows": 68,
+      "no_history_rows": 209,
+      "eligible_positives": 32,
+      "eligible_base_rate": 0.47058823529411764
+    }
+  ],
+  "post_event_name_flags": [],
+  "source_later_than_target_reference": {
+    "train": 1,
+    "validation": 0
+  },
+  "filing_forms": {
+    "10-K": 1323,
+    "10-Q": 143,
+    "20-F": 58,
+    "10-Q/A": 23,
+    "10-K/A": 22,
+    "20-F/A": 8,
+    "6-K": 4,
+    "40-F": 4,
+    "10-KT": 1
+  },
+  "open_items": [
+    "Exact faculty affected-year/inclusion rules and control matching",
+    "Feature definitions, units, annual/quarterly aggregation and source versions",
+    "Prediction timestamp, horizon and per-feature availability cutoff",
+    "Label public-discovery dates for historical training simulation",
+    "Approval of final features, timing protocol and threshold cost objective"
+  ],
+  "blind_data_read": false
+}

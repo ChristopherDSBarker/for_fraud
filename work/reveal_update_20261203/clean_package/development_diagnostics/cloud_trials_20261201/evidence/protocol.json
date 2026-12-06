@@ -1,0 +1,690 @@
+{
+  "created_utc": "2026-12-01T11:41:42.347760+00:00",
+  "batches": {
+    "A": [
+      {
+        "kind": "rf",
+        "block": "four",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "max_features": "sqrt"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "four",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 4,
+          "min_samples_leaf": 20,
+          "max_features": "sqrt"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "four",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 8,
+          "min_samples_leaf": 15,
+          "max_features": "sqrt"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "revenue",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "max_features": "sqrt"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "revenue",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 4,
+          "min_samples_leaf": 20,
+          "max_features": "sqrt"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "revenue",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 8,
+          "min_samples_leaf": 15,
+          "max_features": "sqrt"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "max_features": "sqrt"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 4,
+          "min_samples_leaf": 20,
+          "max_features": "sqrt"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 8,
+          "min_samples_leaf": 15,
+          "max_features": "sqrt"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_receivables",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "max_features": "sqrt"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_receivables",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 4,
+          "min_samples_leaf": 20,
+          "max_features": "sqrt"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_receivables",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 8,
+          "min_samples_leaf": 15,
+          "max_features": "sqrt"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_cash",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "max_features": "sqrt"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_cash",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 4,
+          "min_samples_leaf": 20,
+          "max_features": "sqrt"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_cash",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 8,
+          "min_samples_leaf": 15,
+          "max_features": "sqrt"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_margin",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "max_features": "sqrt"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_margin",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 4,
+          "min_samples_leaf": 20,
+          "max_features": "sqrt"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_margin",
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 8,
+          "min_samples_leaf": 15,
+          "max_features": "sqrt"
+        }
+      },
+      {
+        "kind": "boost",
+        "block": "four",
+        "params": {
+          "max_iter": 150,
+          "max_depth": 2,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 20,
+          "learning_rate": 0.05,
+          "l2_regularization": 1.0,
+          "early_stopping": false
+        }
+      },
+      {
+        "kind": "boost",
+        "block": "four",
+        "params": {
+          "max_iter": 150,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 40,
+          "learning_rate": 0.05,
+          "l2_regularization": 1.0,
+          "early_stopping": false
+        }
+      },
+      {
+        "kind": "boost",
+        "block": "revenue",
+        "params": {
+          "max_iter": 150,
+          "max_depth": 2,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 20,
+          "learning_rate": 0.05,
+          "l2_regularization": 1.0,
+          "early_stopping": false
+        }
+      },
+      {
+        "kind": "boost",
+        "block": "revenue",
+        "params": {
+          "max_iter": 150,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 40,
+          "learning_rate": 0.05,
+          "l2_regularization": 1.0,
+          "early_stopping": false
+        }
+      },
+      {
+        "kind": "boost",
+        "block": "turnover",
+        "params": {
+          "max_iter": 150,
+          "max_depth": 2,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 20,
+          "learning_rate": 0.05,
+          "l2_regularization": 1.0,
+          "early_stopping": false
+        }
+      },
+      {
+        "kind": "boost",
+        "block": "turnover",
+        "params": {
+          "max_iter": 150,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 40,
+          "learning_rate": 0.05,
+          "l2_regularization": 1.0,
+          "early_stopping": false
+        }
+      },
+      {
+        "kind": "boost",
+        "block": "turnover_receivables",
+        "params": {
+          "max_iter": 150,
+          "max_depth": 2,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 20,
+          "learning_rate": 0.05,
+          "l2_regularization": 1.0,
+          "early_stopping": false
+        }
+      },
+      {
+        "kind": "boost",
+        "block": "turnover_receivables",
+        "params": {
+          "max_iter": 150,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 40,
+          "learning_rate": 0.05,
+          "l2_regularization": 1.0,
+          "early_stopping": false
+        }
+      },
+      {
+        "kind": "logistic",
+        "block": "four",
+        "params": {
+          "C": 0.01,
+          "solver": "liblinear",
+          "max_iter": 3000
+        }
+      },
+      {
+        "kind": "logistic",
+        "block": "revenue",
+        "params": {
+          "C": 0.01,
+          "solver": "liblinear",
+          "max_iter": 3000
+        }
+      },
+      {
+        "kind": "logistic",
+        "block": "turnover",
+        "params": {
+          "C": 0.01,
+          "solver": "liblinear",
+          "max_iter": 3000
+        }
+      },
+      {
+        "kind": "logistic",
+        "block": "turnover_margin",
+        "params": {
+          "C": 0.01,
+          "solver": "liblinear",
+          "max_iter": 3000
+        }
+      }
+    ],
+    "B": [
+      {
+        "kind": "rf",
+        "block": "turnover_inventory_missing",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 4,
+          "min_samples_leaf": 15,
+          "max_features": 0.7,
+          "class_weight": null
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_inventory_missing",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "max_features": 0.7,
+          "class_weight": null
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_inventory_missing",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 8,
+          "min_samples_leaf": 20,
+          "max_features": 0.7,
+          "class_weight": null
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_inventory_missing",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "max_features": 0.7,
+          "class_weight": "balanced"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_receivables_cash",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 4,
+          "min_samples_leaf": 15,
+          "max_features": 0.7,
+          "class_weight": null
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_receivables_cash",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "max_features": 0.7,
+          "class_weight": null
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_receivables_cash",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 8,
+          "min_samples_leaf": 20,
+          "max_features": 0.7,
+          "class_weight": null
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_receivables_cash",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "max_features": 0.7,
+          "class_weight": "balanced"
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_margin_missing",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 4,
+          "min_samples_leaf": 15,
+          "max_features": 0.7,
+          "class_weight": null
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_margin_missing",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "max_features": 0.7,
+          "class_weight": null
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_margin_missing",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 8,
+          "min_samples_leaf": 20,
+          "max_features": 0.7,
+          "class_weight": null
+        }
+      },
+      {
+        "kind": "rf",
+        "block": "turnover_margin_missing",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "max_features": 0.7,
+          "class_weight": "balanced"
+        }
+      },
+      {
+        "kind": "extra",
+        "block": "turnover_inventory_missing",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 4,
+          "min_samples_leaf": 15,
+          "max_features": 0.7,
+          "class_weight": null
+        }
+      },
+      {
+        "kind": "extra",
+        "block": "turnover_inventory_missing",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "max_features": 0.7,
+          "class_weight": null
+        }
+      },
+      {
+        "kind": "extra",
+        "block": "turnover_inventory_missing",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 8,
+          "min_samples_leaf": 20,
+          "max_features": 0.7,
+          "class_weight": null
+        }
+      },
+      {
+        "kind": "extra",
+        "block": "turnover_inventory_missing",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "max_features": 0.7,
+          "class_weight": "balanced"
+        }
+      },
+      {
+        "kind": "extra",
+        "block": "turnover_receivables_cash",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 4,
+          "min_samples_leaf": 15,
+          "max_features": 0.7,
+          "class_weight": null
+        }
+      },
+      {
+        "kind": "extra",
+        "block": "turnover_receivables_cash",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "max_features": 0.7,
+          "class_weight": null
+        }
+      },
+      {
+        "kind": "extra",
+        "block": "turnover_receivables_cash",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 8,
+          "min_samples_leaf": 20,
+          "max_features": 0.7,
+          "class_weight": null
+        }
+      },
+      {
+        "kind": "extra",
+        "block": "turnover_receivables_cash",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "max_features": 0.7,
+          "class_weight": "balanced"
+        }
+      },
+      {
+        "kind": "extra",
+        "block": "turnover_margin_missing",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 4,
+          "min_samples_leaf": 15,
+          "max_features": 0.7,
+          "class_weight": null
+        }
+      },
+      {
+        "kind": "extra",
+        "block": "turnover_margin_missing",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "max_features": 0.7,
+          "class_weight": null
+        }
+      },
+      {
+        "kind": "extra",
+        "block": "turnover_margin_missing",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 8,
+          "min_samples_leaf": 20,
+          "max_features": 0.7,
+          "class_weight": null
+        }
+      },
+      {
+        "kind": "extra",
+        "block": "turnover_margin_missing",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "max_features": 0.7,
+          "class_weight": "balanced"
+        }
+      },
+      {
+        "kind": "boost",
+        "block": "turnover_inventory_missing",
+        "params": {
+          "max_iter": 250,
+          "max_depth": 2,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 30,
+          "learning_rate": 0.03,
+          "l2_regularization": 1.0,
+          "early_stopping": false
+        }
+      },
+      {
+        "kind": "boost",
+        "block": "turnover_inventory_missing",
+        "params": {
+          "max_iter": 250,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 30,
+          "learning_rate": 0.03,
+          "l2_regularization": 10.0,
+          "early_stopping": false
+        }
+      },
+      {
+        "kind": "boost",
+        "block": "turnover_receivables_cash",
+        "params": {
+          "max_iter": 250,
+          "max_depth": 2,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 30,
+          "learning_rate": 0.03,
+          "l2_regularization": 1.0,
+          "early_stopping": false
+        }
+      },
+      {
+        "kind": "boost",
+        "block": "turnover_receivables_cash",
+        "params": {
+          "max_iter": 250,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 30,
+          "learning_rate": 0.03,
+          "l2_regularization": 10.0,
+          "early_stopping": false
+        }
+      },
+      {
+        "kind": "boost",
+        "block": "turnover_margin_missing",
+        "params": {
+          "max_iter": 250,
+          "max_depth": 2,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 30,
+          "learning_rate": 0.03,
+          "l2_regularization": 1.0,
+          "early_stopping": false
+        }
+      },
+      {
+        "kind": "boost",
+        "block": "turnover_margin_missing",
+        "params": {
+          "max_iter": 250,
+          "max_depth": 3,
+          "max_leaf_nodes": 7,
+          "min_samples_leaf": 30,
+          "learning_rate": 0.03,
+          "l2_regularization": 10.0,
+          "early_stopping": false
+        }
+      }
+    ]
+  },
+  "training_sha256": "75a6c92670ec336dc8509e81e670daebeebbe6d7d06c2ce9920a3843fd611441",
+  "selection": "Five shared StratifiedGroupKFold folds, shuffle seed 42; highest mean fold AP, ties fewer fields then trial ID",
+  "boundaries": "Only train.csv; no validation or blind access; no dashboard feedback enters either batch; B predeclared before A submission",
+  "scope": "Separate competition candidates; does not replace the handout frozen pair",
+  "rationale": {
+    "turnover": "Activity per assets",
+    "receivables/assets": "Credit exposure",
+    "cash/assets": "Liquidity",
+    "inventory/assets": "Stock intensity",
+    "margin": "Profitability pressure; product mix is an alternative",
+    "missing_count": "Data coverage, not fraud proof"
+  },
+  "formula_rules": "Finite numerator and strictly positive finite denominator; otherwise missing. Accruals and ROA retained as supplied, never divided again.",
+  "versions": {
+    "python": "3.14.4",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1"
+  }
+}

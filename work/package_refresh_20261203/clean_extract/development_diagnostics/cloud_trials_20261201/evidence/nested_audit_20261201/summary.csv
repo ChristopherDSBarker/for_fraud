@@ -1,0 +1,4 @@
+arm,mean_outer_AP,outer_AP_sd,pooled_AP,pooled_P25,score_type
+nested_rank_ensemble,0.360116046710309,0.0809965338024818,0.33006688050374944,0.4,fitting-reference percentile average; not calibrated probability
+nested_winner,0.3361286522849892,0.10989077011849316,0.31585385799885507,0.48,classifier probability
+reference_forest,0.36540865385550614,0.0863779654285259,0.3240793574723327,0.56,classifier probability

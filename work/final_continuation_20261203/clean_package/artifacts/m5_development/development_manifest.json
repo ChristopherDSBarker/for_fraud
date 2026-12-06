@@ -1,0 +1,81 @@
+{
+  "state": "DEVELOPMENT_ONLY_NOT_FROZEN",
+  "created_utc": "2026-11-18T03:18:39.297754+00:00",
+  "features": [
+    "accounts_receivable",
+    "asset_growth",
+    "roa",
+    "accruals"
+  ],
+  "mode": "Retrospective as-supplied feature snapshot; not a t-1 forecast or verified real-time system",
+  "primary_metric": "average_precision",
+  "folds": "5-fold StratifiedGroupKFold, shuffle=True, seed=42; grouped by CIK",
+  "preprocessing": "Named selection -> training quantile clipping (.01,.99) -> median imputation plus missing indicators -> training StandardScaler",
+  "models": {
+    "model1": {
+      "best_params": {
+        "model__C": 0.01,
+        "model__class_weight": null
+      },
+      "threshold": 0.19,
+      "threshold_rule": "Maximize training OOF F1 on 0.05..0.95 grid; exact ties higher threshold",
+      "threshold_limitation": "Hyperparameters were selected on the same training CV; OOF threshold evidence is development-only, not an unbiased performance estimate",
+      "model_sha256": "5e499e5bc7dcbe37dce2809a5684dbfc108af58aa1187b183741efd1dfe370f1"
+    },
+    "model2": {
+      "best_params": {
+        "model__min_samples_leaf": 10,
+        "model__max_features": "sqrt",
+        "model__max_depth": 6,
+        "model__class_weight": null
+      },
+      "threshold": 0.16999999999999998,
+      "threshold_rule": "Maximize training OOF F1 on 0.05..0.95 grid; exact ties higher threshold",
+      "threshold_limitation": "Hyperparameters were selected on the same training CV; OOF threshold evidence is development-only, not an unbiased performance estimate",
+      "model_sha256": "821cb799e335603e46c088f9a44d030b733a7266bebda8a0c6f75b494306e9aa"
+    }
+  },
+  "source_hashes": {
+    "train.csv": "75a6c92670ec336dc8509e81e670daebeebbe6d7d06c2ce9920a3843fd611441",
+    "validation.csv": "22be9aa3f61bb12642bb77d043e6d305141cc14588afdc62429d76c2d3b470b1",
+    "sec_filing_reference.csv": "9e532d57695b27aff5485c479b43cfd15280719bd0d5c6dd3ac5c3402ba97722"
+  },
+  "validation_metrics": [
+    {
+      "n": 277,
+      "base_rate": 0.2743682310469314,
+      "average_precision": 0.3839808926690179,
+      "auroc": 0.5810421576328882,
+      "precision": 0.2743682310469314,
+      "recall": 1.0,
+      "f1": 0.43059490084985835,
+      "tn": 0,
+      "fp": 201,
+      "fn": 0,
+      "tp": 76,
+      "threshold": 0.19,
+      "top_decile_lift": 1.431860902255639,
+      "model": "model1",
+      "cv_average_precision": 0.33277296289588804
+    },
+    {
+      "n": 277,
+      "base_rate": 0.2743682310469314,
+      "average_precision": 0.45545929518297207,
+      "auroc": 0.6399581042157633,
+      "precision": 0.27058823529411763,
+      "recall": 0.9078947368421053,
+      "f1": 0.4169184290030212,
+      "tn": 15,
+      "fp": 186,
+      "fn": 7,
+      "tp": 69,
+      "threshold": 0.16999999999999998,
+      "top_decile_lift": 2.212875939849624,
+      "model": "model2",
+      "cv_average_precision": 0.34028427248758064
+    }
+  ],
+  "no_blind_data_read": true,
+  "freeze_gate": "release_approvals.json evidence required"
+}

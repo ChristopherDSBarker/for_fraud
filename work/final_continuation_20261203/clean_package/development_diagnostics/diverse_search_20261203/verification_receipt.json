@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "metric_arms_recomputed": 18,
+  "nested_outer_folds_verified": 10,
+  "inner_and_full_fold_records_verified": 35,
+  "population_rows": 1586,
+  "positive_rows": 400,
+  "company_count": 1028,
+  "selected_final_recipe": "rank_trees",
+  "nested_selector_ap": 0.3289954979595284,
+  "matched_P5_10_ap": 0.4088538076839816,
+  "ap_gain": -0.07985830972445318,
+  "paired_interval": {
+    "draws": 3000,
+    "lower_025": -0.11727476541937229,
+    "upper_975": -0.041302459340873454,
+    "scope": "Paired whole-company bootstrap conditional on fixed nested OOF scores; historical adaptation and refitting uncertainty excluded"
+  },
+  "conditional_gate": false,
+  "packages": [
+    {
+      "recipe": "rank_trees",
+      "sha256": "534ab5f343116fef7477135ecd40ac9dcffd7a6b5cbd6d7f069da7b40c62f03c",
+      "interface_rows": 1586,
+      "batch_independent": true
+    },
+    {
+      "recipe": "rank_three",
+      "sha256": "890d0ceb87598ea90c0f2a7a38310977097e024d4834dfec001400212b5a91cd",
+      "interface_rows": 1586,
+      "batch_independent": true
+    },
+    {
+      "recipe": "P5_10",
+      "sha256": "7561576ac6cfb441c89521fe8aa5631f9299cd2f4fb7a1403c64d2d9881af456",
+      "interface_rows": 1586,
+      "batch_independent": true
+    }
+  ],
+  "protected_files_unchanged": 65,
+  "models_fitted": false,
+  "blind_inputs_or_labels_read": false,
+  "leaderboard_submissions": 0,
+  "scope": "Saved grouped development evidence only; no public/private performance guarantee or untouched historical test claim"
+}

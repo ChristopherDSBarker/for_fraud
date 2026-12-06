@@ -1,0 +1,40 @@
+column,decision,reason
+observation_id,Cross out,Identifier
+CIK,Cross out,Identifier
+ticker,Cross out,Identifier
+company_name,Cross out,Identifier
+fiscal_year,Circle / discuss,Time context; not clustered
+industry,Circle / discuss,Categorical industry code; not clustered
+industry_description,Circle / discuss,Text context; not clustered
+revenue,Preliminary candidate,Numeric financial input; inspect quality
+accounts_receivable,Preliminary candidate,Numeric financial input; inspect quality
+inventory,Preliminary candidate,Numeric financial input; inspect quality
+total_assets,Preliminary candidate,Numeric financial input; inspect quality
+current_assets,Preliminary candidate,Numeric financial input; inspect quality
+current_liabilities,Preliminary candidate,Numeric financial input; inspect quality
+total_liabilities,Preliminary candidate,Numeric financial input; inspect quality
+equity,Preliminary candidate,Numeric financial input; inspect quality
+net_income,Preliminary candidate,Numeric financial input; inspect quality
+operating_cash_flow,Preliminary candidate,Numeric financial input; inspect quality
+gross_profit,Preliminary candidate,Numeric financial input; inspect quality
+cost_of_revenue,Preliminary candidate,Numeric financial input; inspect quality
+cash,Preliminary candidate,Numeric financial input; inspect quality
+long_term_debt,Preliminary candidate,Numeric financial input; inspect quality
+total_debt,Preliminary candidate,Numeric financial input; inspect quality
+revenue_growth,Preliminary candidate,Numeric financial input; inspect quality
+asset_growth,Preliminary candidate,Numeric financial input; inspect quality
+receivables_growth,Preliminary candidate,Numeric financial input; inspect quality
+inventory_growth,Preliminary candidate,Numeric financial input; inspect quality
+receivables_to_revenue,Preliminary candidate,Numeric financial input; inspect quality
+inventory_to_sales,Preliminary candidate,Numeric financial input; inspect quality
+cfo_to_net_income,Preliminary candidate,Numeric financial input; inspect quality
+gross_margin,Preliminary candidate,Numeric financial input; inspect quality
+roa,Preliminary candidate,Numeric financial input; inspect quality
+leverage,Preliminary candidate,Numeric financial input; inspect quality
+current_ratio,Preliminary candidate,Numeric financial input; inspect quality
+gross_margin_change,Preliminary candidate,Numeric financial input; inspect quality
+roa_change,Preliminary candidate,Numeric financial input; inspect quality
+leverage_change,Preliminary candidate,Numeric financial input; inspect quality
+current_ratio_change,Preliminary candidate,Numeric financial input; inspect quality
+accruals,Preliminary candidate,Numeric financial input; inspect quality
+AAER_related,Cross out,Outcome label

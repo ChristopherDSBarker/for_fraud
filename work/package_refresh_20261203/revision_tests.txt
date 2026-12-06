@@ -1,0 +1,26 @@
+test_capacity_output_cannot_modify_source_folders (test_business_models.BusinessModelTests) ... ok
+test_formulas_and_invalid_denominator (test_business_models.BusinessModelTests) ... ok
+test_group_folds_cover_rows_once (test_business_models.BusinessModelTests) ... ok
+test_label_permutation_and_metadata_do_not_change_features (test_business_models.BusinessModelTests) ... ok
+test_missing_source_field_rejected (test_business_models.BusinessModelTests) ... ok
+test_release_output_cannot_modify_data_folder (test_business_models.BusinessModelTests) ... ok
+test_serialization_has_stable_module_and_column_selection (test_business_models.BusinessModelTests) ... ok
+test_transform_does_not_refit_clipping (test_business_models.BusinessModelTests) ... ok
+test_altered_decision_rejected_even_with_updated_csv_hash (test_complete_reveal.RevealTests) ... ok
+test_changed_locked_file_rejected (test_complete_reveal.RevealTests) ... ok
+test_changed_prediction_rejected (test_complete_reveal.RevealTests) ... ok
+test_duplicate_id_rejected (test_complete_reveal.RevealTests) ... ok
+test_explicit_y_mapping_preserves_source (test_complete_reveal.RevealTests) ... ok
+test_frozen_evaluator_end_to_end_with_synthetic_ids (test_complete_reveal.RevealTests) ... ok
+test_missing_column_not_guessed (test_complete_reveal.RevealTests) ... ok
+test_no_context_does_not_claim_missing_receivables (test_complete_reveal.RevealTests) ... ok
+test_partial_or_extra_ids_rejected (test_complete_reveal.RevealTests) ... ok
+test_unknown_label_not_zero_filled (test_complete_reveal.RevealTests) ... ok
+test_changed_normalized_labels_rejected (test_finish_results.ReportingTests) ... ok
+test_end_to_end_comparison_and_matrix_orientation (test_finish_results.ReportingTests) ... ok
+test_tampered_metrics_rejected_before_output (test_finish_results.ReportingTests) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.314s
+
+OK

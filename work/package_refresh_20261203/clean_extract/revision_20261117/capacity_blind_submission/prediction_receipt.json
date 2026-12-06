@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-11-18T06:47:42.746974+00:00",
+  "rows": 339,
+  "input_filename": "blind_test_features.csv",
+  "input_sha256": "094c06eb4426b9d809bc2f02b5a30755f99c463f1e5ee3e8762ed2703f5561cb",
+  "predictions_sha256": "417cf288a9088236a0ce14933035f57996e66bc1413956fe9d7416b45c2fc3f1",
+  "snapshot_lock_sha256": "b40d96eee43da1858c9635f45d207c207334b176a5e16d9e1fbb02c12db5bbdf",
+  "threshold_changed": false,
+  "models_refitted": false,
+  "labels_read": false,
+  "company_id_available": false,
+  "company_overlap_check": "not available: faculty withheld CIK",
+  "status": "LOCAL_PREDICTIONS_PRESERVED; NOT externally submitted; performance unknown without genuine reveal labels"
+}

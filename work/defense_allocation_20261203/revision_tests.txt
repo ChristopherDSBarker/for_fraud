@@ -1,0 +1,35 @@
+.............s....EEE
+======================================================================
+ERROR: test_changed_normalized_labels_rejected (test_finish_results.ReportingTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/songsidiya/Documents/CS330/collab_research_ais_x_ai_ml/revision_20261117/test_finish_results.py", line 11, in setUp
+    project=Path(os.environ['CS330_PROJECT_DIR']);self.temp=tempfile.TemporaryDirectory();self.addCleanup(self.temp.cleanup);self.root=Path(self.temp.name)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/os.py", line 679, in __getitem__
+    raise KeyError(key) from None
+KeyError: 'CS330_PROJECT_DIR'
+
+======================================================================
+ERROR: test_end_to_end_comparison_and_matrix_orientation (test_finish_results.ReportingTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/songsidiya/Documents/CS330/collab_research_ais_x_ai_ml/revision_20261117/test_finish_results.py", line 11, in setUp
+    project=Path(os.environ['CS330_PROJECT_DIR']);self.temp=tempfile.TemporaryDirectory();self.addCleanup(self.temp.cleanup);self.root=Path(self.temp.name)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/os.py", line 679, in __getitem__
+    raise KeyError(key) from None
+KeyError: 'CS330_PROJECT_DIR'
+
+======================================================================
+ERROR: test_tampered_metrics_rejected_before_output (test_finish_results.ReportingTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/songsidiya/Documents/CS330/collab_research_ais_x_ai_ml/revision_20261117/test_finish_results.py", line 11, in setUp
+    project=Path(os.environ['CS330_PROJECT_DIR']);self.temp=tempfile.TemporaryDirectory();self.addCleanup(self.temp.cleanup);self.root=Path(self.temp.name)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/os.py", line 679, in __getitem__
+    raise KeyError(key) from None
+KeyError: 'CS330_PROJECT_DIR'
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.119s
+
+FAILED (errors=3, skipped=1)

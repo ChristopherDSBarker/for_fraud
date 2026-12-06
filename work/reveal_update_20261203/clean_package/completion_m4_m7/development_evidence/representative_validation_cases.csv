@@ -1,0 +1,7 @@
+observation_id,CIK,fiscal_year,AAER_related,accounts_receivable,asset_growth,roa,accruals,model,score,prediction,case_type,evidence_scope,accounting_cause
+OBS000581,906107,2011,0,,0.0293563584321838,0.0544147293450511,0.0058002958698338,model1,0.2647672350453652,1,FP,development validation; NOT blind results,Pending actual source/case review; not inferred from classification
+OBS000023,1039065,2015,1,178519000.0,-0.0434608557429998,,,model1,0.24371277305172853,1,TP,development validation; NOT blind results,Pending actual source/case review; not inferred from classification
+OBS000266,1513856,2011,1,,-0.281875,-2.2197162604583487,0.0,model2,0.14879684572088767,0,FN,development validation; NOT blind results,Pending actual source/case review; not inferred from classification
+OBS000581,906107,2011,0,,0.0293563584321838,0.0544147293450511,0.0058002958698338,model2,0.17147922168190124,1,FP,development validation; NOT blind results,Pending actual source/case review; not inferred from classification
+OBS000632,1711754,2017,0,,,-0.0451563990926207,-0.0037826656246758,model2,0.1542554159425496,0,TN,development validation; NOT blind results,Pending actual source/case review; not inferred from classification
+OBS000023,1039065,2015,1,178519000.0,-0.0434608557429998,,,model2,0.1836779049773641,1,TP,development validation; NOT blind results,Pending actual source/case review; not inferred from classification

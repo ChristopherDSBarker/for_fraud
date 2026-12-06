@@ -1,0 +1,18 @@
+{
+  "role": "Portable adapter of unchanged original frozen logistic model",
+  "source_model_sha256": "5e499e5bc7dcbe37dce2809a5684dbfc108af58aa1187b183741efd1dfe370f1",
+  "source_lock_sha256": "4ee8943cbbd69afa14614d24c01d4023107349f11bfc174a68bc2426c10b12c1",
+  "zip_sha256": "ee81cf6b394eb460637497756f4c318f72d40ffd28a265f6cb194db33363b657",
+  "validation_rows": 277,
+  "validation_max_abs_score_difference": 1.1102230246251565e-16,
+  "missing_extreme_probe_max_abs_difference": 2.7755575615628914e-17,
+  "model_fitting_performed": false,
+  "blind_inputs_or_outcomes_opened": false,
+  "external_upload_performed": false,
+  "project_cutoff_unchanged": 0.19,
+  "competition_cutoff_note": "Service secondary metrics use 0.5, distinct from the frozen project cutoff",
+  "file_sha256": {
+    "predict.py": "f646ce43dee7ca253cf943365118faafde7df285bfa2c395ea9ad15a6b77a6e2",
+    "model.json": "a8fcb9ce7a97792171d1e39e0c9f5a4c4c603886b30b36340f41cc10c14a3622"
+  }
+}

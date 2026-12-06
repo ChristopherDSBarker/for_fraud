@@ -1,0 +1,3 @@
+comparison,draws,lower,upper,scope
+nested_selection minus fixed_A22,1000,-0.04972481435423019,0.023104144289310853,conditional on fixed OOF scores; historical adaptation and retraining variation excluded
+nested_selection minus fixed_B29,1000,-0.02659164394707329,0.0029118434947180394,conditional on fixed OOF scores; historical adaptation and retraining variation excluded

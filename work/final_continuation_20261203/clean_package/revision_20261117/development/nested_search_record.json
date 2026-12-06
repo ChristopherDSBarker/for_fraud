@@ -1,0 +1,117 @@
+[
+  {
+    "model": "logistic",
+    "outer_fold": 1,
+    "fit_n": 1056,
+    "hold_n": 253,
+    "best_params": {
+      "model__C": 0.01,
+      "model__class_weight": null
+    },
+    "inner_cv_ap": 0.30425332135332145
+  },
+  {
+    "model": "logistic",
+    "outer_fold": 2,
+    "fit_n": 1040,
+    "hold_n": 269,
+    "best_params": {
+      "model__C": 1.0,
+      "model__class_weight": "balanced"
+    },
+    "inner_cv_ap": 0.3221108349552553
+  },
+  {
+    "model": "logistic",
+    "outer_fold": 3,
+    "fit_n": 1040,
+    "hold_n": 269,
+    "best_params": {
+      "model__C": 0.01,
+      "model__class_weight": null
+    },
+    "inner_cv_ap": 0.32308262452805664
+  },
+  {
+    "model": "logistic",
+    "outer_fold": 4,
+    "fit_n": 1045,
+    "hold_n": 264,
+    "best_params": {
+      "model__C": 0.01,
+      "model__class_weight": null
+    },
+    "inner_cv_ap": 0.27671492998230957
+  },
+  {
+    "model": "logistic",
+    "outer_fold": 5,
+    "fit_n": 1055,
+    "hold_n": 254,
+    "best_params": {
+      "model__C": 0.01,
+      "model__class_weight": null
+    },
+    "inner_cv_ap": 0.2668053581385353
+  },
+  {
+    "model": "forest",
+    "outer_fold": 1,
+    "fit_n": 1056,
+    "hold_n": 253,
+    "best_params": {
+      "model__class_weight": "balanced_subsample",
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 5
+    },
+    "inner_cv_ap": 0.3849062177401488
+  },
+  {
+    "model": "forest",
+    "outer_fold": 2,
+    "fit_n": 1040,
+    "hold_n": 269,
+    "best_params": {
+      "model__class_weight": "balanced_subsample",
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 15
+    },
+    "inner_cv_ap": 0.41744062417200584
+  },
+  {
+    "model": "forest",
+    "outer_fold": 3,
+    "fit_n": 1040,
+    "hold_n": 269,
+    "best_params": {
+      "model__class_weight": null,
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 15
+    },
+    "inner_cv_ap": 0.37209001194045627
+  },
+  {
+    "model": "forest",
+    "outer_fold": 4,
+    "fit_n": 1045,
+    "hold_n": 264,
+    "best_params": {
+      "model__class_weight": null,
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 5
+    },
+    "inner_cv_ap": 0.2871365150683961
+  },
+  {
+    "model": "forest",
+    "outer_fold": 5,
+    "fit_n": 1055,
+    "hold_n": 254,
+    "best_params": {
+      "model__class_weight": null,
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 5
+    },
+    "inner_cv_ap": 0.34808856004685745
+  }
+]

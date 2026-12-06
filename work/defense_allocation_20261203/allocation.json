@@ -1,0 +1,39 @@
+{
+  "plan": [
+    {
+      "student": "Student 1",
+      "main_slides": "1, 2, 8, 17, 21, 23",
+      "minutes": 6,
+      "error": "FN OBS000451",
+      "qa": "Model design, metrics and public reveal"
+    },
+    {
+      "student": "Student 2",
+      "main_slides": "5, 15",
+      "minutes": 2,
+      "error": "FP OBS000581",
+      "qa": "Feature rationale and accounting alternatives"
+    },
+    {
+      "student": "Student 3",
+      "main_slides": "10, 16",
+      "minutes": 2,
+      "error": "FP OBS002259",
+      "qa": "Ratio experiment and data limitations"
+    },
+    {
+      "student": "Student 4",
+      "main_slides": "14, 22",
+      "minutes": 2,
+      "error": "FN OBS000266",
+      "qa": "Error costs and collaboration evidence"
+    }
+  ],
+  "names": {
+    "Student 1": "Christopher Barker",
+    "Student 2": "Lydia Brannan",
+    "Student 3": "Sam Tracy",
+    "Student 4": "Paige Oziah"
+  },
+  "notes": "This prepared allocation gives every student substantive material and one actual validation error. Student 1 covers model results, the public reveal and conclusion, with six minutes. Students 2, 3 and 4 each have two minutes for accounting features, the ratio experiment or collaboration and their error cases. The total is twelve minutes, followed by three minutes of shared questions. Assigned speaking is not completed rehearsal or defense. The FP and FN cases remain unchanged and use the original forest cutoff 0.17. Names and assignments are a presentation plan, not authorship evidence."
+}

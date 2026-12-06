@@ -1,0 +1,37 @@
+{
+  "created_utc": "2026-12-01T08:37:11.810016+00:00",
+  "training_sha256": "75a6c92670ec336dc8509e81e670daebeebbe6d7d06c2ce9920a3843fd611441",
+  "original_script_sha256": "ba7951aad70f45cd1ebfb076c8833a11fefada5124ec8bba8191a5bd4a503535",
+  "experiment_script_sha256": "467de05d6eece55df403039242c2aea1060cee410a8e43e21724df3eb6be0790",
+  "holdout": {
+    "fit_rows": 1053,
+    "score_rows": 256,
+    "fit_companies": 678,
+    "score_companies": 170,
+    "fit_positives": 266,
+    "score_positives": 58,
+    "company_overlap": 0
+  },
+  "features": [
+    "total_assets",
+    "revenue",
+    "net_income",
+    "operating_cash_flow",
+    "cash",
+    "current_ratio"
+  ],
+  "F1_best_params": {
+    "svm__C": 10,
+    "svm__gamma": "scale"
+  },
+  "AP_best_params": {
+    "svm__C": 10,
+    "svm__gamma": 0.01
+  },
+  "F1_best_CV": 0.3939492015861108,
+  "AP_best_CV": 0.29298436721773746,
+  "no_blind_data_read": true,
+  "frozen_project_models_changed": false,
+  "holdout_history": "Previously used development holdout; not new independent confirmation",
+  "calibration": "sigmoid on three company-disjoint fitting folds"
+}

@@ -1,0 +1,68 @@
+{
+  "selection": "Two fixed exploratory candidates, chosen before new public feedback; retain three slots. No claim of a passed research promotion gate.",
+  "models_refitted": false,
+  "candidates": [
+    {
+      "package": "Team5_CompanyBag1586_Submission.zip",
+      "sha256": "b8be6d478d5a5128b52d58db2315241fceb79abdd6be685873dbeb31d2b0cee2",
+      "bytes": 565587,
+      "recipe": "prob_bag",
+      "original_model_sha256": "61db5c230c784e1cb69363705e54b963f33c7c0f3ae5a8ea8f602f28c1b09dd5",
+      "verification": "Original archive model and inference source bytes verified. Same fitted estimators passed VM native CLI, missingness, and batch checks; output header and default recipe adapted for website. New ZIP integrity and source syntax checked locally. No cross-version local pickle execution claimed.",
+      "public_status": "Completed",
+      "public_evaluation": {
+        "id": "ab6c3e259c5426e680fa455bcda27108",
+        "ap": 0.3285,
+        "auroc": 0.6269,
+        "f1": 0.1386,
+        "precision": 0.28,
+        "recall": 0.0921,
+        "balanced_accuracy": 0.5062,
+        "log_loss": 0.5579,
+        "brier": 0.1891,
+        "seconds": 4.5,
+        "rows": 302,
+        "input_rows": 606,
+        "exit_code": 0,
+        "url": "https://cs330.renzhitech.com/team/submissions/ab6c3e259c5426e680fa455bcda27108",
+        "timestamp": "December 4, 2026, 11:29 AM PST",
+        "metric_display_precision": "Rounded website values; no hidden row labels released"
+      }
+    },
+    {
+      "package": "Team5_Ratio26_Submission.zip",
+      "sha256": "81d73ba5c951ac31d7a3852b56824f62a890595b7705dce59e7bec673b6e5f49",
+      "bytes": 312960,
+      "recipe": "hgb_combined_3",
+      "original_model_sha256": "3d0ba5a6ff06c671925558837081dc8d253f06c29e9c874c07b718c7eaecc3b9",
+      "verification": "Original archive model and inference source bytes verified. Same fitted estimators passed VM native CLI, missingness, and batch checks; output header and default recipe adapted for website. New ZIP integrity and source syntax checked locally. No cross-version local pickle execution claimed.",
+      "public_status": "Completed",
+      "public_evaluation": {
+        "id": "bbc3f66b4830a6940115cb4b9e7cad10",
+        "ap": 0.3211,
+        "auroc": 0.6089,
+        "f1": 0.1443,
+        "precision": 0.3333,
+        "recall": 0.0921,
+        "balanced_accuracy": 0.5151,
+        "log_loss": 0.5735,
+        "brier": 0.1933,
+        "seconds": 3.7,
+        "rows": 302,
+        "input_rows": 606,
+        "exit_code": 0,
+        "url": "https://cs330.renzhitech.com/team/submissions/bbc3f66b4830a6940115cb4b9e7cad10",
+        "timestamp": "December 4, 2026, 11:29 AM PST",
+        "metric_display_precision": "Rounded website values; no hidden row labels released"
+      }
+    }
+  ],
+  "best_public_ap": 0.3515,
+  "current_rank": 2,
+  "teams": 12,
+  "used_last_24_hours": 2,
+  "remaining": 3,
+  "vm_state": "Stopped, visibly verified in Cloud console after both packaging checks",
+  "protected_files_unchanged": 65,
+  "next_action": "No further submissions on development AP alone. User requests rank 1 and no lower public scores; hidden-public performance cannot be known before evaluation."
+}

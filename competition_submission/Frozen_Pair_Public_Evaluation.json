@@ -1,0 +1,99 @@
+{
+  "status": "COMPLETED_PUBLIC_SUBSET",
+  "source": "https://cs330.renzhitech.com/submit",
+  "adapters": [
+    {
+      "model": "forest",
+      "package": "Original_Forest_Submission.zip",
+      "sha256": "651e2a2cdf7efde2d473f888e33ff00e4c477fcfa0fefc5850c747c133015c51",
+      "parity_max_abs_difference": 0.0,
+      "public_evaluation_status": "COMPLETED",
+      "public_metrics": {
+        "average_precision": "0.3025",
+        "auroc": "0.5959",
+        "precision": "0.0000",
+        "recall": "0.0000",
+        "f1": "0.0000",
+        "balanced_accuracy": "0.4867",
+        "log_loss": "0.5646",
+        "brier": "0.1900"
+      },
+      "derived_confusion_counts": {
+        "tp": 0,
+        "fp": 6,
+        "fn": 76,
+        "tn": 220
+      },
+      "project_model_id": "model2",
+      "local_member_sha256": {
+        "predict.py": "39e54ba9483a372f887f32a711ba779487dd208269eabe97695d22dddd7da719",
+        "model.json": "2c31d8e3727adcb38eef7e01231c257d8c4e76f3115e59df43e661fc6ef34b96"
+      },
+      "server_artifact_sha256_prefix": "ce65d8f4b6b2",
+      "receipt_url": "https://cs330.renzhitech.com/team/submissions/fae37bc805f71e11d161e3f505d66917",
+      "submitted_pst": "2026-12-04 13:29",
+      "finished_pst": "2026-12-04 13:29:44",
+      "exit_code": 0,
+      "server_member_sha256_prefixes": {
+        "predict.py": "39e54ba9483a372f",
+        "model.json": "2c31d8e3727adcb3"
+      }
+    },
+    {
+      "model": "logistic",
+      "package": "Original_Logistic_Submission.zip",
+      "sha256": "ee81cf6b394eb460637497756f4c318f72d40ffd28a265f6cb194db33363b657",
+      "parity_max_abs_difference": 1.1102230246251565e-16,
+      "public_evaluation_status": "COMPLETED",
+      "public_metrics": {
+        "average_precision": "0.3063",
+        "auroc": "0.5641",
+        "precision": "0.3333",
+        "recall": "0.0132",
+        "f1": "0.0253",
+        "balanced_accuracy": "0.5022",
+        "log_loss": "0.5692",
+        "brier": "0.1905"
+      },
+      "derived_confusion_counts": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 75,
+        "tn": 224
+      },
+      "project_model_id": "model1",
+      "local_member_sha256": {
+        "predict.py": "f646ce43dee7ca253cf943365118faafde7df285bfa2c395ea9ad15a6b77a6e2",
+        "model.json": "a8fcb9ce7a97792171d1e39e0c9f5a4c4c603886b30b36340f41cc10c14a3622"
+      },
+      "server_artifact_sha256_prefix": "8238bd4cb5f7",
+      "receipt_url": "https://cs330.renzhitech.com/team/submissions/2ac6470d6d105314e3b564fe4ee0b16c",
+      "submitted_pst": "2026-12-04 13:29",
+      "finished_pst": "2026-12-04 13:29:55",
+      "exit_code": 0,
+      "server_member_sha256_prefixes": {
+        "predict.py": "f646ce43dee7ca25",
+        "model.json": "a8fcb9ce7a977921"
+      }
+    }
+  ],
+  "project_cutoffs": {
+    "logistic": 0.19,
+    "forest": 0.17
+  },
+  "service_secondary_metric_cutoff": 0.5,
+  "derivation_policy": "Enumerate integer counts from all available displayed classification metrics with rounding intervals. Report all surviving solutions; do not assume uniqueness from precision/recall or training prevalence.",
+  "scope": "Aggregate public subset only. Classification uses service cutoff 0.5. Row identities and outcomes for the 339 preserved project predictions are unavailable.",
+  "previous_capacity_observation": {
+    "observed_date_pst": "2026-12-03",
+    "used_last_24h": 5,
+    "remaining": 0,
+    "next_slot_pst": "2026-12-04 10:18",
+    "upload_control_disabled": true
+  },
+  "observed_date_pst": "2026-12-04",
+  "public_rows": 302,
+  "processed_rows_per_model": 606,
+  "public_positive_count": 76,
+  "public_positive_count_source": "Unique positive denominator consistent with both original models’ displayed precision, recall, F1 and balanced accuracy; agrees with the previously derived P5_10 denominator."
+}

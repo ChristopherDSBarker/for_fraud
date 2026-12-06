@@ -1,0 +1,11 @@
+{
+  "requirements_source": "CS_Accounting_Project_Handoutv2.pdf",
+  "instructor_extra_designation_provided": false,
+  "primary_blind_input": "Account_CS_data/blind_test_features.csv",
+  "primary_status": "Original and pre-reveal capacity-revision predictions separately preserved; local only",
+  "future_input": "Account_CS_data/future_blind_test_features.csv",
+  "future_status": "Held separately; not read or used for selection in this revision",
+  "rationale": "The handout requires a common blind test; the dataset supplies a named primary blind file and a separate future file. No additional instructor designation is inferred.",
+  "genuine_labels_available": false,
+  "course_submission_performed": false
+}

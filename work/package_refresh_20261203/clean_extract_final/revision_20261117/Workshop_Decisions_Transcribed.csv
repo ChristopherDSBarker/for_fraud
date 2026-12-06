@@ -1,0 +1,8 @@
+feature,number,decision,recorded_reason,source
+accounts_receivable,10,Keep,blank,unnamed-2.webp
+asset_growth,25,Keep,blank,unnamed-2.webp
+roa,32,Keep,Agreed candidate on first sheet,unnamed.webp and unnamed-2.webp
+accruals,39,Keep,Agreed candidate on first sheet,unnamed.webp and unnamed-2.webp
+total_assets,12,Drop,overall company size,unnamed-2.webp
+gross_margin,31,Drop,blank,unnamed-2.webp
+inventory,11,Drop,blank,unnamed-2.webp

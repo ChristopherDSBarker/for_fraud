@@ -1,0 +1,6 @@
+split,reason,n,positives,prevalence
+train,eligible for relative-date sensitivity experiment only,363,131,0.3608815426997245
+train,no exact prior-year row in supplied split,945,192,0.20317460317460317
+train,source reference later than target reference,1,1,1.0
+validation,eligible for relative-date sensitivity experiment only,68,32,0.47058823529411764
+validation,no exact prior-year row in supplied split,209,44,0.21052631578947367

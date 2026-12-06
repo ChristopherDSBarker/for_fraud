@@ -1,0 +1,479 @@
+{
+  "planned_configurations": 30,
+  "specifications": [
+    {
+      "trial": "C01",
+      "kind": "boost",
+      "block": "revenue",
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 150,
+        "max_depth": 3,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 40,
+        "l2_regularization": 1.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C02",
+      "kind": "boost",
+      "block": "revenue",
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 400,
+        "max_depth": 2,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 40,
+        "l2_regularization": 3.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C03",
+      "kind": "boost",
+      "block": "revenue",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 350,
+        "max_depth": 2,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 40,
+        "l2_regularization": 3.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C04",
+      "kind": "boost",
+      "block": "revenue",
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 200,
+        "max_depth": 2,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 40,
+        "l2_regularization": 3.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C05",
+      "kind": "boost",
+      "block": "revenue",
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 500,
+        "max_depth": 3,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 40,
+        "l2_regularization": 3.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C06",
+      "kind": "boost",
+      "block": "revenue",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 350,
+        "max_depth": 3,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 40,
+        "l2_regularization": 3.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C07",
+      "kind": "boost",
+      "block": "revenue",
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 200,
+        "max_depth": 3,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 40,
+        "l2_regularization": 3.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C08",
+      "kind": "boost",
+      "block": "revenue",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 300,
+        "max_depth": 2,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 60,
+        "l2_regularization": 10.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C09",
+      "kind": "boost",
+      "block": "revenue",
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 200,
+        "max_depth": 2,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 60,
+        "l2_regularization": 10.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C10",
+      "kind": "boost",
+      "block": "revenue",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 300,
+        "max_depth": 3,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 60,
+        "l2_regularization": 10.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C11",
+      "kind": "boost",
+      "block": "revenue",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 300,
+        "max_depth": 3,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 40,
+        "l2_regularization": 3.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C12",
+      "kind": "boost",
+      "block": "revenue",
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 200,
+        "max_depth": 3,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 40,
+        "l2_regularization": 10.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C13",
+      "kind": "boost",
+      "block": "revenue",
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 500,
+        "max_depth": 2,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 20,
+        "l2_regularization": 10.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C14",
+      "kind": "boost",
+      "block": "revenue",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 300,
+        "max_depth": 2,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30,
+        "l2_regularization": 10.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C15",
+      "kind": "boost",
+      "block": "revenue",
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 200,
+        "max_depth": 3,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 20,
+        "l2_regularization": 10.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C16",
+      "kind": "boost",
+      "block": "turnover_margin_missing",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 250,
+        "max_depth": 2,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 30,
+        "l2_regularization": 1.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C17",
+      "kind": "boost",
+      "block": "turnover_margin_missing",
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 400,
+        "max_depth": 2,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 40,
+        "l2_regularization": 3.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C18",
+      "kind": "boost",
+      "block": "turnover_margin_missing",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 350,
+        "max_depth": 2,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 40,
+        "l2_regularization": 3.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C19",
+      "kind": "boost",
+      "block": "turnover_margin_missing",
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 200,
+        "max_depth": 2,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 40,
+        "l2_regularization": 3.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C20",
+      "kind": "boost",
+      "block": "turnover_margin_missing",
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 500,
+        "max_depth": 3,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 40,
+        "l2_regularization": 3.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C21",
+      "kind": "boost",
+      "block": "turnover_margin_missing",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 350,
+        "max_depth": 3,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 40,
+        "l2_regularization": 3.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C22",
+      "kind": "boost",
+      "block": "turnover_margin_missing",
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 200,
+        "max_depth": 3,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 40,
+        "l2_regularization": 3.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C23",
+      "kind": "boost",
+      "block": "turnover_margin_missing",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 300,
+        "max_depth": 2,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 60,
+        "l2_regularization": 10.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C24",
+      "kind": "boost",
+      "block": "turnover_margin_missing",
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 200,
+        "max_depth": 2,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 60,
+        "l2_regularization": 10.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C25",
+      "kind": "boost",
+      "block": "turnover_margin_missing",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 300,
+        "max_depth": 3,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 60,
+        "l2_regularization": 10.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C26",
+      "kind": "boost",
+      "block": "turnover_margin_missing",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 300,
+        "max_depth": 3,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 40,
+        "l2_regularization": 3.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C27",
+      "kind": "boost",
+      "block": "turnover_margin_missing",
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 200,
+        "max_depth": 3,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 40,
+        "l2_regularization": 10.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C28",
+      "kind": "boost",
+      "block": "turnover_margin_missing",
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 500,
+        "max_depth": 2,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 20,
+        "l2_regularization": 10.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C29",
+      "kind": "boost",
+      "block": "turnover_margin_missing",
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 300,
+        "max_depth": 2,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30,
+        "l2_regularization": 10.0,
+        "early_stopping": false
+      }
+    },
+    {
+      "trial": "C30",
+      "kind": "boost",
+      "block": "turnover_margin_missing",
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 200,
+        "max_depth": 3,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 20,
+        "l2_regularization": 10.0,
+        "early_stopping": false
+      }
+    }
+  ],
+  "training_sha256": "75a6c92670ec336dc8509e81e670daebeebbe6d7d06c2ce9920a3843fd611441",
+  "training_rows": 1309,
+  "selection": "Highest mean of 5 company-separated fold APs, ties fewer fields then trial ID",
+  "development_seed": 42,
+  "nested_outer_seed": 20261201,
+  "nested_outer_folds": 5,
+  "nested_inner_folds": 3,
+  "nested_inner_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "primary_metric": "average_precision_score",
+  "operating_cutoff": 0.5,
+  "reference_trials": {
+    "A22": "C01",
+    "B29": "C16"
+  },
+  "candidate_seed": 42,
+  "fields": {
+    "revenue": [
+      "accounts_receivable",
+      "asset_growth",
+      "roa",
+      "accruals",
+      "revenue"
+    ],
+    "turnover_margin_missing": [
+      "accounts_receivable",
+      "asset_growth",
+      "roa",
+      "accruals",
+      "turnover_new",
+      "margin_new",
+      "missing_count_new"
+    ]
+  },
+  "restriction": "No validation or blind reads; no public score used by code. Further training-only work after public exposure is disclosed; not a pristine independent study.",
+  "public_score_guarantee": false,
+  "frozen_project_models_changed": false,
+  "versions": {
+    "python": "3.12.16",
+    "sklearn": "1.7.2",
+    "numpy": "2.3.4",
+    "pandas": "2.3.3"
+  },
+  "source_hashes": {
+    "tune_C.py": "56d6ee34d89605f5ad09dd6fe96023222b6462bba51584a1d1982525a5b13721",
+    "run_trials.py": "08415456a523ada5e77dc91612402dbc8109e810d1ba6f09f66eeeaad586f813",
+    "predict.py": "dc72aecc1dfc594efd890bbaf4a4900d45d3980f26c1fb56c90acb67424217e1",
+    "preprocessing.py": "6f202f10133cb3a579749216ec3d82a98357cfeaa9f8e195af6f9bbed3afb422"
+  }
+}

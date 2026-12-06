@@ -1,0 +1,104 @@
+Source: /home/christopher_barker/cs330-project/train.csv | Rows: 1309 | Companies: 848
+Missing feature values:
+ total_assets             4
+revenue                117
+net_income              44
+operating_cash_flow     19
+cash                   113
+current_ratio          231
+Holdout split: {'fit_rows': 1053, 'score_rows': 256, 'fit_companies': 678, 'score_companies': 170, 'fit_positives': 266, 'score_positives': 58, 'company_overlap': 0}
+CV fold checks: [{'fit_rows': 702, 'score_rows': 351, 'fit_companies': 451, 'score_companies': 227, 'fit_positives': 178, 'score_positives': 88, 'company_overlap': 0}, {'fit_rows': 702, 'score_rows': 351, 'fit_companies': 453, 'score_companies': 225, 'fit_positives': 177, 'score_positives': 89, 'company_overlap': 0}, {'fit_rows': 702, 'score_rows': 351, 'fit_companies': 452, 'score_companies': 226, 'fit_positives': 177, 'score_positives': 89, 'company_overlap': 0}]
+Fitting 3 folds for each of 9 candidates, totalling 27 fits
+Timing experiment: [{'n_jobs': 1, 'seconds': 0.660796715999993, 'cv_f1': 0.2901561817260807}, {'n_jobs': 4, 'seconds': 0.3675141159999953, 'cv_f1': 0.2901561817260807}]
+{
+  "source": "train.csv",
+  "python": "3.14.4",
+  "platform": "Linux-7.0.0-1017-gcp-x86_64-with-glibc2.43",
+  "scikit_learn": "1.9.1",
+  "features": [
+    "total_assets",
+    "revenue",
+    "net_income",
+    "operating_cash_flow",
+    "cash",
+    "current_ratio"
+  ],
+  "target": "AAER_related",
+  "group": "CIK",
+  "seed": 42,
+  "holdout_split": {
+    "fit_rows": 1053,
+    "score_rows": 256,
+    "fit_companies": 678,
+    "score_companies": 170,
+    "fit_positives": 266,
+    "score_positives": 58,
+    "company_overlap": 0
+  },
+  "cv_fold_checks": [
+    {
+      "fit_rows": 702,
+      "score_rows": 351,
+      "fit_companies": 451,
+      "score_companies": 227,
+      "fit_positives": 178,
+      "score_positives": 88,
+      "company_overlap": 0
+    },
+    {
+      "fit_rows": 702,
+      "score_rows": 351,
+      "fit_companies": 453,
+      "score_companies": 225,
+      "fit_positives": 177,
+      "score_positives": 89,
+      "company_overlap": 0
+    },
+    {
+      "fit_rows": 702,
+      "score_rows": 351,
+      "fit_companies": 452,
+      "score_companies": 226,
+      "fit_positives": 177,
+      "score_positives": 89,
+      "company_overlap": 0
+    }
+  ],
+  "baseline_holdout": {
+    "precision": 0.23711340206185566,
+    "recall": 0.7931034482758621,
+    "f1": 0.36507936507936506,
+    "tn": 50,
+    "fp": 148,
+    "fn": 12,
+    "tp": 46
+  },
+  "tuned_holdout": {
+    "precision": 0.2328042328042328,
+    "recall": 0.7586206896551724,
+    "f1": 0.3562753036437247,
+    "tn": 53,
+    "fp": 145,
+    "fn": 14,
+    "tp": 44
+  },
+  "best_params": {
+    "svm__C": 10,
+    "svm__gamma": "scale"
+  },
+  "best_mean_cv_f1": 0.3939492015861108,
+  "full_search_seconds": 3.245972851999994,
+  "timing_experiment": [
+    {
+      "n_jobs": 1,
+      "seconds": 0.660796715999993,
+      "cv_f1": 0.2901561817260807
+    },
+    {
+      "n_jobs": 4,
+      "seconds": 0.3675141159999953,
+      "cv_f1": 0.2901561817260807
+    }
+  ]
+}
+Saved lab results in /home/christopher_barker/cs330-project/ap_comparison_nde_cb_1/lab_f1_run

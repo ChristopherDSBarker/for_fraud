@@ -1,0 +1,64 @@
+{
+  "source": "competition_submission/top5_20261203/Submission_Results.json",
+  "source_sha256": "a17c194a4edbe096f53a5e0bb34fae812109015a6625dff63657b3417d5573bf",
+  "candidate": "P5_10",
+  "public_rows": 302,
+  "input_rows": 606,
+  "reported_metrics": {
+    "average_precision": 0.3515,
+    "auroc": 0.6425,
+    "f1": 0.1373,
+    "precision": 0.2692,
+    "recall": 0.0921,
+    "balanced_accuracy": 0.504,
+    "log_loss": 0.5592,
+    "brier": 0.1899
+  },
+  "threshold": 0.5,
+  "precision_recall_solutions": [
+    [
+      7,
+      19,
+      69,
+      207
+    ],
+    [
+      14,
+      38,
+      138,
+      112
+    ],
+    [
+      21,
+      57,
+      207,
+      17
+    ]
+  ],
+  "all_metric_solutions": [
+    [
+      7,
+      19,
+      69,
+      207
+    ]
+  ],
+  "derivation_assumptions": "Same 302 unweighted binary observations, conventional precision/recall/F1/balanced accuracy, nearest rounding to four decimals. Training prevalence is not a constraint.",
+  "row_labels_released": false,
+  "frozen_pair_evaluated": false,
+  "leaderboard_snapshot": {
+    "observed_pst": "2026-12-03 17:26",
+    "rank": 2,
+    "teams": 12,
+    "team5_ap": 0.3515,
+    "leader_ap": 0.3633,
+    "source": "https://cs330.renzhitech.com/leaderboard"
+  },
+  "status": "AGGREGATE_REVEAL_VERIFIED; ROW_LEVEL_AND_FROZEN_PAIR_SCOPE_UNVERIFIED",
+  "supporting_course_sources": {
+    "reference/CSCI330_Day23_Compact.pdf": "d3014ca553bb1b2d64f51da4fa23fa3b74deefba3723ff902ba626a759e53f75",
+    "reference/CS330_Final_presentation_guide.pdf": "3312d5d4b2af771082c9a345ded993caf744f3637b023d6f39c517957486c78f",
+    "reference/CS_Accounting_Project_Handoutv2.pdf": "25dafa5ceec186529587a89a36ca2c59ec51671cc8d85d860cebcb089ddfd1bd",
+    "reference/CS330_Day23_Student_version_NN_Optimization_v10_Student.ipynb": "35213c9b82db42b14fdbbd2913b99dc87ad55ce38b81bc7617c5cfda6ce68a3f"
+  }
+}

@@ -1,0 +1,7 @@
+# Optional reader-kernel and figure dependencies; frozen model requirements stay unchanged.
+-r ../requirements-continuation.txt
+matplotlib==3.9.4
+nbclient==0.10.2
+ipykernel==6.31.0
+# Needed only to reproduce the existing Word report export.
+python-docx==1.2.0

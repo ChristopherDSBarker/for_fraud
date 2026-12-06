@@ -1,0 +1,37 @@
+{
+  "status": "NOT_UPLOADED_USER_REQUESTED_VERIFICATION_FIRST",
+  "observed_date_pst": "2026-12-03",
+  "source": "https://cs330.renzhitech.com/submit",
+  "used_last_24h": 5,
+  "remaining": 0,
+  "next_slot_pst": "2026-12-04 10:18",
+  "upload_control_disabled": true,
+  "adapters": [
+    {
+      "model": "forest",
+      "package": "Original_Forest_Submission.zip",
+      "sha256": "651e2a2cdf7efde2d473f888e33ff00e4c477fcfa0fefc5850c747c133015c51",
+      "parity_max_abs_difference": 0.0,
+      "public_evaluation_status": "NOT_YET_EVALUATED",
+      "public_metrics": null,
+      "derived_confusion_counts": null
+    },
+    {
+      "model": "logistic",
+      "package": "Original_Logistic_Submission.zip",
+      "sha256": "ee81cf6b394eb460637497756f4c318f72d40ffd28a265f6cb194db33363b657",
+      "parity_max_abs_difference": 1.1102230246251565e-16,
+      "public_evaluation_status": "NOT_YET_EVALUATED",
+      "public_metrics": null,
+      "derived_confusion_counts": null
+    }
+  ],
+  "project_cutoffs": {
+    "logistic": 0.19,
+    "forest": 0.17
+  },
+  "service_secondary_metric_cutoff": 0.5,
+  "derivation_policy": "Enumerate integer counts from all available displayed classification metrics with rounding intervals. Report all surviving solutions; do not assume uniqueness from precision/recall or training prevalence.",
+  "scope": "No public metrics for the frozen pair yet. A server result evaluates one model on the public subset at service threshold, not the original project binary decisions or row-level cases.",
+  "current_instruction": "No uploads; verify all local work first"
+}

@@ -1,0 +1,69 @@
+{
+  "learning_curve_endpoint_gains": {
+    "model1": 0.01912730878101243,
+    "model2": 0.007732218523002765
+  },
+  "shuffle_null": [
+    {
+      "model": "model1",
+      "null_method": "company_block_shuffle",
+      "observed_training_oof_ap": 0.2852311945219142,
+      "null_min": 0.205810528382505,
+      "null_max": 0.3172300541620111,
+      "null_q025": 0.2082123883260447,
+      "null_q975": 0.3086670803350185,
+      "exceedances": 2,
+      "repeats": 20,
+      "plus_one_tail_fraction": 0.14285714285714285
+    },
+    {
+      "model": "model1",
+      "null_method": "row_shuffle",
+      "observed_training_oof_ap": 0.2852311945219142,
+      "null_min": 0.2099596620011762,
+      "null_max": 0.2627873759725012,
+      "null_q025": 0.2123315428281821,
+      "null_q975": 0.2623038446846074,
+      "exceedances": 0,
+      "repeats": 20,
+      "plus_one_tail_fraction": 0.047619047619047616
+    },
+    {
+      "model": "model2",
+      "null_method": "company_block_shuffle",
+      "observed_training_oof_ap": 0.3099258822359425,
+      "null_min": 0.2173354300795785,
+      "null_max": 0.3091517207357964,
+      "null_q025": 0.2175729263924724,
+      "null_q975": 0.3027298917787522,
+      "exceedances": 0,
+      "repeats": 20,
+      "plus_one_tail_fraction": 0.047619047619047616
+    },
+    {
+      "model": "model2",
+      "null_method": "row_shuffle",
+      "observed_training_oof_ap": 0.3099258822359425,
+      "null_min": 0.2313885841508187,
+      "null_max": 0.2742762586869748,
+      "null_q025": 0.2315993669353646,
+      "null_q975": 0.2692618752289719,
+      "exceedances": 0,
+      "repeats": 20,
+      "plus_one_tail_fraction": 0.047619047619047616
+    }
+  ],
+  "corrections": [
+    "Small uneven gains on five reused held-out folds do not establish data saturation or a reliable asymptote.",
+    "Twenty null draws do not prove absence of leakage. Logistic company-shuffle exceedances are 2/20, not zero.",
+    "All available development labels end in 2018; no labeled 2019 evaluation can be run.",
+    "The public 302-row year composition is not released. Whole-input counts do not determine it.",
+    "No 0.50 ceiling, 0.38\u20130.42 public expectation or label-noise rate is established.",
+    "Pairwise/query ranking objectives do not automatically optimize global AP across different query groups."
+  ],
+  "vm_credit_displayed_usd": 48.35,
+  "vm_session_allowance_usd": 1.0,
+  "vm_maximum_duration": "1 hour with Stop termination action, observed while stopped",
+  "job_seconds": 1500,
+  "leaderboard_submissions": 0
+}

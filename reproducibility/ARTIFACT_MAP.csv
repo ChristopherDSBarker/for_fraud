@@ -1,0 +1,8 @@
+milestone,canonical_notebook,handout_pages,authority,role,rubric_evidence
+1,write_up/Milestone_1.ipynb,2;5;6;8,reference/CS_Accounting_Project_Handoutv2.pdf,Self-contained milestone analysis; frozen artifacts are supporting evidence,reproducibility/Handout_72_Criterion_Evidence.csv
+2,write_up/Milestone_2_Outcome_Label_Design.ipynb,2;4;6,reference/CS_Accounting_Project_Handoutv2.pdf,Self-contained milestone analysis; frozen artifacts are supporting evidence,reproducibility/Handout_72_Criterion_Evidence.csv
+3,write_up/Milestone_3_Feature_Design_Profiling.ipynb,2;4;6,reference/CS_Accounting_Project_Handoutv2.pdf,Self-contained milestone analysis; frozen artifacts are supporting evidence,reproducibility/Handout_72_Criterion_Evidence.csv
+4,write_up/Milestone_4_Data_Time_Audit.ipynb,2;6;7,reference/CS_Accounting_Project_Handoutv2.pdf,Self-contained milestone analysis; frozen artifacts are supporting evidence,reproducibility/Handout_72_Criterion_Evidence.csv
+5,write_up/Milestone_5_Model_Development.ipynb,2;5;6;7;8;9,reference/CS_Accounting_Project_Handoutv2.pdf,Self-contained milestone analysis; frozen artifacts are supporting evidence,reproducibility/Handout_72_Criterion_Evidence.csv
+6,write_up/Milestone_6_Blind_Test_and_Reveal.ipynb,2;5;7;10,reference/CS_Accounting_Project_Handoutv2.pdf,Self-contained milestone analysis; frozen artifacts are supporting evidence,reproducibility/Handout_72_Criterion_Evidence.csv
+7,write_up/Milestone_7_Integrated_Defense.ipynb,2;3;7;9,reference/CS_Accounting_Project_Handoutv2.pdf,Self-contained milestone analysis; frozen artifacts are supporting evidence,reproducibility/Handout_72_Criterion_Evidence.csv

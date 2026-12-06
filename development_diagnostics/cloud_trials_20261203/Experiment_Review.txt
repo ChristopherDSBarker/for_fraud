@@ -1,0 +1,43 @@
+Separate ranking-challenger experiment — December 3, 2026
+
+150 fixed configurations completed on the existing Google Cloud VM in five passes of 30. Each used five company-grouped folds across five seeds: 3,750 challenger fold fits. Two fixed baselines added 50 reference fits. Only the supplied train.csv was read. No validation/blind data or hidden labels were used. No project model, cutoff or pre-reveal prediction changed.
+
+Matched evaluation: mean of five per-repeat pooled 1,309-row OOF APs. This differs from pooling all repeated predictions into a single AP (the earlier 0.3151 forest number). New matched references are B29 AP 0.3551689268 / AUROC 0.5931249608, and the frozen-spec forest refitted only for this isolated comparison AP 0.3194444939 / AUROC 0.5540740741. The preserved frozen artifact itself was never refitted or overwritten.
+
+Pass                           Best trial   AP          AUROC       Gate
+1 Native NaN, four fields       P1_05        0.3417734   0.5852651   Failed
+2 Native NaN plus flags         P2_16        0.3335825   0.5809961   Failed
+3 Fold-fitted industry ranks    P3_25        0.3322830   0.6062534   Failed
+4 One accounting addition      P4_11        0.3390213   0.5854722   Failed
+5 Broader rank combinations    P5_10        0.3622008   0.6277881   Failed
+
+P5_10 uses the four original fields plus revenue, leverage and gross_margin_change, training-fitted global empirical quantile ranks and missing indicators. HGB settings: learning rate .03, 400 iterations, 3 leaf nodes, maximum depth 2, minimum 25 rows per leaf, L2 .3, no class weighting, early stopping disabled, seed 42.
+
+Its AP gain over B29 is +0.0070318822. The 6,000-draw paired company bootstrap produced a multiple-comparison-adjusted one-sided lower bound of -0.0583198504. The 97.5th percentile is +0.0440074967; these two endpoints use different tail probabilities and must not be called an ordinary 95% confidence interval. The lower bound against the frozen-spec forest is also negative (-0.0115582164). No pass met the declared requirement for positive adjusted lower bounds against both references and no decrease in mean AUROC. Consequently there were zero submissions and no adopted/refitted final challenger. Existing competition submissions remain in place.
+
+This is a finite, retrospective development experiment. The bootstrap is conditional on fixed OOF predictions and excludes refitting uncertainty, historical adaptation and unknown future distribution changes. It does not establish that no better model exists, and does not prove hidden-public improvement. All 150 specifications were fixed before this search; no public feedback entered their selection. The source ZIP sent to the VM matches its local SHA-256.
+
+Verification
+Four synthetic tests passed: native-missing portable parity and metadata isolation, fold-fitted peer references and batch invariance, weighted AP with ties, and fixed 150-trial budget. Official-training dry runs locally and on the VM had native-versus-portable maximum absolute difference 0.0. A separate VM computation reloaded every trial's OOF array, recomputed AP and AUROC, checked agreement within 1e-12 and verified 25 fold records per trial. It passed for all 150 trials. No candidate passed the gate, so no final full-training challenger or submission ZIP was produced. The portable adapter therefore has dry-run parity evidence, not a newly submitted model's full-training parity receipt.
+
+The compact VM audit contains all 150 trial metrics and five pass receipts. It was transferred as three terminal text segments and saved through TextEdit. Its decoded SHA-256 matches the VM's printed SHA-256 exactly. All 65 protected file fingerprints match the starting baseline.
+
+Evidence
+- vm_metric_audit.json: verified compact result and pass receipts
+- all_150_trial_metrics.csv: every trial's recomputed AP/AUROC
+- execution_start.json and execution_result.json: operational status and provenance
+- protected_baseline.json: starting protected-file fingerprints
+- Challenger_Source.zip: exact uploaded five-module source bundle
+- test_challengers.py and local_checks.json: local check scope
+- run_challengers.py and predict.py: isolated experiment and portable native-NaN adapter
+- verify_vm_results.py and verification_receipt.json: full-archive verifier now executed locally, recomputing all 150 trial AP/AUROC values and both baselines within 1e-12
+
+Full raw OOF arrays, fold tables and logs are now local in vm_evidence/cs330-challengers-20261203 and also remain preserved on the VM disk. Native Safari resolved the initial in-app download limitation. The 7,059,458-byte archive is saved in Downloads and copied beside this review. Its SHA-256 matches the VM: 65ac04e3d74ecaa05cc17200f609183b0e9b102d4838bb8fea0d68129fdcf4f6. The local full-archive verifier recomputed all 150 trial metrics and both baselines successfully within 1e-12. all_oof_scores.csv.gz provides 994,840 readable rows (150 challengers plus two baselines, five repeats, 1,309 observations), preserving the original float values. download_receipt.json records the exact locations and transfer evidence.
+
+How to ask AI next
+1. Ask: Compare candidate score rankings using the same company-separated folds and fold-fitted transforms. Answer: Completed in the fixed 150-trial protocol. Common mistake: letting held-out rows define industry/global ranks.
+2. Ask: Compare the selected candidate with the incumbent and account for the search. Answer: P5_10 has a small point-estimate gain but failed the adjusted gate. Common mistake: treating best-of-150 AP as independent confirmation.
+3. Ask: Upload only a qualifying, portable candidate, preserve old submissions, and stop the VM. Answer: No candidate qualified, so no quota was consumed. The shutdown outcome is recorded in execution_result.json. Common mistake: forcing five uploads merely because five slots are available.
+
+Final operational status
+Google Cloud explicitly showed the instance Stopped with SSH disabled. Final dashboard refresh timed out; no new current rank is claimed. There were zero uploads from this experiment. The last successfully observed public best was 0.3474, rank 1. The compute VM is off; preserved disk resources remain.

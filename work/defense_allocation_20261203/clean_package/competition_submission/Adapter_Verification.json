@@ -1,0 +1,35 @@
+{
+  "role": "Competition interface adapter for the unchanged original frozen forest",
+  "source_model_sha256": "821cb799e335603e46c088f9a44d030b733a7266bebda8a0c6f75b494306e9aa",
+  "source_lock_sha256": "4ee8943cbbd69afa14614d24c01d4023107349f11bfc174a68bc2426c10b12c1",
+  "validation_rows": 277,
+  "validation_max_abs_score_difference": 0.0,
+  "synthetic_missingness_probes_passed": true,
+  "model_fitting_performed": false,
+  "blind_features_or_outcomes_opened": false,
+  "external_upload_performed": false,
+  "server_runtime_verified": false,
+  "runtime_note": "Portable CSV/JSON/NumPy inference avoids sklearn pickle-version dependencies; exact live server execution remains unverified.",
+  "public_instructions_checked": "2026-11-24; https://cs330.renzhitech.com/instructions",
+  "scoring": "Probability ranking for AP; no project cutoff is applied or changed.",
+  "file_sha256": {
+    "predict.py": "39e54ba9483a372f887f32a711ba779487dd208269eabe97695d22dddd7da719",
+    "model.json": "2c31d8e3727adcb38eef7e01231c257d8c4e76f3115e59df43e661fc6ef34b96"
+  },
+  "zip_sha256": "651e2a2cdf7efde2d473f888e33ff00e4c477fcfa0fefc5850c747c133015c51",
+  "local_cli_checks": [
+    {
+      "interpreter": "/usr/bin/python3",
+      "rows": 277,
+      "probability_parity_passed": true,
+      "seconds": 0.412
+    },
+    {
+      "interpreter": "/opt/homebrew/Caskroom/miniconda/base/envs/gdl/bin/python",
+      "rows": 277,
+      "probability_parity_passed": true,
+      "seconds": 0.332
+    }
+  ],
+  "duplicate_ids_rejected": true
+}

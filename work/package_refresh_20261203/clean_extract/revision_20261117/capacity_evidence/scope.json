@@ -1,0 +1,8 @@
+{
+  "status": "DEVELOPMENT_SCENARIOS_ONLY",
+  "review_budget": 0.1,
+  "blind_data_read": false,
+  "frozen_artifacts_changed": false,
+  "policy_approved_by_team": false,
+  "note": "Budget is an explicit scenario. No new blind predictions or labels used."
+}

@@ -1,0 +1,51 @@
+{
+  "state": "COMPLETE_VM_STOPPED",
+  "completed_trials": 150,
+  "passes": 5,
+  "search_fold_fits": 3750,
+  "baseline_fold_fits": 50,
+  "leaderboard_submissions": 0,
+  "eligible_passes": 0,
+  "best_challenger": {
+    "trial": "P5_10",
+    "ap": 0.3622008090187375,
+    "auroc": 0.627788118067306,
+    "seconds": 15.590373043
+  },
+  "comparisons": {
+    "B29": {
+      "baseline_ap": 0.3551689267806645,
+      "baseline_auroc": 0.5931249608322366,
+      "ap_gain": 0.007031882238073051,
+      "adjusted_lower": -0.058319850405476395,
+      "upper_975": 0.04400749672648753,
+      "gate": false
+    },
+    "frozen_forest": {
+      "baseline_ap": 0.3194444938825896,
+      "baseline_auroc": 0.554074074074074,
+      "ap_gain": 0.042756315136147915,
+      "adjusted_lower": -0.011558216350458637,
+      "upper_975": 0.07588332036113858,
+      "gate": false
+    }
+  },
+  "protected_files_unchanged": 65,
+  "hidden_data_opened": false,
+  "frozen_models_changed": false,
+  "frozen_predictions_changed": false,
+  "local_tests_passed": 4,
+  "local_and_VM_native_portable_dry_run_max_error": 0.0,
+  "VM_saved_metric_recomputation_trials": 150,
+  "VM_saved_metric_tolerance": 1e-12,
+  "local_receipt_sha256": "d7d3fd03fb2f4dff4c76836387ce8250e438cc0495506b7c4d3556354e5d8813",
+  "VM_archive_sha256": "65ac04e3d74ecaa05cc17200f609183b0e9b102d4838bb8fea0d68129fdcf4f6",
+  "raw_archive_local_copy_verified": true,
+  "raw_archive_remote_path": "/home/christopher_barker/CS330_Challenger_Results_20261203.tar.gz",
+  "raw_archive_browser_transfer": "Native Safari download succeeded; local SHA-256 matches VM archive; all 150 trial metrics recomputed locally.",
+  "shutdown_note": "Google Cloud console Stop completed; the instance page explicitly showed Stopped and SSH disabled.",
+  "vm_last_observed_state": "Stopped",
+  "final_dashboard_refresh": "Unavailable: site timed out. No uploads were attempted. Initial observed best public AP 0.3474 and rank 1 are retained as last-observed values, not a newly verified rank.",
+  "raw_archive_local_path": "/Users/songsidiya/Documents/CS330/collab_research_ais_x_ai_ml/development_diagnostics/cloud_trials_20261203/CS330_Challenger_Results_20261203.tar.gz",
+  "local_raw_trial_metric_recomputation": 150
+}

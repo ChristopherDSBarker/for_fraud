@@ -1,0 +1,61 @@
+{
+  "status": "DEVELOPMENT_ONLY_NOT_FROZEN",
+  "source_hashes": {
+    "train.csv": "75a6c92670ec336dc8509e81e670daebeebbe6d7d06c2ce9920a3843fd611441",
+    "validation.csv": "22be9aa3f61bb12642bb77d043e6d305141cc14588afdc62429d76c2d3b470b1",
+    "sec_filing_reference.csv": "9e532d57695b27aff5485c479b43cfd15280719bd0d5c6dd3ac5c3402ba97722"
+  },
+  "workflow_sha256": "03fe135cf1702e2c2a7c2ddc40285661051c9ad30fb5cae6b42b2596003e09b8",
+  "extension_sha256": "9f922a92f6bf8a9936f9105cccf840cff48bded4eb4d61e225afdf733f89f173",
+  "python": "3.9.6",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "sklearn": "1.6.1",
+    "joblib": "1.5.3"
+  },
+  "blind_data_read": false,
+  "prior_models_preserved": true,
+  "checks": [
+    {
+      "check": "model1 reproduces saved validation metrics",
+      "result": "PASS"
+    },
+    {
+      "check": "model2 reproduces saved validation metrics",
+      "result": "PASS"
+    }
+  ],
+  "lag_models": {
+    "model1": {
+      "parameters": {
+        "model__C": 0.1,
+        "model__class_weight": "balanced"
+      },
+      "threshold": 0.21999999999999997,
+      "cv_ap": 0.48525066373900044,
+      "pipeline_sha256": "2c734cfffeca7c7788401e27dfa283f523a10d5cfe3e51ae52aa58a535e6dd5c"
+    },
+    "model2": {
+      "parameters": {
+        "model__class_weight": null,
+        "model__max_depth": 3,
+        "model__min_samples_leaf": 5
+      },
+      "threshold": 0.19999999999999996,
+      "cv_ap": 0.5227335044450498,
+      "pipeline_sha256": "1a4450ef4e359233ee887b17be3f6439be770b3520042cdd90c44d213ac4c597"
+    }
+  },
+  "lag_train_n": 363,
+  "lag_validation_n": 68,
+  "lag_limitations": [
+    "Relative reference dates are not verified feature availability dates.",
+    "History restriction changes sample prevalence and population; do not compare aggregate scores as a controlled timing effect.",
+    "Three grouped folds are shared by the two lag models; years overlap.",
+    "OOF threshold uses parameters tuned on the same training data; this is development evidence.",
+    "No final timing choice, model freeze, blind prediction or reveal is asserted."
+  ],
+  "distributed_extension_sha256": "9844d25a39aaacc22de9febfc2921ca33e7f7f0070c6dee5a852a2512c92c60e",
+  "distribution_note": "Distributed script adds read-only output-path protection; calculation code unchanged from executed extension."
+}

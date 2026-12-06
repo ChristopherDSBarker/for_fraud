@@ -1,0 +1,253 @@
+{
+  "created_utc": "2026-12-01T12:00:59.618662+00:00",
+  "scope": "All research source and raw results from the two cloud batches and prior SVM work; virtual environments, duplicate ZIPs and supplied training data excluded",
+  "training_sha256": "75a6c92670ec336dc8509e81e670daebeebbe6d7d06c2ce9920a3843fd611441",
+  "files": [
+    {
+      "path": "ap_comparison_nde_cb_1/AP_selected_sigmoid.joblib",
+      "bytes": 170922,
+      "sha256": "421bda1bdb5e9119f9e078d8fd8191a6e1ed1b98c27fd730cc185ee745cdbf63",
+      "modified_utc": "2026-12-01T08:37:11.801337+00:00"
+    },
+    {
+      "path": "ap_comparison_nde_cb_1/F1_selected_sigmoid.joblib",
+      "bytes": 164778,
+      "sha256": "b7dd52af36debcaa12c10d8d3117a56856d942b2df920c0f07b355cccedda8ff",
+      "modified_utc": "2026-12-01T08:37:11.615315+00:00"
+    },
+    {
+      "path": "ap_comparison_nde_cb_1/ap_cv_results.csv",
+      "bytes": 2292,
+      "sha256": "02def17d90ceb75a17901c670681dc5e966c995f28c3c3d67316604fefb2bc83",
+      "modified_utc": "2026-12-01T08:37:11.809969+00:00"
+    },
+    {
+      "path": "ap_comparison_nde_cb_1/baseline_sigmoid.joblib",
+      "bytes": 169978,
+      "sha256": "317435c6c9868451a06290e3b23d7975b5d00df577a14da5c114a0d06401605b",
+      "modified_utc": "2026-12-01T08:37:11.412291+00:00"
+    },
+    {
+      "path": "ap_comparison_nde_cb_1/comparison_metrics.csv",
+      "bytes": 752,
+      "sha256": "f3bd7d69b8343ce197ad20b6af5596cee2b3ab81cbeccb6fcdfd072e06152e88",
+      "modified_utc": "2026-12-01T08:37:11.803338+00:00"
+    },
+    {
+      "path": "ap_comparison_nde_cb_1/comparison_run.py",
+      "bytes": 4194,
+      "sha256": "467de05d6eece55df403039242c2aea1060cee410a8e43e21724df3eb6be0790",
+      "modified_utc": "2026-12-01T08:37:11.812466+00:00"
+    },
+    {
+      "path": "ap_comparison_nde_cb_1/experiment_proof.json",
+      "bytes": 1114,
+      "sha256": "2814377acb23d3daad97d722ffc27c9d3e12b52b297df664b5a0eaa565807f6d",
+      "modified_utc": "2026-12-01T08:37:11.812375+00:00"
+    },
+    {
+      "path": "ap_comparison_nde_cb_1/holdout_scores.csv",
+      "bytes": 33153,
+      "sha256": "0fb8873220757a86fed616f117c58241f4a89246c44a5a0c3b97d7ccefdbc6a3",
+      "modified_utc": "2026-12-01T08:37:11.807338+00:00"
+    },
+    {
+      "path": "ap_comparison_nde_cb_1/lab_f1_run/lab3_report.md",
+      "bytes": 1854,
+      "sha256": "19d3fd16d90e4c426b4a0466f33bcb8ced778e95370719fdc99e8b9e6e8fff5b",
+      "modified_utc": "2026-12-01T08:37:10.453597+00:00"
+    },
+    {
+      "path": "ap_comparison_nde_cb_1/lab_f1_run/svm_cv_results.csv",
+      "bytes": 2239,
+      "sha256": "015e742e71a5c044122e13aa193d1d7591af7cc4d795c40378814f57e2aacc39",
+      "modified_utc": "2026-12-01T08:37:10.448176+00:00"
+    },
+    {
+      "path": "ap_comparison_nde_cb_1/lab_f1_run/svm_pipeline.joblib",
+      "bytes": 68605,
+      "sha256": "7928ee086bc3bfd79c6af35fa2340760dad42b94700e52fb2ee50f73950920c9",
+      "modified_utc": "2026-12-01T08:37:10.451177+00:00"
+    },
+    {
+      "path": "ap_comparison_nde_cb_1/lab_f1_run/svm_summary.json",
+      "bytes": 1926,
+      "sha256": "151a6ddb18d8bda00cd4a2b2e7c56de198066605ae593938220829e1246166f1",
+      "modified_utc": "2026-12-01T08:37:10.453358+00:00"
+    },
+    {
+      "path": "ap_comparison_nde_cb_1/lab_f1_run/svm_timing.csv",
+      "bytes": 100,
+      "sha256": "ddd674224da10ca2294d0a9e1d5447a1e6976c0f0c4f32efcaf427d9df98c03f",
+      "modified_utc": "2026-12-01T08:37:10.451123+00:00"
+    },
+    {
+      "path": "ap_comparison_nde_cb_1/training_log.txt",
+      "bytes": 3159,
+      "sha256": "9aad16e5fd1440469b935ebcd4bbb86153d5ad0f73272f121883288bd6c0639d",
+      "modified_utc": "2026-12-01T08:37:11.812466+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/batch_A_run.log",
+      "bytes": 2245,
+      "sha256": "94962dae1f8e68ababb699f1636aa4c3d352e77f10aca67f76d394b9809bc2fa",
+      "modified_utc": "2026-12-01T11:42:52.190722+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/batch_B_run.log",
+      "bytes": 2705,
+      "sha256": "b7511eb44ae321f71900f5472501e0f2e98352c578875ca01cb666475e976b44",
+      "modified_utc": "2026-12-01T12:00:58.894130+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/dry_run.log",
+      "bytes": 548,
+      "sha256": "946db87944322f488ac9a6cbc1ace901a85bf7ca3e03bad9d299a5f5f836b37c",
+      "modified_utc": "2026-12-01T09:47:10.111332+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/evidence/batch_A/fold_metrics.csv",
+      "bytes": 8341,
+      "sha256": "ed257ba437134fc356372886891c6b5be6543ed937a642e435a8db0ba1886668",
+      "modified_utc": "2026-12-01T11:42:51.832257+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/evidence/batch_A/interface_predictions.csv",
+      "bytes": 949,
+      "sha256": "827932e5b1f6d2973d8562c9137fb60cde20afdd694bc8b547b7d537b6c4b1ed",
+      "modified_utc": "2026-12-01T11:42:52.184680+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/evidence/batch_A/interface_probes.csv",
+      "bytes": 13642,
+      "sha256": "0d90d36659df336bc8358736b78f6ab1abc4ea994ad0543184f451b258f78b6a",
+      "modified_utc": "2026-12-01T11:42:52.169290+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/evidence/batch_A/model.json",
+      "bytes": 78149,
+      "sha256": "17ca9286e714655e00dcc9b411b67ba32ceb6859d065a12a47fbf1362a9db0f8",
+      "modified_utc": "2026-12-01T11:42:52.173117+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/evidence/batch_A/oof_predictions.csv",
+      "bytes": 1475100,
+      "sha256": "2b7395b4b70375706d31055bca0c1d124787c5c7fce09c9c40195f7a315f7682",
+      "modified_utc": "2026-12-01T11:42:51.991272+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/evidence/batch_A/receipt.json",
+      "bytes": 1427,
+      "sha256": "7a07585f5770eda233cbc33b6cf7d55bc80cd726bbe3b12aaeeb4afa74ab1aec",
+      "modified_utc": "2026-12-01T11:42:52.190722+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/evidence/batch_A/summary.csv",
+      "bytes": 6017,
+      "sha256": "1642b7efdd13b3d64dc6d348e3a7e2011c96e17f4672ddf085d359cffe6f7bbd",
+      "modified_utc": "2026-12-01T11:42:51.830256+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/evidence/batch_B/fold_metrics.csv",
+      "bytes": 8413,
+      "sha256": "5a0ba41eeb91ed31ea93fae23355df94a7ab136144f0448d2ca766e6300b7d7c",
+      "modified_utc": "2026-12-01T12:00:58.430074+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/evidence/batch_B/interface_predictions.csv",
+      "bytes": 945,
+      "sha256": "69f951afe4acfc7450d9042d96329abbda0a3f0c6de27ca9f4ea907336a5e8ba",
+      "modified_utc": "2026-12-01T12:00:58.887202+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/evidence/batch_B/interface_probes.csv",
+      "bytes": 13642,
+      "sha256": "0d90d36659df336bc8358736b78f6ab1abc4ea994ad0543184f451b258f78b6a",
+      "modified_utc": "2026-12-01T12:00:58.869117+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/evidence/batch_B/model.json",
+      "bytes": 82882,
+      "sha256": "3afb13f149a3cc103adbb1523b03e3fa76088bc56935d64ee652e1637f397458",
+      "modified_utc": "2026-12-01T12:00:58.873255+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/evidence/batch_B/oof_predictions.csv",
+      "bytes": 1473602,
+      "sha256": "fa77331dc433472210cb10f10dcecb525715cf6ff20a25ee5baee3eb184f56b8",
+      "modified_utc": "2026-12-01T12:00:58.592089+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/evidence/batch_B/receipt.json",
+      "bytes": 1457,
+      "sha256": "d7ed80a871db91896bf963e8286b30d560ce93e5fa7ea8b3458666918b0ff32e",
+      "modified_utc": "2026-12-01T12:00:58.894130+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/evidence/batch_B/summary.csv",
+      "bytes": 6940,
+      "sha256": "61ea384459f98e2f25fd45584b2d0163ddc56543df933ecc554ce30dabba5e6b",
+      "modified_utc": "2026-12-01T12:00:58.427073+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/evidence/protocol.json",
+      "bytes": 17053,
+      "sha256": "52654a31f44877c4959cc368ef0b9be4df21d2cfa0e5afd3c44a6a042c040ac2",
+      "modified_utc": "2026-12-01T11:41:42.347334+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/predict.py",
+      "bytes": 3418,
+      "sha256": "dc72aecc1dfc594efd890bbaf4a4900d45d3980f26c1fb56c90acb67424217e1",
+      "modified_utc": "2026-12-01T11:40:26.674598+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/preprocessing.py",
+      "bytes": 843,
+      "sha256": "6f202f10133cb3a579749216ec3d82a98357cfeaa9f8e195af6f9bbed3afb422",
+      "modified_utc": "2026-12-01T11:40:26.681599+00:00"
+    },
+    {
+      "path": "cloud_trials_20261201/run_trials.py",
+      "bytes": 11558,
+      "sha256": "08415456a523ada5e77dc91612402dbc8109e810d1ba6f09f66eeeaad586f813",
+      "modified_utc": "2026-12-01T11:41:37.955890+00:00"
+    },
+    {
+      "path": "lab3_results/lab3_report.md",
+      "bytes": 1854,
+      "sha256": "9d5a639c424c53779f5165990dae8c9d5390edee00d4476a377e504b3560bb08",
+      "modified_utc": "2026-11-24T21:39:58.686828+00:00"
+    },
+    {
+      "path": "lab3_results/svm_cv_results.csv",
+      "bytes": 2245,
+      "sha256": "6c3aec9d6c7fcd955a4bed47302586feba19eb33b75b99d8edbd5a1bb59a9ce4",
+      "modified_utc": "2026-11-24T21:39:58.682707+00:00"
+    },
+    {
+      "path": "lab3_results/svm_pipeline.joblib",
+      "bytes": 68605,
+      "sha256": "7928ee086bc3bfd79c6af35fa2340760dad42b94700e52fb2ee50f73950920c9",
+      "modified_utc": "2026-11-24T21:39:58.685243+00:00"
+    },
+    {
+      "path": "lab3_results/svm_summary.json",
+      "bytes": 1927,
+      "sha256": "41342ece227dfc024e70ce9d49dc20c09380bdcb413e16a2e6380113b5ba34ce",
+      "modified_utc": "2026-11-24T21:39:58.686391+00:00"
+    },
+    {
+      "path": "lab3_results/svm_timing.csv",
+      "bytes": 102,
+      "sha256": "b78c407dfca92c7030eee795a9d0a0dc62fe1a4386b46ba65ab74b24ed167ec0",
+      "modified_utc": "2026-11-24T21:39:58.683243+00:00"
+    },
+    {
+      "path": "train_lab3.py",
+      "bytes": 8343,
+      "sha256": "ba7951aad70f45cd1ebfb076c8833a11fefada5124ec8bba8191a5bd4a503535",
+      "modified_utc": "2026-11-24T21:37:21.746859+00:00"
+    }
+  ]
+}

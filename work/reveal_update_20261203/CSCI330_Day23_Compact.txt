@@ -1,0 +1,97 @@
+PAGE 1
+DAY 23 | FINISH STRONG
+Improve your model. Finish your project.
+First half Live neural network optimization demo; final exam, presentation 
+and report reminders.
+12:30 PM Accounting students join our last joint class of the semester.
+Competition Model freeze: December 7, 11:59 PM. Submit early.
+CSCI 330  /  FALL 2026  •  DAY 23
+PAGE 2
+COMPETITION
+What actually improves performance?
+Features Start with financial ratios; ask Accounting teammates which 
+signals make sense.
+Validation Keep companies separate; fit imputation and scaling on training 
+rows only.
+Experiments Change one setting at a time; compare on the same tuning split.
+Ranking Use the official probability-based score; threshold changes do 
+not improve ranking.
+CSCI 330  /  FALL 2026  •  DAY 23
+PAGE 3
+LIVE NOTEBOOK
+From baseline to a stronger neural network
+Start Randomly select six financial features from train.csv.
+Train Baseline MLP: 64 → 32, ReLU, Adam; impute and scale.
+Optimize Compare network size, learning rate and regularization; inspect 
+loss and scores.
+Verify Check the chosen model on untouched companies; export using 
+the official format.
+Open CSCI330_Day23_NN_Optimization.ipynb
+PAGE 4
+FINAL EXAM | SAKAI
+Study guide is now available (Dec. 15 Tuesday)
+One notebook Individual exam: concepts 25, implementation 50, analysis 20, 
+reflection 5.
+No AI All sections prohibit AI. Unauthorized use may result in zero for 
+the entire exam, subject to university procedures.
+Resources A/D: closed notes. B/C: previous course slides and labs only; C 
+may use exam outputs.
+Prepare Review the study guide and practice your labs without AI.
+CSCI 330  /  FALL 2026  •  DAY 23
+PAGE 5
+NEXT WEEK | SAKAI
+Final presentation: 15 minutes per team
+12 + 3 minutes 12 minutes presentation, 3 minutes Q&A. Everyone participates; 
+8–12 slides recommended.
+Tell the story Problem, accounting insights, features, validation, models, 
+results, collaboration and lessons.
+Show evidence Compare models and explain limitations; ranking alone does not 
+determine your grade.
+Read the guide Presentation guidelines and rubric are on Sakai. Submit slides 
+before your session.
+CSCI 330  /  FALL 2026  •  DAY 23
+PAGE 6
+FINAL REPORT
+Every contributor must be identified
+Earlier milestones Some submissions named only the uploader; other contributors 
+could not receive credit.
+Required Full name, specific completed tasks, and evidence for every 
+actual contributor.
+Not sufficient “Everyone helped” or “Alex did ML.” Do not invent contributions.
+Correct omissions Team-confirmed correction with evidence; contact the instructor. 
+Follow Sakai report instructions.
+CSCI 330  /  FALL 2026  •  DAY 23
+PAGE 7
+CONTRIBUTION EXAMPLE
+Make individual work traceable
+Student A Implemented company-disjoint split and RF baseline — 
+notebook sections 2–4.
+Student B Researched leverage and accrual indicators — report section 3.
+Student C Compared SVM configurations — experiment table 2.
+Before submitting Review the contribution table together. Missing or unsupported 
+work may affect individual credit.
+CSCI 330  /  FALL 2026  •  DAY 23
+PAGE 8
+COURSE EVALUATION
+Please complete your course evaluation
+Your feedback Tell us what helped you learn and what we can improve.
+Extra credit We plan to offer extra credit for completion:
+80% : 5 extra points on course participation
+90% : 10 extra points on course participation
+100%: 5 extra points on final exam
+CSCI 330  /  FALL 2026  •  DAY 23
+PAGE 9
+12:30 PM | JOINT CLASS
+Welcome, Accounting students!
+CSCI 330  /  FALL 2026  •  DAY 23
+$50 Cloud Credit Learn how to claim your $50 Google Cloud credit. Contact your 
+CS teammates for help using it. Student Coupon Retrieval Link 
+Presentation & 
+project Plan
+Discuss next week’s presentation: assign speakers, train and 
+test AI models, slides, other tasks and deadlines.
+Google Chat Document your team discussion and individual contributions in 
+Google Chat. No documented participation = no collaboration 
+credit.
+Course Evaluation Complete your course evaluation after the team discussion. 
+Your responses are confidential.

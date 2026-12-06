@@ -1,0 +1,11 @@
+{
+  "tests_passed": 4,
+  "test_module": "test_challengers.py",
+  "native_portable_max_abs_difference": 0.0,
+  "weighted_AP_matches_sklearn_with_ties": true,
+  "peer_transform_batch_invariant": true,
+  "metadata_does_not_change_scores": true,
+  "specifications": 150,
+  "protocol_fixed_before_VM_search": true,
+  "note": "Synthetic/local checks and official-training dry run; not completed VM trials or hidden-test results."
+}

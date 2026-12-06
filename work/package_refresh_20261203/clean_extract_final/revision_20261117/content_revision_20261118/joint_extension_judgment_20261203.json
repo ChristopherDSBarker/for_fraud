@@ -1,0 +1,17 @@
+{
+  "confirmation_date": "2026-12-03",
+  "original_decision_date": null,
+  "status": "JOINT_RECOMMENDATION_CONFIRMED_BY_USER",
+  "source": "Project participant in this project chat",
+  "user_exact_wording": "yes we retain because submission tied to leaderboard.",
+  "question_confirmed": "Did your team actually agree to retain the current numerical models and treat MD&A/LLM analysis as future work?",
+  "recommendation": "Retain the current numerical models; treat MD&A/LLM analysis as future work.",
+  "stated_reason": "The submission is tied to the leaderboard.",
+  "participants": "Team decision attested by the user; individual participants not specified.",
+  "limits": [
+    "The original decision date was not supplied.",
+    "No separate meeting, attendance, signatures or full-paper reading is inferred.",
+    "Leaderboard results do not supply case-level blind outcomes for the preserved project pair.",
+    "No model, threshold or release role is changed."
+  ]
+}

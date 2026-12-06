@@ -1,0 +1,301 @@
+{
+  "scope": "Engineering verification of saved work; no model fitting",
+  "train_rows": 1309,
+  "validation_rows": 277,
+  "firm_overlap": 0,
+  "validation_metrics": [
+    {
+      "model": "model1",
+      "average_precision": 0.3839808926690179,
+      "auroc": 0.5810421576328882,
+      "precision": 0.2743682310469314,
+      "recall": 1.0,
+      "f1": 0.43059490084985835,
+      "tn": 0,
+      "fp": 201,
+      "fn": 0,
+      "tp": 76
+    },
+    {
+      "model": "model2",
+      "average_precision": 0.45545929518297207,
+      "auroc": 0.6399581042157633,
+      "precision": 0.27058823529411763,
+      "recall": 0.9078947368421053,
+      "f1": 0.4169184290030212,
+      "tn": 15,
+      "fp": 186,
+      "fn": 7,
+      "tp": 69
+    }
+  ],
+  "releases": {
+    "original": {
+      "rows": 339,
+      "thresholds": {
+        "model1": 0.19,
+        "model2": 0.16999999999999998
+      },
+      "blind_data_read_at_lock": false,
+      "external_submission_verified": false
+    },
+    "capacity_revision": {
+      "rows": 339,
+      "thresholds": {
+        "model1": 0.3594106014528673,
+        "model2": 0.3325773185966862
+      },
+      "blind_data_read_at_lock": true,
+      "external_submission_verified": false
+    }
+  },
+  "rubric_inventory": {
+    "rows": 72,
+    "status_counts": {
+      "EVIDENCED": 58,
+      "NOT CLAIMED \u2014 not established": 3,
+      "EVIDENCED \u2014 substituted (validation)": 6,
+      "Awaiting genuine outcomes": 5
+    },
+    "printed_points": {
+      "Accounting": 98,
+      "CS330": 100
+    },
+    "evidence_paths_exist": true,
+    "scope": "Inventory and links only. EVIDENCED may be partial; no grade or completion inferred.",
+    "authority_discrepancy": "Accounting feature rows total 23 under a 25-point heading; preserve printed values."
+  },
+  "blind_population": {
+    "rows_per_release": 339,
+    "same_observations": true,
+    "development_id_overlap": 0,
+    "scope": "Saved prediction identifiers only; no blind features or outcomes opened"
+  },
+  "reporting_release_policy": {
+    "designated_date": "2026-11-24",
+    "primary_release": "completion_m4_m7/snapshot_release_v2",
+    "primary_predictions": "completion_m4_m7/blind_submission/predictions.csv",
+    "secondary_release": "revision_20261117/capacity_release",
+    "secondary_predictions": "revision_20261117/capacity_blind_submission/predictions.csv",
+    "basis": "Reporting designation at user request: original release predates recorded blind-input exposure; capacity revision is a separately disclosed threshold sensitivity. Not backdated. No outcome-based release choice.",
+    "external_acceptance": "not verified",
+    "evaluation_plan": "Evaluate and report both preserved releases after genuine labels; keep primary/secondary roles fixed rather than choose by revealed performance."
+  },
+  "blind_inputs_or_outcomes_opened": false,
+  "milestones_all_complete": false,
+  "next_evaluation_step": "Aggregate P5_10 blind reveal documented; row-level outcomes still needed to evaluate the preserved pair and individual blind errors",
+  "aggregate_public_reveal": {
+    "candidate": "P5_10",
+    "public_rows": 302,
+    "derived_counts": {
+      "TP": 7,
+      "FP": 19,
+      "FN": 69,
+      "TN": 207
+    },
+    "precision_recall_only_solutions": 3,
+    "all_reported_classification_metric_solutions": 1,
+    "row_level_labels": false,
+    "frozen_pair_evaluated": false,
+    "scope": "Same 302 unweighted binary observations, conventional precision/recall/F1/balanced accuracy, nearest rounding to four decimals. Training prevalence is not a constraint."
+  },
+  "frozen_adapter_readiness": {
+    "adapters": [
+      {
+        "model": "model2",
+        "package": "Original_Forest_Submission.zip",
+        "validation_max_abs_difference": 0.0,
+        "external_upload_performed": false
+      },
+      {
+        "model": "model1",
+        "package": "Original_Logistic_Submission.zip",
+        "validation_max_abs_difference": 1.1102230246251565e-16,
+        "external_upload_performed": false
+      }
+    ],
+    "server_cutoff": 0.5,
+    "project_cutoffs": {
+      "model1": 0.19,
+      "model2": 0.16999999999999998
+    },
+    "scope": "Local parity and sealed-source linkage only. Separate future uploads required; service threshold differs from project cutoffs."
+  },
+  "joint_extension_recommendation": {
+    "participant_confirmed": true,
+    "confirmation_date": "2026-12-03",
+    "recommendation": "Retain the current numerical models; treat MD&A/LLM analysis as future work.",
+    "scope": "Existing team recommendation; no additional collaboration event is imposed"
+  },
+  "presentation": {
+    "checked": true,
+    "sha256": "44585c289d549126095f4fa18277d66ed40fe95c64c59f6eab3fe92b247a6602",
+    "slide_count": 28,
+    "slides_with_content": 28,
+    "slides_with_notes": 28,
+    "visible_slide_count": 28,
+    "hidden_slide_count": 0,
+    "document_properties": {
+      "Slides": 28,
+      "Notes": 28,
+      "HiddenSlides": 0
+    },
+    "footers_match_slide_count": true,
+    "m7_outline_matched": true,
+    "defense_script_matched": true,
+    "slides_7_21_22": [
+      {
+        "number": 7,
+        "part": "ppt/slides/slide7.xml",
+        "shapes": 5,
+        "content_characters": 544,
+        "notes_characters": 626
+      },
+      {
+        "number": 21,
+        "part": "ppt/slides/slide21.xml",
+        "shapes": 5,
+        "content_characters": 523,
+        "notes_characters": 809
+      },
+      {
+        "number": 22,
+        "part": "ppt/slides/slide22.xml",
+        "shapes": 8,
+        "content_characters": 631,
+        "notes_characters": 593
+      }
+    ],
+    "nonstandard_slide_parts": [],
+    "scope": "Saved slide/notes content and numbering; not visual-layout or live-defense evidence"
+  },
+  "case_assignments": {
+    "documented": true,
+    "students": 4,
+    "distinct_errors": 4,
+    "false_positives": 2,
+    "false_negatives": 2,
+    "scope": "Assigned original-forest validation explanations only; not completed authorship, speaking or genuine blind-case evidence"
+  },
+  "competition_status": {
+    "external_acceptance": "Completed public evaluation documented",
+    "candidate": "A22; separate from the two preserved project classifiers",
+    "submission_id": "f6e3b38c3d89d5918c3b4d659e6b34e4",
+    "public_rows": 302,
+    "input_rows": 606,
+    "public_metrics": {
+      "average_precision": 0.3317,
+      "auroc": 0.6105,
+      "f1": 0.1538,
+      "precision": 0.2857,
+      "recall": 0.1053,
+      "balanced_accuracy": 0.5084,
+      "log_loss": 0.5677,
+      "brier": 0.1926
+    },
+    "threshold": 0.5,
+    "evidence_scope": "Saved service receipt and matching displayed file-hash prefixes; no row labels",
+    "handout_completion_dependency": false,
+    "additional_public_evaluations": [
+      {
+        "candidate": "B29; separate competition candidate",
+        "submission_id": "adad80b2e1c5528e8e97457242ee246f",
+        "public_rows": 302,
+        "input_rows": 606,
+        "public_metrics": {
+          "average_precision": 0.3474,
+          "auroc": 0.6268,
+          "f1": 0.1373,
+          "precision": 0.2692,
+          "recall": 0.0921,
+          "balanced_accuracy": 0.504,
+          "log_loss": 0.558,
+          "brier": 0.1882
+        },
+        "threshold": 0.5,
+        "evidence_scope": "Submission detail page directly observed earlier in this chat on December 1, 2026; browser host unavailable during this documentation patch. Local model and predictor full hashes match the displayed prefixes, not an independently verified full server hash."
+      }
+    ],
+    "december_3_exploratory_evaluations": {
+      "completed": 5,
+      "best_trial": "P5_10",
+      "best_public_ap": 0.3515,
+      "previous_B29_public_ap": 0.3474,
+      "scope": "Saved December 3 displayed public results and local full hashes; server prefixes only, no hidden labels or private-score claim"
+    },
+    "latest_best_public_ap": 0.3515
+  },
+  "vm_research": {
+    "archive_verified": true,
+    "files": 41,
+    "configurations": 60,
+    "fold_fits": 300,
+    "raw_score_records": 78540,
+    "scope": "Original two 30-configuration batches and their 41-file export; raw-score metric recomputation is in M5. Later C run is checked separately."
+  },
+  "parameter_tuning_C": {
+    "archive_verified": true,
+    "files": 18,
+    "configurations": 30,
+    "fits": 616,
+    "selected_development_candidate": "C14",
+    "nested_summary": [
+      {
+        "arm": "fixed_A22",
+        "mean_outer_ap": 0.38672673745740527,
+        "outer_sd": 0.02517209383382116,
+        "pooled_ap": 0.37188741877373926,
+        "precision_at_25": 0.56
+      },
+      {
+        "arm": "fixed_B29",
+        "mean_outer_ap": 0.3923586711286545,
+        "outer_sd": 0.04985122727140484,
+        "pooled_ap": 0.3711309637690978,
+        "precision_at_25": 0.72
+      },
+      {
+        "arm": "nested_selection",
+        "mean_outer_ap": 0.3795116611565046,
+        "outer_sd": 0.03932916697823416,
+        "pooled_ap": 0.35895212440102364,
+        "precision_at_25": 0.68
+      }
+    ],
+    "conditional_intervals": [
+      {
+        "comparison": "nested_selection minus fixed_A22",
+        "draws": 1000,
+        "lower": -0.04972481435423019,
+        "upper": 0.023104144289310853,
+        "scope": "conditional on fixed OOF scores; historical adaptation and retraining variation excluded"
+      },
+      {
+        "comparison": "nested_selection minus fixed_B29",
+        "draws": 1000,
+        "lower": -0.02659164394707329,
+        "upper": 0.0029118434947180394,
+        "scope": "conditional on fixed OOF scores; historical adaptation and retraining variation excluded"
+      }
+    ],
+    "same_input_export_max_error": 0.0,
+    "submitted": false,
+    "vm_last_recorded_state": "Stopped",
+    "scope": "Saved file integrity and receipt values; M5 recomputes raw-score metrics. Finite search, not exhaustive development or proof that improvement is impossible."
+  },
+  "challenger_search_150": {
+    "trials_recomputed": 150,
+    "reference_arms": 2,
+    "metric_tolerance": 1e-12,
+    "eligible_passes": 0,
+    "models_fitted": false,
+    "blind_data_read": false,
+    "scope": "Saved OOF metrics and conditional promotion receipts, no independent bootstrap or hidden-public confirmation"
+  },
+  "documented_limits_and_team_tasks": [
+    "Original release designated primary reporting comparison; capacity revision remains secondary sensitivity",
+    "Full extension benchmark/metric reading; joint recommendation already participant-confirmed",
+    "Unresolved source definitions and historical availability",
+    "Substantive joint defense; preparation is not the event"
+  ]
+}

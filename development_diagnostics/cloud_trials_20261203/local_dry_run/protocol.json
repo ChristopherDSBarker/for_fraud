@@ -1,0 +1,3580 @@
+{
+  "created_utc": "2026-12-03T10:03:59.649586+00:00",
+  "specifications": [
+    {
+      "trial": "P1_01",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 3,
+        "min_samples_leaf": 40,
+        "l2_regularization": 0.3,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_02",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 250,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 40,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_03",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 150,
+        "max_leaf_nodes": 7,
+        "max_depth": 4,
+        "min_samples_leaf": 40,
+        "l2_regularization": 3.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_04",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 1.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_05",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 250,
+        "max_leaf_nodes": 7,
+        "max_depth": 2,
+        "min_samples_leaf": 40,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_06",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 250,
+        "max_leaf_nodes": 3,
+        "max_depth": 2,
+        "min_samples_leaf": 40,
+        "l2_regularization": 10.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_07",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 4,
+        "min_samples_leaf": 40,
+        "l2_regularization": 0.3,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_08",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 250,
+        "max_leaf_nodes": 7,
+        "max_depth": 4,
+        "min_samples_leaf": 40,
+        "l2_regularization": 3.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_09",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 2,
+        "min_samples_leaf": 15,
+        "l2_regularization": 30.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_10",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 150,
+        "max_leaf_nodes": 7,
+        "max_depth": 2,
+        "min_samples_leaf": 25,
+        "l2_regularization": 30.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_11",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 7,
+        "max_depth": 2,
+        "min_samples_leaf": 15,
+        "l2_regularization": 30.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_12",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 3.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_13",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 250,
+        "max_leaf_nodes": 15,
+        "max_depth": 2,
+        "min_samples_leaf": 15,
+        "l2_regularization": 30.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_14",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 250,
+        "max_leaf_nodes": 7,
+        "max_depth": 2,
+        "min_samples_leaf": 40,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_15",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 400,
+        "max_leaf_nodes": 7,
+        "max_depth": 4,
+        "min_samples_leaf": 15,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_16",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 60,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_17",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 60,
+        "l2_regularization": 0.3,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_18",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 250,
+        "max_leaf_nodes": 7,
+        "max_depth": 4,
+        "min_samples_leaf": 40,
+        "l2_regularization": 1.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_19",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 400,
+        "max_leaf_nodes": 3,
+        "max_depth": 4,
+        "min_samples_leaf": 40,
+        "l2_regularization": 0.3,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_20",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 15,
+        "l2_regularization": 30.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_21",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 2,
+        "min_samples_leaf": 15,
+        "l2_regularization": 0.3,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_22",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 400,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 40,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_23",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 150,
+        "max_leaf_nodes": 15,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_24",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 2,
+        "min_samples_leaf": 60,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_25",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 40,
+        "l2_regularization": 30.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_26",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 60,
+        "l2_regularization": 1.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_27",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 150,
+        "max_leaf_nodes": 15,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 3.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_28",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 250,
+        "max_leaf_nodes": 3,
+        "max_depth": 4,
+        "min_samples_leaf": 40,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_29",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 250,
+        "max_leaf_nodes": 3,
+        "max_depth": 2,
+        "min_samples_leaf": 25,
+        "l2_regularization": 0.3,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P1_30",
+      "batch": 1,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": false,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 4,
+        "min_samples_leaf": 60,
+        "l2_regularization": 1.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_01",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 60,
+        "l2_regularization": 3.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_02",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 250,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 40,
+        "l2_regularization": 10.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_03",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 250,
+        "max_leaf_nodes": 7,
+        "max_depth": 2,
+        "min_samples_leaf": 60,
+        "l2_regularization": 0.3,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_04",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 3,
+        "min_samples_leaf": 15,
+        "l2_regularization": 30.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_05",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 400,
+        "max_leaf_nodes": 3,
+        "max_depth": 2,
+        "min_samples_leaf": 60,
+        "l2_regularization": 0.3,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_06",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 250,
+        "max_leaf_nodes": 15,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 1.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_07",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 150,
+        "max_leaf_nodes": 15,
+        "max_depth": 2,
+        "min_samples_leaf": 60,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_08",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 250,
+        "max_leaf_nodes": 3,
+        "max_depth": 4,
+        "min_samples_leaf": 40,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_09",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 3.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_10",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 40,
+        "l2_regularization": 30.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_11",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 250,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 25,
+        "l2_regularization": 30.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_12",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 2,
+        "min_samples_leaf": 15,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_13",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 250,
+        "max_leaf_nodes": 7,
+        "max_depth": 4,
+        "min_samples_leaf": 40,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_14",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 150,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 40,
+        "l2_regularization": 10.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_15",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 150,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 15,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_16",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 150,
+        "max_leaf_nodes": 15,
+        "max_depth": 2,
+        "min_samples_leaf": 60,
+        "l2_regularization": 10.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_17",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 250,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 40,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_18",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 250,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 15,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_19",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 1.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_20",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 250,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 60,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_21",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 4,
+        "min_samples_leaf": 25,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_22",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 40,
+        "l2_regularization": 3.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_23",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 60,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_24",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 7,
+        "max_depth": 4,
+        "min_samples_leaf": 15,
+        "l2_regularization": 10.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_25",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 400,
+        "max_leaf_nodes": 7,
+        "max_depth": 4,
+        "min_samples_leaf": 40,
+        "l2_regularization": 1.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_26",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 3,
+        "max_depth": 4,
+        "min_samples_leaf": 60,
+        "l2_regularization": 1.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_27",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 150,
+        "max_leaf_nodes": 15,
+        "max_depth": 2,
+        "min_samples_leaf": 40,
+        "l2_regularization": 30.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_28",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 150,
+        "max_leaf_nodes": 7,
+        "max_depth": 2,
+        "min_samples_leaf": 15,
+        "l2_regularization": 10.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_29",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 250,
+        "max_leaf_nodes": 7,
+        "max_depth": 4,
+        "min_samples_leaf": 15,
+        "l2_regularization": 0.3,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P2_30",
+      "batch": 2,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 150,
+        "max_leaf_nodes": 7,
+        "max_depth": 2,
+        "min_samples_leaf": 60,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_01",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 150,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 40,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_02",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 250,
+        "max_leaf_nodes": 7,
+        "max_depth": 2,
+        "min_samples_leaf": 15,
+        "l2_regularization": 1.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_03",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 15,
+        "l2_regularization": 30.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_04",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 150,
+        "max_leaf_nodes": 15,
+        "max_depth": 2,
+        "min_samples_leaf": 40,
+        "l2_regularization": 30.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_05",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 150,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 40,
+        "l2_regularization": 0.3,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_06",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 150,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 15,
+        "l2_regularization": 3.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_07",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 3,
+        "min_samples_leaf": 40,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_08",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 30.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_09",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 150,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 40,
+        "l2_regularization": 1.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_10",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 150,
+        "max_leaf_nodes": 7,
+        "max_depth": 4,
+        "min_samples_leaf": 60,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_11",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 250,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 25,
+        "l2_regularization": 30.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_12",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 150,
+        "max_leaf_nodes": 15,
+        "max_depth": 2,
+        "min_samples_leaf": 40,
+        "l2_regularization": 30.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_13",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 250,
+        "max_leaf_nodes": 3,
+        "max_depth": 4,
+        "min_samples_leaf": 25,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_14",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 250,
+        "max_leaf_nodes": 3,
+        "max_depth": 2,
+        "min_samples_leaf": 40,
+        "l2_regularization": 30.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_15",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 15,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_16",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 4,
+        "min_samples_leaf": 15,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_17",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 60,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_18",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 60,
+        "l2_regularization": 10.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_19",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 250,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 15,
+        "l2_regularization": 30.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_20",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 4,
+        "min_samples_leaf": 15,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_21",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 4,
+        "min_samples_leaf": 15,
+        "l2_regularization": 0.3,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_22",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 3,
+        "max_depth": 2,
+        "min_samples_leaf": 25,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_23",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 150,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 40,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_24",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 4,
+        "min_samples_leaf": 15,
+        "l2_regularization": 10.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_25",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 250,
+        "max_leaf_nodes": 3,
+        "max_depth": 4,
+        "min_samples_leaf": 40,
+        "l2_regularization": 30.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_26",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 250,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 30.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_27",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 150,
+        "max_leaf_nodes": 7,
+        "max_depth": 2,
+        "min_samples_leaf": 15,
+        "l2_regularization": 3.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_28",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 10.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_29",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 250,
+        "max_leaf_nodes": 3,
+        "max_depth": 2,
+        "min_samples_leaf": 40,
+        "l2_regularization": 1.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P3_30",
+      "batch": 3,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 150,
+        "max_leaf_nodes": 7,
+        "max_depth": 2,
+        "min_samples_leaf": 40,
+        "l2_regularization": 10.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_01",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "cfo_to_net_income"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 15,
+        "l2_regularization": 1.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_02",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "cfo_to_net_income"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 3,
+        "max_depth": 2,
+        "min_samples_leaf": 25,
+        "l2_regularization": 1.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_03",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "cfo_to_net_income"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 2,
+        "min_samples_leaf": 40,
+        "l2_regularization": 30.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_04",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "cfo_to_net_income"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 15,
+        "l2_regularization": 3.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_05",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "cfo_to_net_income"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 1.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_06",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "cfo_to_net_income"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 2,
+        "min_samples_leaf": 40,
+        "l2_regularization": 30.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_07",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "leverage_change"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 150,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 40,
+        "l2_regularization": 30.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_08",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "leverage_change"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 15,
+        "l2_regularization": 10.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_09",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "leverage_change"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 400,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 15,
+        "l2_regularization": 0.3,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_10",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "leverage_change"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 150,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 15,
+        "l2_regularization": 3.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_11",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "leverage_change"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 2,
+        "min_samples_leaf": 40,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_12",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "leverage_change"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 250,
+        "max_leaf_nodes": 3,
+        "max_depth": 2,
+        "min_samples_leaf": 60,
+        "l2_regularization": 3.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_13",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "gross_margin_change"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 400,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 60,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_14",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "gross_margin_change"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 250,
+        "max_leaf_nodes": 7,
+        "max_depth": 4,
+        "min_samples_leaf": 60,
+        "l2_regularization": 30.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_15",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "gross_margin_change"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 250,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 15,
+        "l2_regularization": 1.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_16",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "gross_margin_change"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 150,
+        "max_leaf_nodes": 15,
+        "max_depth": 2,
+        "min_samples_leaf": 60,
+        "l2_regularization": 1.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_17",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "gross_margin_change"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 7,
+        "max_depth": 2,
+        "min_samples_leaf": 15,
+        "l2_regularization": 3.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_18",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "gross_margin_change"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 400,
+        "max_leaf_nodes": 7,
+        "max_depth": 2,
+        "min_samples_leaf": 40,
+        "l2_regularization": 1.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_19",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_growth"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 2,
+        "min_samples_leaf": 25,
+        "l2_regularization": 1.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_20",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_growth"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 60,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_21",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_growth"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 150,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 60,
+        "l2_regularization": 1.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_22",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_growth"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 150,
+        "max_leaf_nodes": 7,
+        "max_depth": 2,
+        "min_samples_leaf": 15,
+        "l2_regularization": 1.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_23",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_growth"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 3,
+        "min_samples_leaf": 60,
+        "l2_regularization": 3.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_24",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_growth"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 250,
+        "max_leaf_nodes": 15,
+        "max_depth": 3,
+        "min_samples_leaf": 15,
+        "l2_regularization": 3.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_25",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "inventory_growth"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 60,
+        "l2_regularization": 3.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_26",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "inventory_growth"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 4,
+        "min_samples_leaf": 25,
+        "l2_regularization": 1.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_27",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "inventory_growth"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 60,
+        "l2_regularization": 3.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_28",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "inventory_growth"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 250,
+        "max_leaf_nodes": 7,
+        "max_depth": 4,
+        "min_samples_leaf": 25,
+        "l2_regularization": 10.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_29",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "inventory_growth"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 30.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P4_30",
+      "batch": 4,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "inventory_growth"
+      ],
+      "mode": "raw",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 150,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 15,
+        "l2_regularization": 30.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_01",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_to_revenue",
+        "inventory_to_sales"
+      ],
+      "mode": "quantile",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 3.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_02",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change"
+      ],
+      "mode": "quantile",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 150,
+        "max_leaf_nodes": 7,
+        "max_depth": 4,
+        "min_samples_leaf": 15,
+        "l2_regularization": 30.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_03",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_to_revenue",
+        "inventory_to_sales"
+      ],
+      "mode": "quantile",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 250,
+        "max_leaf_nodes": 7,
+        "max_depth": 2,
+        "min_samples_leaf": 25,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_04",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change"
+      ],
+      "mode": "quantile",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 400,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 15,
+        "l2_regularization": 3.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_05",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_to_revenue",
+        "inventory_to_sales"
+      ],
+      "mode": "quantile",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 60,
+        "l2_regularization": 30.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_06",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change"
+      ],
+      "mode": "quantile",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 250,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 3.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_07",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_to_revenue",
+        "inventory_to_sales"
+      ],
+      "mode": "quantile",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 2,
+        "min_samples_leaf": 15,
+        "l2_regularization": 0.3,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_08",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change"
+      ],
+      "mode": "quantile",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 4,
+        "min_samples_leaf": 60,
+        "l2_regularization": 3.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_09",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_to_revenue",
+        "inventory_to_sales"
+      ],
+      "mode": "quantile",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 0.3,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_10",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change"
+      ],
+      "mode": "quantile",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 3,
+        "max_depth": 2,
+        "min_samples_leaf": 25,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_11",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_to_revenue",
+        "inventory_to_sales"
+      ],
+      "mode": "quantile",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 400,
+        "max_leaf_nodes": 3,
+        "max_depth": 4,
+        "min_samples_leaf": 60,
+        "l2_regularization": 1.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_12",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change"
+      ],
+      "mode": "quantile",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 250,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 40,
+        "l2_regularization": 0.3,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_13",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_to_revenue",
+        "inventory_to_sales"
+      ],
+      "mode": "quantile",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 150,
+        "max_leaf_nodes": 7,
+        "max_depth": 2,
+        "min_samples_leaf": 40,
+        "l2_regularization": 10.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_14",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change"
+      ],
+      "mode": "quantile",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 2,
+        "min_samples_leaf": 15,
+        "l2_regularization": 30.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_15",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_to_revenue",
+        "inventory_to_sales"
+      ],
+      "mode": "quantile",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 2,
+        "min_samples_leaf": 40,
+        "l2_regularization": 0.3,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_16",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 250,
+        "max_leaf_nodes": 7,
+        "max_depth": 4,
+        "min_samples_leaf": 25,
+        "l2_regularization": 30.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_17",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_to_revenue",
+        "inventory_to_sales"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 150,
+        "max_leaf_nodes": 15,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 1.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_18",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 60,
+        "l2_regularization": 1.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_19",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_to_revenue",
+        "inventory_to_sales"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 400,
+        "max_leaf_nodes": 7,
+        "max_depth": 2,
+        "min_samples_leaf": 60,
+        "l2_regularization": 30.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_20",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 3,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 3.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_21",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_to_revenue",
+        "inventory_to_sales"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 3,
+        "min_samples_leaf": 15,
+        "l2_regularization": 1.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_22",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 150,
+        "max_leaf_nodes": 15,
+        "max_depth": 2,
+        "min_samples_leaf": 60,
+        "l2_regularization": 30.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_23",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_to_revenue",
+        "inventory_to_sales"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.03,
+        "max_iter": 250,
+        "max_leaf_nodes": 15,
+        "max_depth": 3,
+        "min_samples_leaf": 40,
+        "l2_regularization": 0.3,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_24",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 150,
+        "max_leaf_nodes": 3,
+        "max_depth": 2,
+        "min_samples_leaf": 60,
+        "l2_regularization": 30.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_25",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_to_revenue",
+        "inventory_to_sales"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 150,
+        "max_leaf_nodes": 7,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 30.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_26",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 250,
+        "max_leaf_nodes": 3,
+        "max_depth": 2,
+        "min_samples_leaf": 60,
+        "l2_regularization": 3.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_27",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_to_revenue",
+        "inventory_to_sales"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 15,
+        "l2_regularization": 3.0,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_28",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.08,
+        "max_iter": 250,
+        "max_leaf_nodes": 15,
+        "max_depth": 4,
+        "min_samples_leaf": 60,
+        "l2_regularization": 1.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_29",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "receivables_to_revenue",
+        "inventory_to_sales"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.02,
+        "max_iter": 150,
+        "max_leaf_nodes": 15,
+        "max_depth": 2,
+        "min_samples_leaf": 40,
+        "l2_regularization": 0.3,
+        "class_weight": "balanced",
+        "early_stopping": false,
+        "random_state": 42
+      }
+    },
+    {
+      "trial": "P5_30",
+      "batch": 5,
+      "fields": [
+        "accounts_receivable",
+        "asset_growth",
+        "roa",
+        "accruals",
+        "revenue",
+        "leverage",
+        "gross_margin_change"
+      ],
+      "mode": "peer",
+      "indicators": true,
+      "params": {
+        "learning_rate": 0.05,
+        "max_iter": 250,
+        "max_leaf_nodes": 15,
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "l2_regularization": 3.0,
+        "class_weight": null,
+        "early_stopping": false,
+        "random_state": 42
+      }
+    }
+  ],
+  "training_sha256": "75a6c92670ec336dc8509e81e670daebeebbe6d7d06c2ce9920a3843fd611441",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "folds": 5,
+  "repeats": 5,
+  "primary_metric": "Mean of five pooled 1309-row OOF APs; mean-fold AP also saved",
+  "selection": "Highest development AP per 30-trial pass; gate adjusted conditional paired CIK bootstrap lower bound >0 against B29 AND frozen-spec forest; mean AUROC must not decrease against either. At most one candidate per pass, at most five submissions.",
+  "confidence": "6000 CIK bootstrap draws, one-sided .05/150 lower percentile; conditional on fitted OOF scores. Historical adaptation, retraining and future distribution uncertainty excluded; no public-performance guarantee.",
+  "boundaries": "Only official train.csv; all 150 specs fixed before execution; no public feedback into search; no validation/blind access; project models unchanged.",
+  "versions": {
+    "python": "3.9.6",
+    "sklearn": "1.6.1",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3"
+  }
+}

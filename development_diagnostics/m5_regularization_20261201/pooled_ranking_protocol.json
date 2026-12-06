@@ -1,0 +1,19 @@
+{
+  "unit": "One unique 1,309-row OOF ranking per repeat; means over five repetitions",
+  "bootstrap": "500 paired company resamples; seed 1211; all years follow company; conditional on saved predictions",
+  "limitations": [
+    "Not a CI for refitting/selection uncertainty",
+    "Bootstrap queue includes multiplicities; not a prospective unique-company queue",
+    "Top-k is unstable at small k",
+    "Cross-fold model score scales may differ; pooled and mean-fold AP are both reported"
+  ],
+  "k": [
+    5,
+    10,
+    25,
+    50
+  ],
+  "ties": "score descending, observation_id ascending",
+  "metric": "sklearn average_precision_score; no cutoff",
+  "fold_geometry": "Five folds per repeat, five repeats, 240\u2013282 held-out rows per outer fold"
+}

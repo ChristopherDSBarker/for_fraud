@@ -1,0 +1,40 @@
+{
+  "changes": [
+    {
+      "slide": 19,
+      "name": "Title",
+      "text": "Diversified development found no proven gain"
+    },
+    {
+      "slide": 19,
+      "name": "Explanation",
+      "text": "The later VM run compared 18 fixed recipes on 1,586 development rows with companies kept separate. The best fixed blend reached AP 0.4177 versus matched P5_10 0.4089. Its post-hoc gain interval crosses zero: −0.0013 to +0.0180. The declared nested selector also failed. The 0.4177 result is development AP, not public AP. That blend remains unsubmitted and unadopted. All 65 protected hashes matched, and the VM was verified stopped."
+    },
+    {
+      "slide": 21,
+      "name": "Title",
+      "text": "The leaderboard supplies an aggregate blind reveal"
+    },
+    {
+      "slide": 21,
+      "name": "Explanation",
+      "text": "P5_10 scored 302 public rows: AP 0.3515, AUROC 0.6425, precision 0.2692, recall 0.0921 and F1 0.1373. At the service cutoff 0.5, derived counts are TP 7, FP 19, FN 69 and TN 207. Enumeration uses rounded precision, recall, F1 and balanced accuracy 0.5040. The model flags 26 rows and finds 7 of 76 positives. This is partial M6B evidence for P5_10. Individual blind cases and the separate frozen-pair metrics remain unavailable."
+    },
+    {
+      "slide": 25,
+      "name": "Explanation",
+      "text": "P5_10 public AP is 0.3515 versus December 1 B29 at 0.3474. The morning December 3 dashboard recorded rank 1 of 11. The leaderboard checked December 3 at 5:26 PM PST shows rank 2 of 12, behind Team 7 at 0.3633. The gap is 0.0118 AP. This genuine aggregate reveal evaluates P5_10 on 302 public rows. Paired uncertainty and private results remain unavailable."
+    },
+    {
+      "slide": 28,
+      "name": "Explanation",
+      "text": "The forest leads validation ranking. P5_10 supplies aggregate blind evidence. The 0.4177 development blend remains unadopted. The prepared route takes 12 minutes, followed by 3 minutes of Q&A."
+    }
+  ],
+  "notes": {
+    "19": "The diversified run asks whether broader model families and more development data produce a reliable gain. Its best fixed blend scored 0.4177 against matched P5_10 at 0.4089, but the conditional interval includes zero and the arm was identified after inspecting outer results. The primary nested selector also failed. These outcomes support documenting the experiment while retaining the current competition model. Sources: development_diagnostics/diverse_search_20261203/verification_receipt.json, posthoc_diagnostic.json and Experiment_Review.txt.",
+    "21": "The leaderboard is a genuine blind aggregate reveal for P5_10. The saved server receipt reports AP 0.3515 and the other displayed metrics on 302 public rows. Precision and recall alone allow three integer confusion matrices. Adding balanced accuracy 0.5040 leaves TP 7, FP 19, FN 69 and TN 207, also matching F1 0.1373, assuming conventional unweighted binary metrics rounded to four decimals. This means the cutoff finds only 7 of 76 positives. These derived aggregate counts cannot identify individual cases or evaluate the separate sealed logistic/forest pair. Sources: competition_submission/top5_20261203/Submission_Results.json and Aggregate_Reveal_Verification.json. The 606 execution rows equal the two supplied blind-file counts, 339 plus 267, but cardinality alone does not verify server membership.",
+    "25": "The public ranking changed after the morning receipt. P5_10 remains our best recorded submitted candidate at AP 0.3515, compared with B29 at 0.3474. The December 3 5:26 PM PST public leaderboard shows Team 5 second of twelve, behind 0.3633. These dated observations prevent a stale rank claim, while unavailable paired row scores prevent an uncertainty claim about the difference. Source: https://cs330.renzhitech.com/leaderboard and the saved December 3 public receipt.",
+    "28": "Our conclusion combines validation evidence with the genuine aggregate competition reveal. The forest improves validation ranking, while the public P5_10 result describes a different candidate and population. The diversified run did not establish a reliable replacement. These distinctions keep the final judgment tied to evidence and the handout. Day 23 recommends a twelve-minute talk plus three minutes of questions. Use slides 1, 2, 5, 8, 10, 14, 15, 16, 17, 21, 22 and 23 as the proposed main route; retain the rest for questions. All members participate, and speaker allocation remains a team decision. Sources: handout; Day 23 compact slides 5–7 and 9; project verification receipts."
+  }
+}

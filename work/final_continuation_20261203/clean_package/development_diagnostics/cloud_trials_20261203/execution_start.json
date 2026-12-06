@@ -1,0 +1,23 @@
+{
+  "vm": "instance-20261124-210821",
+  "zone": "us-central1-c",
+  "project": "erudite-nation-515720-d9",
+  "source_zip_sha256": "1759745f34c324a183a7a5728fc9644c309534472d6c3462e8ca22ce7c2e16a0",
+  "remote_source_hash_matches": true,
+  "remote_python": "3.12.16",
+  "remote_sklearn": "1.7.2",
+  "remote_dry_run_max_abs_parity_error": 0.0,
+  "backstop_shutdown_utc": "2026-12-03T11:07:56Z",
+  "after_success_shutdown_delay_minutes": 5,
+  "planned_trials": 150,
+  "passes": 5,
+  "trials_per_pass": 30,
+  "fold_fits_per_trial": 25,
+  "search_uses_public_scores": false,
+  "initial_public_best": 0.3474,
+  "initial_public_rank": 1,
+  "initial_daily_submissions_used": 0,
+  "rolling_24h_limit": 5,
+  "state": "RUNNING",
+  "note": "This is an execution-start receipt, not a completion record."
+}

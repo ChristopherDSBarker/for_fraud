@@ -1,0 +1,1196 @@
+[
+  {
+    "kind": "heading",
+    "level": 0,
+    "text": "Financial reporting risk screening"
+  },
+  {
+    "kind": "paragraph",
+    "text": "CSCI 330 and Accounting joint project\nUpdated December 3, 2026\nDocumentation and reproducibility update: December 3, 2026"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Financial information can help rank company-years for reporting-risk review, but the operating cutoff determines the workload. On 277 validation observations, the forest has average precision 0.4555 versus 0.3840 for logistic regression, while its original cutoff creates 186 false alerts. The worked validation cases explain how financial patterns and legitimate business conditions can produce successes and errors. The study therefore supports a qualified screening comparison rather than a fraud verdict.\n"
+  },
+  {
+    "kind": "heading",
+    "level": 2,
+    "text": "Main finding"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The forest improves descriptive validation ranking, while a stricter training-derived cutoff reduces its alerts from 255 to 23 and lowers recall from 90.8% to 18.4%. Reconstructed ratios do not improve validation ranking. These results show why stronger ranking and manageable review workload must be assessed separately before drawing conclusions about practical use.\n A separate 150-configuration VM search found a small development AP gain that failed the predeclared uncertainty gate, so the frozen pair remained unchanged. A later exploratory competition evaluation gave P5_10 public AP 0.3515; the bonus update below distinguishes this from the failed development gate."
+  },
+  {
+    "kind": "paragraph",
+    "text": "The report separates supplied-data findings, recorded contributions and unobserved outcomes. Row-level blind outcomes remain unavailable in the searched materials, so the frozen-pair comparison and individual blind errors remain unverified. P5_10 has a genuine aggregate leaderboard reveal, detailed below. The current worked cases use validation labels and remain separate from genuine blind-test evaluation. The participant confirmed the team recommendation on December 3, but no rehearsal or defense is claimed. These distinctions preserve the evidence without predicting a grade.\n"
+  },
+  {
+    "kind": "heading",
+    "level": 2,
+    "text": "Four content segments"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Segment 1 explains the research question, outcome and accounting features. Segment 2 explains data timing, the two models and their validation comparison. Segment 3 interprets actual validation cases and the preserved blind-prediction workflow. Segment 4 integrates contributions, conclusions and optional competition work. These four segments retain all seven handout components. The case-preparation plan covers one FP/FN error per student. The prepared speaking allocation covers all four students; rehearsal and delivery remain unverified.\n"
+  },
+  {
+    "kind": "heading",
+    "level": 1,
+    "text": "Segment 1: Research and accounting design"
+  },
+  {
+    "kind": "heading",
+    "level": 2,
+    "text": "1. Research and literature synthesis"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The study connects accounting concepts to a measurable screening task using the faculty-provided data. The research papers motivate the target and candidate features, while project observations establish the reported numerical results. A firm-year means one company in one fiscal year, X denotes the financial inputs and Y denotes the supplied AAER_related outcome. This common vocabulary links the literature to the implemented comparison.\n"
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "Beneish and Dechow: accounting mechanisms"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Beneish (1999) compares identified earnings manipulators with controls using eight accounting ratios spanning receivables, margins, asset quality, growth and accruals. Those measures connect distorted balances and reporting pressure, while ordinary credit policy or investment can produce similar warnings. The project adopts receivables, earnings-quality and growth questions but distinguishes raw receivables from DSRI and asset growth from the asset-quality index. This supports accounting-informed screening without claiming an M-score replication.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Dechow et al. (2011) predict material accounting misstatements from enforcement-linked observations. Their financial-statement Model 1 includes RSST accruals, receivables/inventory changes, soft assets, cash-sales change, return on assets (ROA) change and issuance. These constructs motivate checking accrual quality and profitability changes, but enforcement selection limits what observed controls establish. The project therefore preserves supplied values and audits definitions rather than equating its accrual and ROA fields with the paper’s measures. The paper’s F-score is probability relative to unconditional misstatement frequency, distinct from classification F1.\n"
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "Bao and Breiman: modeling and evaluation"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Bao et al. (2020) examine enforcement-linked accounting fraud at the firm-year level with 28 raw financial inputs and RUSBoost, which combines undersampling with boosted trees. Historical training, validation and testing, repeated-company handling and metrics for rare positives shape the conclusions. The project adopts a controlled comparison and separate ranking/workload reporting, while using logistic regression and a forest rather than claiming to implement RUSBoost. Raw magnitudes and ratio representations remain empirical alternatives instead of presumed winners.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The 2022 Bao correction illustrates why the review objective matters. For 2003–2008, corrected RUSBoost AUC (area under the receiver operating characteristic curve) is 0.7228 and NDCG (normalized discounted cumulative gain, a ranking-quality measure) is 0.0237, while ratio-logit NDCG is 0.0273. Better overall discrimination therefore does not establish better ordering at a narrow investigation cutoff. The study uses the corrected comparison to justify reporting ranking and fixed-cutoff errors together.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Breiman (2001) supplies the selected methodology reference for the flexible alternative. Its classification/regression experiments use dataset-specific inputs and outcomes, randomized trees and bootstrap-based out-of-bag estimates, with tree strength and dependence affecting generalization. The paper studies prediction error and importance but does not resolve this project’s enforcement-label uncertainty, repeated-company leakage or historical availability. We adopt the forest comparison while retaining company-separated validation, training-only class-weight searches and the handout’s precision, recall, F1 and AUROC reporting. Out-of-bag error does not replace the common evaluation population.\n"
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "Shared narrative extension and team recommendation"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ergun and Sefer (2025) motivate narrative inputs from large language models (LLMs). The accessible abstract combines Management Discussion and Analysis (MD&A) representations with a long short-term memory (LSTM) sequence model, word-frequency trajectories and financial ratios, and reports average improvement over broad comparison families. Exact benchmark names, metrics and numerical tables remain unverified. We therefore treat the paper as qualitative motivation for future work and cannot claim a completed quantitative benchmark comparison [6]."
+  },
+  {
+    "kind": "paragraph",
+    "text": "The team will retain the current numerical models and treat narrative/LLM analysis as future work. On December 3, the participant confirmed this joint recommendation. The frozen project comparison remains the basis of the handout-governed study. This choice does not demonstrate that text is scientifically inferior. Narrative inputs may add operating context, while historical alignment, fixed representations and enforcement-label uncertainty require separate evaluation. The original decision date and individual participants were unspecified, and an LLM implementation is not required.\n"
+  },
+  {
+    "kind": "table",
+    "headers": [
+      "Literature construct",
+      "Project application",
+      "Important distinction"
+    ],
+    "rows": [
+      [
+        "Receivables and activity",
+        "Retain team receivables candidate; test a transparent receivables/revenue ratio",
+        "Raw amount and DSRI are different"
+      ],
+      [
+        "Accrual quality",
+        "Retain supplied accruals; separately test a rebuilt earnings/cash gap",
+        "Rebuilt gap does not reproduce RSST"
+      ],
+      [
+        "Profitability",
+        "Inspect supplied ROA and a separately named ending-assets ratio",
+        "ROA level differs from ROA change"
+      ],
+      [
+        "Flexible modeling",
+        "Compare logistic regression with a forest",
+        "Forest differs from Bao RUSBoost"
+      ]
+    ],
+    "widths": [
+      1.5,
+      2.6,
+      2.4
+    ]
+  },
+  {
+    "kind": "heading",
+    "level": 2,
+    "text": "2. Outcome and label design"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The target is the faculty-provided binary AAER_related label on distinct firm-years. AAER refers to the U.S. Securities and Exchange Commission’s Accounting and Auditing Enforcement Releases. The retained team dictionary defines 1 as a firm-year linked to an AAER-affected reporting period and 0 as a matched control, with labels withheld from the blind files. The training data have unique observation IDs and unique company-identifier (CIK) and fiscal-year pairs. The implementation preserves each supplied label rather than expanding every year of a company, substituting an announcement year or turning an unknown outcome into zero. This makes the implemented task explicit without inventing missing case rules.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Accounting error, material misstatement, restatement, fraud and enforcement describe related but different concepts. Error is unintentional, materiality concerns consequences for users, restatement revises statements, fraud involves intent and enforcement is regulatory action. These categories can overlap, so neither an AAER-linked positive nor a supplied control proves the underlying accounting intent. Model predictions consequently support further review rather than a legal or accounting verdict.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The training positive share of 324/1,309, or 24.75%, describes the supplied case/control sample. It does not estimate public-company fraud prevalence because the matching mechanism and undiscovered cases remain uncertain. Even unchanged sensitivity and false-positive rates would produce different precision at a different prevalence. Validation precision therefore applies to this evaluated sample rather than automatically transferring to an issuer population.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The supplied materials do not independently resolve exact multi-year case boundaries, overlapping cases, control matching, non-accounting AAER exclusions or historical discovery dates. Structural checks verify binary labels and separate the target from X, but they cannot reconstruct unavailable case-to-year provenance. We preserve the faculty labels, introduce no new sector/reveal-year exclusions and document this limitation. The retained task is retrospective classification of supplied snapshots.\n"
+  },
+  {
+    "kind": "heading",
+    "level": 2,
+    "text": "3. Feature design and accounting rationale"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Our analytical rationale links receivables to collection and recognition questions, asset growth to expansion pressure, ROA to profitability pressure, and accruals to earnings quality; each has legitimate business alternatives and measurement limits. The November 5 workshop supplies the preliminary KEEP set accounts_receivable, asset_growth, roa and accruals. Its photographs record dropping total_assets, gross_margin and inventory, with blank reasons preserved in the photo transcription. The separate Accounting_M3_Feature_Decision_Matrix.pdf supplies additional written reasons: inventory was set aside to explore another feature, total_assets in favor of asset growth, and gross_margin in favor of other variables. These are different source records, not evidence that the later written reasons were spoken at the workshop."
+  },
+  {
+    "kind": "table",
+    "headers": [
+      "Selected field",
+      "Direction hypothesis",
+      "Our analytical rationale",
+      "Legitimate alternative or scope"
+    ],
+    "rows": [
+      [
+        "Accounts receivable",
+        "+ conditional",
+        "Higher receivables intensity may merit recognition/collection review",
+        "Credit terms and company size; no universal raw-level sign"
+      ],
+      [
+        "Asset growth",
+        "+",
+        "Rapid expansion may add financing or recognition concerns",
+        "Acquisition, investment or small prior denominator"
+      ],
+      [
+        "ROA",
+        "− pressure hypothesis",
+        "Lower profitability may increase pressure; high reported earnings can suggest a competing mechanism",
+        "Industry, asset mix and unresolved formula"
+      ],
+      [
+        "Accruals",
+        "+ conditional",
+        "Higher income-increasing accruals may merit earnings-quality review",
+        "Working-capital timing; sign/scaling definition unresolved"
+      ]
+    ],
+    "widths": [
+      1.05,
+      1.05,
+      2.05,
+      2.35
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "The 31-field review records accounting hypotheses, data quality and alternatives, while both fitted classifiers use accounts_receivable, asset_growth, roa and accruals. Other Keep recommendations and personal inquiries remain candidate evidence rather than automatic pipeline inputs. Expected directions are conditional hypotheses, not causal effects or monotonic constraints. This distinction preserves the narrower team-selected model without erasing broader exploration.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Training profiles examine missingness, meaningful negatives, extreme values and redundant pairs before preprocessing. Pearson and Spearman correlations can differ sharply, indicating sensitivity to magnitude rather than proving interchangeable variables or erroneous rows. These findings support explicit transformations inside fitting folds instead of deletion or zero-filling. IDs, the outcome and filing-reference fields remain outside the named financial-input list.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Formula checks expose uncertainty without rewriting supplied values. Ending-assets ROA agrees with supplied ROA on 10.86% of 1,252 testable rows, while unscaled earnings minus cash flow agrees with supplied accruals on 0.24% of 1,248 rows. Asset growth agrees on all 360 testable exact-prior-year pairs. These results suggest definition or source-period differences, so the study retains the supplied fields and names rebuilt alternatives separately.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Retained asset growth captures expansion relative to the prior asset base, while acquisitions or a small denominator can create a large value without manipulation. Exact-year history is sparse, and requiring it changes the population. The study therefore treats lag/trend construction as a sensitivity analysis rather than silently replacing the snapshot experiment or claiming verified public availability.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The separate six-feature experiment rebuilds receivables/revenue, earnings–cash gap/ending assets, gross-profit/revenue, inventory/revenue and earnings/ending assets while retaining supplied asset growth. Positive-denominator guards leave undefined ratios missing and fold-fitted clipping limits extreme influence. These explicit definitions make the alternative auditable, while its validation results determine whether it helps.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The Accounting matrix also recommends revenue, receivables/revenue, inventory/sales and leverage for consideration. Those broader recommendations remain documented alongside the narrower fitted set. Literature mappings distinguish exact inputs, formula components and related constructs, so a conceptual connection does not certify a reproduction of a published measure. This keeps accounting rationale and computational specification consistent.\n"
+  },
+  {
+    "kind": "heading",
+    "level": 1,
+    "text": "Segment 2: Data and models"
+  },
+  {
+    "kind": "heading",
+    "level": 2,
+    "text": "4. Data, timing and model development"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The saved pipeline makes the comparison reproducible. It selects four fields by name, limits extreme values using training-derived bounds, fills missing values with training medians while retaining missingness indicators, and rescales inputs before either classifier. These learned steps are fitted inside each training fold, so held-out rows cannot set their own preprocessing rules. This connects the accounting feature decision to a controlled comparison; it does not establish historical availability of the source filings."
+  },
+  {
+    "kind": "table",
+    "headers": [
+      "Split",
+      "Observations",
+      "Firms",
+      "Positives",
+      "Years"
+    ],
+    "rows": [
+      [
+        "Train",
+        "1,309",
+        "848",
+        "324 (24.75%)",
+        "2009–2018"
+      ],
+      [
+        "Validation",
+        "277",
+        "180",
+        "76 (27.44%)",
+        "2009–2018"
+      ]
+    ],
+    "widths": [
+      1.0,
+      1.2,
+      0.8,
+      1.8,
+      1.7
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "Training and validation contain no overlapping companies or duplicate firm-years, but both cover 2009–2018. This controls company overlap while estimating transfer to different companies within a shared historical period. It does not establish future-year forecasting, because source versions and label-discovery dates are unverified. The comparison remains useful within that retrospective scope.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Exact-prior-year sensitivity matches the same company in the immediately preceding fiscal year. It retains 363 training and 68 validation rows after a relative-date check removes one training exception, and validation prevalence rises to 47.06%. The changed coverage and class mix mean a metric difference cannot isolate the effect of lagging. Earlier reference-date order also does not authenticate when every feature version became public.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Both models use the same four named inputs and five company-separated folds. Within each fitting fold, the pipeline converts nonfinite values to missing, learns 1st/99th-percentile clipping bounds, median-imputes with missingness indicators and scales the result. Logistic regression supplies additive log-odds, while the 200-tree forest captures conditional splits. Training-only average precision selects among ten logistic and twelve forest settings, and the original maximum-F1 rule on out-of-fold (OOF) training predictions chooses cutoffs 0.19 and 0.17. This provides a controlled comparison without using held-out rows to learn preprocessing.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Missing financial information remains missing at the source and feature-construction stages. An absent exact prior year cannot be substituted with a different year, and a zero prior-year denominator makes the change ratio undefined. Neither case is filled with a literal zero. A genuinely observed zero numerator may still produce a valid zero ratio with a valid denominator. The frozen pair subsequently reuses its training-fitted medians and four missing indicators; this documented model step does not rewrite source values. The read-only audit found all expected financial columns in both supplied blind files and no financial field that was complete in both train and validation but newly missing in blind inputs. It inspected schema and missing counts only, without using blind labels or selecting a model."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Class weighting was part of the grouped training searches rather than an omitted imbalance treatment. Logistic regression compared None with balanced, and the forest compared None with balanced_subsample. Both selected None under AP. The retained unweighted fits therefore reflect those searches, while precision, recall and confusion counts expose the minority-class tradeoff. No SMOTE or resampling occurred before splitting, and these results do not show that weighting is universally harmful.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The preserved logistic model gives conditional coefficients of +0.0845 for receivables, +0.1171 for asset growth, −0.0686 for ROA and −0.0141 for accruals per scaled input unit. Four separately scaled missingness indicators also enter the model, including −0.1037 for missing receivables. These effects describe fitted log-odds after preprocessing, not changes per raw dollar or proof of causation. Negative accrual association does not invalidate the underlying accounting risk hypothesis.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The separate ratio experiment uses five outer and three inner company-grouped folds, eight settings per model and shared observations. It varies logistic C/class weighting and forest depth, leaf size and weighting, then derives a declared 10% training-alert-budget cutoff from nested training-OOF scores. That protocol tests an auditable alternative without changing the frozen primary models. Because it changes both representation and threshold policy, it does not isolate a causal feature effect.\n"
+  },
+  {
+    "kind": "table",
+    "headers": [
+      "Validation model",
+      "Average precision",
+      "AUROC",
+      "Precision",
+      "Recall",
+      "F1"
+    ],
+    "rows": [
+      [
+        "Original four-feature logistic",
+        "0.3840",
+        "0.5810",
+        "0.2744",
+        "1.0000",
+        "0.4306"
+      ],
+      [
+        "Original four-feature forest",
+        "0.4555",
+        "0.6400",
+        "0.2706",
+        "0.9079",
+        "0.4169"
+      ],
+      [
+        "New six-feature logistic",
+        "0.3102",
+        "0.4808",
+        "0.6667",
+        "0.0526",
+        "0.0976"
+      ],
+      [
+        "New six-feature forest",
+        "0.3839",
+        "0.5804",
+        "Undefined",
+        "0.0000",
+        "0.0000"
+      ]
+    ],
+    "widths": [
+      2.1,
+      0.9,
+      0.8,
+      0.8,
+      0.8,
+      0.7
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "Rebuilt ratios did not improve validation ranking. Logistic AP falls from 0.3840 to 0.3102 and forest AP from 0.4555 to 0.3839. The rebuilt logistic finds four of 76 positives, and the rebuilt forest flags no row at its training-derived cutoff, leaving precision undefined rather than substantively zero. This negative result supports retaining the original comparison while showing that transparent ratio construction alone does not ensure useful detection.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The original experiment uses same-year financial snapshots and affected-period labels for different held-out companies. Its measured result is contemporaneous retrospective classification. A prospective claim would additionally require a declared prediction date and authenticated input versions available by that date. The history sensitivity identifies the cost of lagging without making that stronger claim.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Precision is the supplied-positive share among alerts, recall is the share of supplied positives found, and F1 is their harmonic mean. AUROC summarizes ranking discrimination, while TP/TN are correct classifications and FP/FN are false alerts and missed supplied positives. These definitions explain the practical tradeoff under the project labels. They do not independently authenticate misconduct or clean reporting.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Average precision is the primary ranking measure, computed as AP = Σ (R_j − R_{j−1}) P_j at distinct score thresholds. It uses continuous scores and groups ties, whereas classification metrics use fixed operating cutoffs. A constant-score predictor has AP equal to prevalence, 76/277 = 0.2744 here. AP differs from trapezoidal PR-AUC and depends on sample composition, so different-population AP values cannot be attributed solely to model quality.\n"
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "Validation workload and threshold sensitivity"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Stronger forest ranking does not make the original alert policy manageable. Logistic flags every validation row, matching the always-positive F1, and the forest flags 255 of 277. The separate capacity sensitivity keeps the fitted models but raises cutoffs using the 90th percentile of training OOF scores. Those scores reuse selected settings, so the sensitivity is developmental rather than unbiased nested evidence.\n"
+  },
+  {
+    "kind": "table",
+    "headers": [
+      "Original model",
+      "Policy",
+      "Flags",
+      "Precision",
+      "Recall",
+      "F1",
+      "TP FP FN TN"
+    ],
+    "rows": [
+      [
+        "Logistic",
+        "Original max F1",
+        "277",
+        "27.4%",
+        "100.0%",
+        "0.4306",
+        "76 201 0 0"
+      ],
+      [
+        "Forest",
+        "Original max F1",
+        "255",
+        "27.1%",
+        "90.8%",
+        "0.4169",
+        "69 186 7 15"
+      ],
+      [
+        "Logistic",
+        "Training 90th percentile",
+        "26",
+        "38.5%",
+        "13.2%",
+        "0.1961",
+        "10 16 66 185"
+      ],
+      [
+        "Forest",
+        "Training 90th percentile",
+        "23",
+        "60.9%",
+        "18.4%",
+        "0.2828",
+        "14 9 62 192"
+      ]
+    ],
+    "widths": [
+      0.7,
+      1.15,
+      0.45,
+      0.65,
+      0.65,
+      0.55,
+      1.6
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "The capacity forest reduces false alerts from 186 to nine, but missed positives increase from seven to 62. A separate top-10% ranked queue reviews 28 validation rows and finds 17 positives. These policies answer different workload questions, so the ranked queue is not substituted for a frozen probability cutoff. The result is a transparent coverage-versus-capacity tradeoff.\n"
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "Optional diagnostics and their limits"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The development diagnostics examine the existing design without replacing its models. Gross margin has the largest absolute training-only Spearman association with Y, −0.1143, but 40.95% missingness. Pooled training-OOF AP is 0.2852 for logistic and 0.3099 for forest, while the company-block shuffle ranges are 0.2058–0.3172 and 0.2173–0.3092. These are exploratory diagnostics under dependent repeated firms and selected settings, not significance tests or AP ceilings.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Whole-company learning curves keep held-out companies fixed while varying fitting size. At full size, mean held-out AP is 0.3328 for logistic and 0.3403 for forest, versus positive share 0.2467. The forest retains a training/held-out gap of 0.570 versus 0.340, consistent with limited generalization under that procedure. This does not identify a unique cause or prove that more data cannot help.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "A validation review queue of the forest’s top 25 contains 16 positives, giving precision 64% and recall 21.1%. Brier score measures mean squared probability error, with lower values better. Scores are 0.1952 for logistic and 0.1899 for forest versus 0.1998 for a constant training-prevalence score. Ranking, calibration and operating-cutoff utility are separate questions, and none of these diagnostics fits a new calibrator or changes a release. Their practical contribution is to make the review burden and uncertainty visible.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The development evidence supports preserving the recorded comparison and its limitations. Uncertain formulas, missing source versions, repeated exploration and case/control sampling constrain stronger claims, while some published constructs require fields absent from this dataset. Optional analyses remain available in the notebooks and do not create extra handout requirements or establish exhaustive optimization.\n"
+  },
+  {
+    "kind": "heading",
+    "level": 1,
+    "text": "Segment 3: Results and error analysis"
+  },
+  {
+    "kind": "heading",
+    "level": 2,
+    "text": "5. Prediction evidence and worked errors"
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "Preserved blind predictions"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Both preserved releases contain scores and decisions for the same 339 blind observations. The original snapshot is the primary reporting comparison with cutoffs 0.19 and 0.17 and a lock predating recorded blind-input exposure. The capacity sensitivity retains the fitted models but changes cutoffs after earlier scoring. Their primary/secondary roles were documented on November 24 rather than backdated, and no result-based release choice is allowed. Locks and receipts establish current artifact consistency and locally recorded preservation, not independently witnessed timestamps or course submission.\n"
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "Model behavior before outcome reveal"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The capacity decisions agree on 306/339 observations, or 90.27%, and scores correlate 0.4081. Logistic flags 16 observations, forest flags 27 and only five alerts are shared, leaving 33 disagreements. Agreement is dominated by 301 jointly unflagged observations, so these statistics describe behavior rather than accuracy. Model structure and cutoffs can explain differing patterns, while correctness requires actual outcomes.\n"
+  },
+  {
+    "kind": "table",
+    "headers": [
+      "Capacity decision",
+      "Forest alert",
+      "Forest no alert",
+      "Total"
+    ],
+    "rows": [
+      [
+        "Logistic alert",
+        "5",
+        "11",
+        "16"
+      ],
+      [
+        "Logistic no alert",
+        "22",
+        "301",
+        "323"
+      ],
+      [
+        "Total",
+        "27",
+        "312",
+        "339"
+      ]
+    ],
+    "widths": [
+      2.0,
+      1.35,
+      1.65,
+      1.2
+    ]
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "Conditional evaluation after reveal"
+  },
+  {
+    "kind": "paragraph",
+    "text": "After genuine outcome reveal, the existing evaluator aligns all preserved IDs, verifies hashes and uses unchanged scores and cutoffs. It reports precision, recall, F1, AUROC, AP and TN/FP/FN/TP for both models on identical observations, followed by actual case interpretation. This continues the same experiment without fitting or threshold selection. If a case category is empty, its absence is reported rather than filled with an invented example.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The searched materials do not contain genuine outcomes for the preserved IDs. Validation AP 0.4555 and 0.3840 remains a development reference rather than a blind forecast, and aggregate competition results cannot identify this pair’s case errors. The current worked cases use validation labels and remain separate from genuine blind-test evaluation. This is an explicit evidence scope, not a claimed waiver of blind-specific criteria or a grade prediction.\n"
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "Worked validation cases"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The following cases use supplied labels from the 277-row company-disjoint validation sample and the original forest cutoff 0.17. Additive tree-path contributions reconstruct each score from a root baseline and processed-feature changes, averaged across trees. This is neither SHAP nor a causal explanation, and numeric and missingness effects remain separate. It makes fitted behavior inspectable while the accounting interpretation remains qualified by source uncertainty.\n"
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "False negative OBS000266"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The supplied positive receives 0.1488, below 0.17, and is missed. Receivables and revenue are missing; supplied ROA is −2.2197, asset growth −0.281875 and accruals 0. Net income and operating cash flow are both −15,255. This combination suggests loss-making contraction with no earnings–cash gap under that simple arithmetic, which can reduce an accrual-oriented warning despite the positive label. Ordinary operating losses are a legitimate alternative to reporting manipulation; the affected-period label does not identify its cause. In the fitted path decomposition, the accrual numeric feature contributes −0.0376 and the receivables-missing indicator −0.0256 relative to the forest root baseline. The model therefore underweights this positive profile. Unverified field definitions, missing balances and enforcement selection prevent a definitive accounting diagnosis."
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "False positive OBS000581"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The supplied control receives 0.1715, just 0.0015 above 0.17. Receivables are missing; supplied ROA is 0.0544, asset growth 0.02936 and accruals 0.00580. Net income is 893.585 million and operating cash flow 798.334 million: earnings exceed cash flow by 95.251 million. That gap can motivate accrual-quality review, while normal working-capital or other noncash timing can also explain it; it is not the supplied accrual field’s verified definition. The fitted ROA numeric feature adds 0.0258 relative to the forest baseline, while the accrual feature and missing-receivables indicator reduce the score. Its marginal crossing therefore cannot be attributed to accruals alone. This is a profitable control with positive cash flow, contradicting a blanket distress explanation. Control-label uncertainty and unverified reporting details remain."
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "True negative OBS000632"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The supplied control receives 0.1543, below 0.17. Revenue is zero, receivables and asset growth are missing, supplied ROA is −0.04516 and accruals −0.00378. Net income is −831,486 and operating cash flow −761,834. A loss-making business without reported revenue may reflect an early operating or investment stage rather than misstatement. Negative earnings relative to assets are therefore insufficient to establish a reporting-risk positive. The fitted ROA numeric feature contributes −0.0237 and accruals −0.0379 relative to the forest baseline; the asset-growth-missing indicator adds 0.0134, partially offsetting them. This combination remains below the cutoff and agrees with the control label. Agreement does not establish verified clean reporting, and missing measurements limit our ability to distinguish ordinary development-stage economics from undiscovered reporting problems."
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "True positive OBS000023"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The supplied positive receives 0.1837, above 0.17. Receivables are 178.519 million against revenue of 958.202 million, approximately 18.63%. Asset growth is −0.04346; supplied ROA, accruals and net income are missing. Operating cash flow is positive at 105.103 million. Receivables expose credit collection and revenue-recognition questions, but ordinary sales on credit and contractual payment terms are legitimate explanations. In the fitted path decomposition, the receivables numeric feature adds 0.0066, while ROA and accrual missingness indicators subtract 0.0274 and 0.0290 relative to the baseline. The final score is still above the cutoff. This is correct classification under the supplied label, not a demonstrated manipulation mechanism. Missing earnings/accrual evidence and absent case documentation prevent validating intent or the accounting issue."
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "One error-analysis case assigned to each student"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Each student now has one distinct false-positive (FP) or false-negative (FN) case to explain. These are assigned defense-preparation responsibilities, not evidence that the student already authored, rehearsed or presented the analysis. All four cases use the original frozen forest, its unchanged 0.17 cutoff and the 277-row labeled validation sample. True-positive and true-negative examples remain supplementary; they do not count as error assignments. Genuine blind-test case analysis still requires genuine revealed outcomes."
+  },
+  {
+    "kind": "table",
+    "headers": [
+      "Assigned student",
+      "Validation observation",
+      "Actual error",
+      "Forest score / fixed cutoff",
+      "Defense slide"
+    ],
+    "rows": [
+      [
+        "Student 4",
+        "OBS000266",
+        "FN: missed supplied positive",
+        "0.1488 / 0.1700",
+        "14"
+      ],
+      [
+        "Student 2",
+        "OBS000581",
+        "FP: flagged supplied control",
+        "0.1715 / 0.1700",
+        "15"
+      ],
+      [
+        "Student 3",
+        "OBS002259",
+        "FP: flagged supplied control",
+        "0.5573 / 0.1700",
+        "16"
+      ],
+      [
+        "Student 1",
+        "OBS000451",
+        "FN: missed supplied positive",
+        "0.1697 / 0.1700",
+        "17"
+      ]
+    ],
+    "widths": [
+      1.2,
+      1.05,
+      1.75,
+      1.9,
+      0.9
+    ]
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "Additional false-positive case OBS002259"
+  },
+  {
+    "kind": "paragraph",
+    "text": "This supplied control is a false positive: forest score 0.5573 exceeds the fixed 0.17 cutoff. Asset growth is 3.8728 (387.28%), receivables are 1.150 billion and ROA is 0.01988; earnings are 586 million while operating cash flow is 1.613 billion. Rapid balance-sheet expansion can resemble a reporting-risk pattern, but an acquisition or other ordinary expansion is a plausible alternative rather than a verified event in this case. This false alert shows that a high model score can still disagree with the supplied label; cash flow supplies context rather than an extra frozen-model input, and the specific cause remains unverified."
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "Additional false-negative case OBS000451"
+  },
+  {
+    "kind": "paragraph",
+    "text": "This supplied positive is a false negative: forest score 0.169746 is approximately 0.000254 below the fixed 0.17 cutoff. Receivables are missing, asset growth is 0.02421, ROA is 0.12209 and supplied accruals are −0.01123; operating cash flow of 63.361 million exceeds earnings of 58.024 million. Positive profitability and cash backing may resemble an ordinary operating profile, yet the affected-period label remains positive; the precise decision is also close to the cutoff. The unchanged cutoff makes this a missed positive even though the score is close; the accounting interpretation remains a hypothesis and does not justify moving the cutoff after inspection."
+  },
+  {
+    "kind": "paragraph",
+    "text": "For the assigned case, state the supplied label, predicted class, score and unchanged cutoff; identify the four model inputs and any missing values; explain one plausible accounting mechanism and one legitimate alternative; describe the practical FP/FN cost; and end with the validation-only scope. Contextual earnings and cash flow can support interpretation but are not additional inputs to this frozen four-field forest. Case selection is presentation analysis only: no refit, cutoff search, hidden-label access or candidate tuning follows."
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "5.5 Error patterns limitations and professional judgment"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The validation cases illustrate heterogeneous error mechanisms rather than a proven dominant cause. The false positive is profitable with positive operating cash flow; the false negative has losses and zero supplied accruals. Missingness, field conventions, conditional splits and a low original threshold all matter to interpretation. Leverage and operating cash flow provide contextual discussion but are not inputs to the retained four-feature model and must not be described as direct model drivers. Validation labels permit actual TP/TN/FP/FN explanations; this does not replace the handout’s requested blind-test evaluation once outcomes are available. Enforcement selection, sampled controls, unknown filing versions and historical availability limit generalization. Prediction supports a review decision; it is not proof of fraud or a substitute for professional judgment."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Together the validation cases show why missingness, field conventions and conditional splits matter alongside a cutoff. The false positive is profitable and cash-positive, while the false negative has losses and zero supplied accruals. These heterogeneous profiles do not establish a single error cause. They support accounting review with legitimate alternatives and preserve the distinction between prediction and decision.\n"
+  },
+  {
+    "kind": "heading",
+    "level": 1,
+    "text": "Segment 4: Conclusions and shared contribution"
+  },
+  {
+    "kind": "heading",
+    "level": 2,
+    "text": "6. Collaboration and individual contributions"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The November 5 worksheet names the four team members and records a joint feature discussion. The team compared technical screening with accounting meaning, retained four preliminary candidates and considered disputed alternatives. The two Accounting contributors supplied the November 12 Accounting homework on outcome distinctions, labeling limits and feature reasoning. The research lead’s CS notebooks supply the research brief, structural checks and technical profiles. The retained workshop and homework records support these attributed contributions."
+  },
+  {
+    "kind": "paragraph",
+    "text": "The handout requires substantive participation and the ability to explain the target, major features, model logic and at least one error. The report and deck use four content segments so the prepared responsibilities follow a common study. The case table preserves preparation coverage; the new speaking allocation assigns live presentation responsibilities without claiming delivery. The prepared speaking allocation covers all four students; preparation does not establish a rehearsal or live defense. Existing contribution records remain separate from future speaking roles.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The retained workshop and homework establish the contributions shown below, while later author-directed implementation and assistance are separately attributed. On December 3 the participant also confirmed the team’s extension recommendation. This adds a dated attestation of the decision without inventing another observed meeting, original decision date or individual attendance. The log therefore records actual work rather than inferring later reviews from a completed file.\n"
+  },
+  {
+    "kind": "table",
+    "headers": [
+      "Date and event",
+      "Recorded work",
+      "Attribution and evidence"
+    ],
+    "rows": [
+      [
+        "Nov 5 workshop",
+        "Compared CS and Accounting candidate lists",
+        "the four team members; unnamed.webp"
+      ],
+      [
+        "Nov 5 same workshop",
+        "Recorded KEEP 10 25 32 39",
+        "Team decision sheet; unnamed-2.webp"
+      ],
+      [
+        "Nov 5 same workshop",
+        "Recorded need to check how variables work together",
+        "Exit ticket; unnamed-2.webp"
+      ],
+      [
+        "Nov 12 homework",
+        "Prepared outcome distinctions and label limitations",
+        "the two Accounting contributors; Part A"
+      ],
+      [
+        "Nov 12 same homework",
+        "Prepared feature recommendations and methodological checks",
+        "the two Accounting contributors; Parts B and C"
+      ],
+      [
+        "Nov 17 author",
+        "Confirmed capacity-policy decision",
+        "Research lead; author confirmation and preserved release"
+      ],
+      [
+        "Nov 18 author",
+        "Selected four validation cases",
+        "Research lead; author confirmation and case evidence"
+      ],
+      [
+        "Nov 18 author",
+        "Accepted/refined report and deck",
+        "Research lead; author report; assistance separate"
+      ]
+    ],
+    "widths": [
+      1.15,
+      2.8,
+      2.55
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "The four error cases have preparation coverage; the prepared speaking allocation is available for rehearsal. Segment 1 covers research and accounting design, Segment 2 data and models, Segment 3 results and errors, and Segment 4 conclusions, contributions and optional competition work. Student 1 has six minutes and Students 2–4 have two minutes each under the prepared allocation, while every participant remains responsible for understanding the common study. This structure supports a joint defense while preserving the distinction between an assigned plan and completed speaking.\n"
+  },
+  {
+    "kind": "heading",
+    "level": 2,
+    "text": "7. Integrated conclusions and limitations"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The available evidence supports a reproducible retrospective screening comparison. The forest ranks the validation sample better than logistic regression, but both original cutoffs create a heavy review burden. A stricter training-derived policy reduces false alerts while missing many positives, and reconstructed ratios do not improve ranking. The conclusion therefore links accounting interpretation to a visible workload tradeoff instead of presenting a score as an automatic decision.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Matched sampling, uncertain source definitions, unknown historical versions, sparse history and shared calendar years limit generalization. The worked validation cases show how the model responds to financial patterns and legitimate alternatives, while frozen-pair blind performance awaits row-level reveal. These limitations explain what the study can support without manufacturing outcomes, denying the completed development work or claiming deployment readiness.\n"
+  },
+  {
+    "kind": "heading",
+    "level": 2,
+    "text": "Reproducibility appendix and extra/bonus competition analysis"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The four segments state the findings, model definitions and worked cases. The notebooks and supporting packages preserve commented code, data and fitted evidence for reproduction. A reader can understand the conclusions from this report without opening another file.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The handout governs the integrated project. The leaderboard competition is extra/bonus analysis, scored by AP/AUPRC (average precision) on the hidden public test subset. OOF AP measures development performance separately. December 1 A/B batches evaluated 60 configurations in 300 fits; C evaluated 30 configurations in 616 fits including nested comparison. A22/B29 public receipts cover 302 scored rows from 606 inputs, a different population from the preserved 339-row project pair. The public AP difference of +0.0157 has no available paired uncertainty estimate."
+  },
+  {
+    "kind": "paragraph",
+    "text": "The optional 30-configuration, 616-fit search did not establish a further gain. Nested selection pooled AP is 0.3590 versus 0.3719 for fixed A22 and 0.3711 for fixed B29, with both conditional paired intervals including zero. The conditional comparison did not establish an improvement over the fixed references.\n"
+  },
+  {
+    "kind": "table",
+    "headers": [
+      "December 1 work",
+      "Configurations / fits",
+      "Development result",
+      "Extra/bonus competition result"
+    ],
+    "rows": [
+      [
+        "Batch A, selected A22",
+        "30 / 150",
+        "Mean-fold AP 0.3849; pooled AP 0.3605",
+        "Public AP 0.3317"
+      ],
+      [
+        "Batch B, selected B29",
+        "30 / 150",
+        "Mean-fold AP 0.3823; pooled AP 0.3596",
+        "Public AP 0.3474"
+      ],
+      [
+        "Parameter batch C, selected C14",
+        "30 / 616",
+        "Nested pooled AP 0.3590 versus fixed A22 0.3719 and B29 0.3711",
+        "Development gain not established"
+      ]
+    ],
+    "widths": [
+      1.45,
+      0.85,
+      2.25,
+      1.95
+    ]
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "December 3: 150 trials, no qualifying replacement"
+  },
+  {
+    "kind": "paragraph",
+    "text": "December 3 evaluated 150 fixed histogram-gradient-boosting configurations in five passes of 30. Five company-grouped folds across seeds 42–46 produced 3,750 challenger fits, with 50 additional fits for two fixed references. Only the 1,309-row training sample entered the search. Every transform learned its reference distribution inside the fitting fold. AP here means the mean of five per-repeat pooled OOF APs, each ranking all 1,309 observations. It differs from mean-fold AP and from the earlier 0.3151 forest AP that concatenates repeated predictions. The matched forest reference is 0.3194 and B29 is 0.3552. The forest reference is an isolated refit of its specification; the sealed project artifact remains unchanged."
+  },
+  {
+    "kind": "table",
+    "headers": [
+      "December 3 arm / best trial",
+      "Mean pooled OOF AP",
+      "Mean AUROC",
+      "Adoption gate"
+    ],
+    "rows": [
+      [
+        "Fixed B29 reference",
+        "0.3552",
+        "0.5931",
+        "Reference"
+      ],
+      [
+        "Frozen-spec forest reference",
+        "0.3194",
+        "0.5541",
+        "Reference"
+      ],
+      [
+        "Native NaN, four inputs (P1_05)",
+        "0.3418",
+        "0.5853",
+        "Failed"
+      ],
+      [
+        "Native NaN plus indicators (P2_16)",
+        "0.3336",
+        "0.5810",
+        "Failed"
+      ],
+      [
+        "Industry percentile ranks (P3_25)",
+        "0.3323",
+        "0.6063",
+        "Failed"
+      ],
+      [
+        "One accounting addition (P4_11)",
+        "0.3390",
+        "0.5855",
+        "Failed"
+      ],
+      [
+        "Broader quantile combinations (P5_10)",
+        "0.3622",
+        "0.6278",
+        "Failed"
+      ]
+    ],
+    "widths": [
+      2.6,
+      1.1,
+      1,
+      1.8
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "The best challenger, P5_10, reached AP 0.3622 and AUROC 0.6278. It combines the original four inputs with revenue, leverage and gross-margin change, fitting global empirical quantile ranks and missing indicators within each training fold. Its HGB settings are learning rate 0.03, 400 iterations, three leaf nodes, depth two, minimum 25 observations per leaf, L2 0.3, no class weighting and no early stopping. The AP point-estimate gain over matched B29 is +0.0070. The original forest/logistic preprocessing already includes missingness indicators; the new experiment tests their use with native-missing boosting rather than repairing an absent frozen feature."
+  },
+  {
+    "kind": "paragraph",
+    "text": "No candidate passed the predeclared promotion rule. A paired company bootstrap, resampling whole companies with 6,000 draws, required a positive one-sided Bonferroni-adjusted lower bound (alpha 0.05/150) against both references and no decline in mean AUROC. P5_10 lower bounds were −0.0583 versus B29 and −0.0116 versus the forest. Its B29 97.5th percentile was +0.0440, which paired with the adjusted lower bound is not an ordinary 95% interval. These bounds condition on fitted OOF predictions and omit retraining uncertainty and historical adaptation. The development evidence does not establish a reliable gain over the matched references. A small best-of-150 gain does not establish hidden-public improvement."
+  },
+  {
+    "kind": "paragraph",
+    "text": "All 150 AP/AUROC pairs and both references were recomputed locally from downloaded raw OOF arrays within 1e−12, with 25 fold records per challenger. The readable score export contains 994,840 rows and matches the raw scores exactly. All 65 protected file hashes match the pre-run baseline. Portable inference matched a training-data dry run exactly. This checks implementation parity on the same inputs rather than performance on the hidden public subset. Source modules, raw OOF arrays, fold tables, protocol, logs and receipts ship in the packages. This separate development experiment supplements M5; it supplies no genuine outcomes for the preserved 339-row M6A pair."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Reproduction uses requirements-continuation.txt. The verified reference is /usr/bin/python3, Python 3.9.6 and scikit-learn 1.6.1. Running reproducibility/verify_saved_work.py checks sources, preserved predictions, validation values and package consistency without fitting. Outcome-based evaluation keeps the original release primary and capacity sensitivity secondary.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Source_Code.zip contains notebooks and executable support, while Supporting_Artifacts.zip preserves supplied data and fitted evidence. Extract them together for reproduction. They support the integrated report package, alongside the separate joint presentation. The following table records the exact frozen configuration.\n"
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "December 3 public result and model construction"
+  },
+  {
+    "kind": "paragraph",
+    "text": "P5_10 produced the highest public AP among the five fixed candidates submitted on December 3: 0.3515 on 302 scored rows, versus the last December 1 model B29 at 0.3474. The displayed increase is 0.0041 AP, about 1.18% relative to B29. All five evaluations completed and each predicted all 606 inputs. The morning dashboard recorded rank 1 of 11 teams on December 3. The public leaderboard checked December 3 at 5:26 PM PST shows rank 2 of 12, behind Team 7 at 0.3633. This is an observed public-score gain, not a statistically established generalization or private-test gain."
+  },
+  {
+    "kind": "table",
+    "headers": [
+      "Competition candidate",
+      "Evaluation date",
+      "Public AP (302 rows)"
+    ],
+    "rows": [
+      [
+        "B29, previous best",
+        "December 1",
+        "0.3474"
+      ],
+      [
+        "P5_10",
+        "December 3",
+        "0.3515"
+      ],
+      [
+        "P5_06",
+        "December 3",
+        "0.3512"
+      ],
+      [
+        "P5_14",
+        "December 3",
+        "0.3079"
+      ],
+      [
+        "P5_12",
+        "December 3",
+        "0.3192"
+      ],
+      [
+        "P5_08",
+        "December 3",
+        "0.3179"
+      ]
+    ],
+    "widths": [
+      2.7,
+      1.7,
+      2.4
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "P5_10 changes the representation and settings of an existing boosted-tree approach. B29 already uses histogram gradient boosting with the original four fields plus turnover (revenue/total assets), margin (gross profit/revenue) and a count of missing original fields. P5_10 keeps the four original fields but replaces those three additions with revenue, leverage and gross-margin change. These add company scale, debt exposure and a change in operating profitability. Missing-value indicators were already present in the frozen models and B29; they are retained rather than newly invented."
+  },
+  {
+    "kind": "paragraph",
+    "text": "The main preprocessing change is how missing and extreme values reach the learner. B29 and the frozen pair clip at training 1st/99th percentiles, fill missing values with training medians, append missing-value flags and standardize. P5_10 instead maps each observed field to its empirical percentile within the training reference, keeps missing values missing and appends seven flags. Its trees learn a branch for missing values rather than receiving a median substitute. The percentiles are global, not industry-relative, and the scoring data never fit the reference distribution. Percentile conversion is monotone within each field; any gain depends on the resulting fitted model and feature combination, not an automatic AP benefit from monotonicity."
+  },
+  {
+    "kind": "table",
+    "headers": [
+      "Construction",
+      "Frozen project pair",
+      "December 1 B29",
+      "December 3 P5_10"
+    ],
+    "rows": [
+      [
+        "Learner",
+        "Logistic regression and random forest",
+        "Histogram gradient boosting",
+        "Histogram gradient boosting"
+      ],
+      [
+        "Inputs",
+        "Receivables, asset growth, ROA, accruals",
+        "Same four plus turnover, margin, missing count",
+        "Same four plus revenue, leverage, gross-margin change"
+      ],
+      [
+        "Missing/extreme values",
+        "Training clipping, median fill, flags, scaling",
+        "Same pipeline, including flags",
+        "Training percentile ranks, native missing branches, seven flags; no median fill or scaling"
+      ],
+      [
+        "Learner settings",
+        "Logistic C 0.01; forest 200 trees, depth 6, minimum leaf 10, sqrt features",
+        "250 boosting rounds; depth 2; at most 7 leaves; minimum leaf 30; L2 1.0",
+        "400 boosting rounds; depth 2; at most 3 leaves; minimum leaf 25; L2 0.3"
+      ],
+      [
+        "Common fitting controls",
+        "Original sealed fits retained",
+        "Learning rate 0.03; seed 42; no class weighting or early stopping",
+        "Learning rate 0.03; seed 42; no class weighting or early stopping"
+      ]
+    ],
+    "widths": [
+      1.05,
+      1.7,
+      2.0,
+      2.05
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "P5_10 uses more boosting rounds (400 versus 250), fewer leaves per tree (3 versus 7), a smaller minimum leaf size (25 versus 30) and weaker L2 shrinkage (0.3 versus 1.0). Learning rate 0.03, depth 2, seed 42, no class weighting and no early stopping are unchanged from B29. These settings balance additional rounds with simpler individual trees. Both final competition fits use the same original 1,309 training rows; neither used validation or hidden labels for this refit. The frozen logistic and forest artifacts and their pre-reveal predictions were not replaced."
+  },
+  {
+    "kind": "paragraph",
+    "text": "The search protocol also became broader: December 1 selected within two 30-configuration batches using one five-fold company split; December 3 compared 150 fixed configurations using five company folds repeated across five seeds. On the matched December 3 protocol, P5_10 development AP is 0.3622 versus B29 0.3552. Its original multiplicity-adjusted improvement gate still failed. The user then explicitly requested the five largest saved development-AP candidates for an exploratory competition evaluation; all five choices were fixed before any new public feedback. No controlled experiment isolates which feature, missing-value treatment or setting caused the public gain. We therefore attribute the observed result to the complete P5_10 configuration and keep development, public and frozen-project evidence separate."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Evidence: competition_submission/top5_20261203/Submission_Results.json contains submission URLs, displayed public metrics, local full hashes and matching server hash prefixes. Construction is defined by development_diagnostics/cloud_trials_20261203/run_challengers.py and legacy_trials.py; frozen settings are in the preserved release. Public uncertainty and private scores are unavailable."
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "External public evaluation: aggregate blind reveal"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The leaderboard provides a genuine aggregate blind reveal for the competition candidate P5_10. Its completed December 3 evaluation reports AP 0.3515, AUROC 0.6425, precision 0.2692, recall 0.0921 and F1 0.1373 on 302 hidden public rows, using the service cutoff 0.5 for classification metrics. The execution processed 606 inputs. The supplied blind files contain 339 and 267 rows, which sum to 606; matching counts alone do not establish the server's exact row membership. This external result supports aggregate evaluation while row identities and private-subset outcomes remain unavailable."
+  },
+  {
+    "kind": "paragraph",
+    "text": "The rounded public metrics support an auditable aggregate confusion matrix for P5_10. Enumerating nonnegative integer counts summing to 302 with precision and recall within half a displayed four-decimal unit gives three solutions: (TP, FP, FN, TN) = (7, 19, 69, 207), (14, 38, 138, 112), or (21, 57, 207, 17). Training prevalence cannot exclude the alternatives. Requiring the reported balanced accuracy 0.5040 as well leaves only (7, 19, 69, 207), also reproducing F1 0.1373. This reconstruction assumes conventional binary metrics on the same 302 unweighted rows and rounding to nearest at four decimals. It is derived from server aggregates, not a released row-level confusion table."
+  },
+  {
+    "kind": "table",
+    "headers": [
+      "Actual / service prediction",
+      "Positive",
+      "Negative",
+      "Total"
+    ],
+    "rows": [
+      [
+        "Supplied positive",
+        "TP 7",
+        "FN 69",
+        "76"
+      ],
+      [
+        "Supplied control",
+        "FP 19",
+        "TN 207",
+        "226"
+      ],
+      [
+        "Total",
+        "26",
+        "276",
+        "302"
+      ]
+    ],
+    "widths": [
+      2.9,
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "At the public service cutoff, P5_10 flags 26 of 302 rows (8.61%) and identifies 7 of 76 supplied positives. Nineteen of its 26 alerts are false positives, while it misses 69 positives. Thus its ranking result coexists with low recall at 0.5. Changing that cutoff changes the review workload, precision and recall, but cannot improve AP. The 207 true negatives and 7 true positives describe aggregate correctness under supplied labels; they do not establish fraud intent or reveal any individual company's outcome."
+  },
+  {
+    "kind": "paragraph",
+    "text": "M6 now contains the completed blind scoring and its aggregate leaderboard reveal, with explicit model and population limits. P5_10 is a separate boosted-tree candidate, so these metrics cannot be assigned to the sealed logistic/forest pair or its 339 preserved predictions. Row-level blind TP/FP/FN/TN examples and a direct blind comparison of those two frozen classifiers remain unverified. The four assigned validation errors remain labeled validation illustrations. The aggregate reveal therefore supplies partial M6B evidence without inventing row labels, claiming full rubric completion or changing any frozen model after reveal."
+  },
+  {
+    "kind": "paragraph",
+    "text": "The saved December 3 morning dashboard recorded rank 1 of 11 teams after P5_10 completed at 10:18 AM PST. A fresh public leaderboard check on December 3 at 5:26 PM PST shows Team 5 rank 2 of 12, AP 0.3515, behind Team 7 at 0.3633. The displayed gap is 0.0118 AP. These dated standings replace any undated rank claim. Neither the validation bootstrap nor literature AUROC establishes statistical equivalence, a performance ceiling or a paired hidden-public interval."
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "Later diversified development and Day 23 lessons"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The later December 3 diversified VM experiment compared 12 fixed model configurations and six fixed blends on the combined 1,586-row train/validation population (400 positives, 1,028 companies). Two repeats of five outer company-separated folds evaluated selection using three inner folds. Every transform learned from fitting rows only. The best fixed outer arm, prob_bag, averaged P5_10 with five whole-company bootstrap HGB fits and achieved mean pooled AP 0.4177 versus matched P5_10 0.4089. Its post-hoc paired interval for the +0.0089 difference was [-0.0013, 0.0180], so improvement remains unestablished. This development AP is not a public score and this blend has not been submitted or adopted."
+  },
+  {
+    "kind": "paragraph",
+    "text": "The declared nested selector performed worse: pooled AP 0.3290 versus 0.4089 for matched P5_10, a difference of -0.0799 with conditional paired interval [-0.1173, -0.0413]. Switching between probability and empirical-rank recipes across folds affected pooled comparability. A post-hoc mean-fold check still trailed P5_10 (0.4031 versus 0.4172), so it does not rescue the failed gate. Pure HGB seed changes produced identical scores in the measured diagnostic. All 18 saved metrics and three portable packages were verified locally, all 65 protected hashes matched, and the VM was confirmed stopped. The combined sample has already informed earlier development and is not an untouched test. These negative results support retaining the existing competition model rather than claiming a new gain."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Day 23 reinforces the handout's evidence-based defense: keep companies separate, fit preprocessing only on fitting rows, compare candidates on the same folds, retain unsuccessful experiments, and distinguish AP from trapezoidal PR-AUC. Its neural-network notebook is an optional project resource, not a requirement to replace the frozen models or claim an unrun neural network. The presentation guidance allocates 12 minutes to the talk and 3 minutes to Q&A, with every member participating. The prepared route uses slides 1, 2, 5, 8, 10, 14, 15, 16, 17, 21, 22 and 23; the other slides support Q&A. The prepared allocation covers all four students; live rehearsal and delivery remain team actions. The competition freeze is December 7, 2026 at 11:59 PM PST, distinct from the handout's provisional milestone schedule."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Contribution credit must trace each actual contributor to completed tasks and specific retained artifacts. The opening roster maps Student 1–4 to full names; the contribution table uses those labels and preserves the original evidence limits. The four case assignments establish preparation coverage only and do not prove authorship, rehearsal or delivery. Day 23 asks the team to review that table together and document participation. This revision does not invent a meeting, assign unsupported contributions or report completion of the confidential course evaluation."
+  },
+  {
+    "kind": "heading",
+    "level": 3,
+    "text": "Exact preserved configuration"
+  },
+  {
+    "kind": "table",
+    "headers": [
+      "Component",
+      "Primary frozen configuration"
+    ],
+    "rows": [
+      [
+        "Input names",
+        "accounts_receivable; asset_growth; roa; accruals"
+      ],
+      [
+        "Preprocessing",
+        "Fitting-row 1st/99th percentile clipping; median imputation with four missingness indicators; StandardScaler"
+      ],
+      [
+        "Logistic",
+        "C=0.01; L2; liblinear; class_weight=None; max_iter=3000; random_state=42"
+      ],
+      [
+        "Forest",
+        "n_estimators=200; max_depth=6; min_samples_leaf=10; max_features=sqrt; class_weight=None; n_jobs=1; random_state=42"
+      ],
+      [
+        "Development folds",
+        "StratifiedGroupKFold: 5 folds; shuffle=True; random_state=42; groups=CIK"
+      ],
+      [
+        "Search and threshold",
+        "Average precision selects hyperparameters; training OOF maximum F1 on the 0.05–0.95 grid selects cutoffs; ties choose the higher cutoff"
+      ],
+      [
+        "Primary cutoffs",
+        "Logistic 0.19; forest 0.17"
+      ],
+      [
+        "Secondary cutoffs",
+        "Logistic 0.3594106014528673; forest 0.3325773185966862; separate capacity sensitivity after earlier blind scoring"
+      ],
+      [
+        "Reference serialization environment",
+        "Verified /usr/bin/python3: Python 3.9.6; numpy 1.26.4; pandas 2.3.3; scikit-learn 1.6.1; use requirements-continuation.txt"
+      ]
+    ],
+    "widths": [
+      1.45,
+      5.35
+    ]
+  },
+  {
+    "kind": "heading",
+    "level": 2,
+    "text": "References"
+  },
+  {
+    "kind": "paragraph",
+    "text": "[1] Beneish, M. D. (1999). The Detection of Earnings Manipulation. Financial Analysts Journal, 55(5), 24–36. https://doi.org/10.2469/faj.v55.n5.2296"
+  },
+  {
+    "kind": "paragraph",
+    "text": "[2] Dechow, P. M., Ge, W., Larson, C. R., and Sloan, R. G. (2011). Predicting Material Accounting Misstatements. Contemporary Accounting Research, 28, 17–82. https://doi.org/10.1111/j.1911-3846.2010.01041.x"
+  },
+  {
+    "kind": "paragraph",
+    "text": "[3] Bao, Y., Ke, B., Li, B., Yu, Y. J., and Zhang, J. (2020). Detecting Accounting Fraud in Publicly Traded U.S. Firms Using a Machine Learning Approach. Journal of Accounting Research, 58, 199–235. https://doi.org/10.1111/1475-679X.12292"
+  },
+  {
+    "kind": "paragraph",
+    "text": "[4] Erratum (2022). Journal of Accounting Research, 60, 1635–1646. Table 1 Panel B. https://doi.org/10.1111/1475-679X.12454"
+  },
+  {
+    "kind": "paragraph",
+    "text": "[5] Breiman, L. (2001). Random Forests. Machine Learning, 45, 5–32. https://doi.org/10.1023/A:1010933404324"
+  },
+  {
+    "kind": "paragraph",
+    "text": "[6] Ergun, Z. E., and Sefer, E. (2025). Financial Statement Fraud Detection via Large Language Models. Intelligent Systems in Accounting, Finance and Management, 32(4), e70021. Publisher abstract/preview only. https://doi.org/10.1002/isaf.70021"
+  },
+  {
+    "kind": "paragraph",
+    "text": "[7] Faculty project handout; Team 5 November 5 workshop photographs; the two Accounting contributors, Accounting M2/M3 Homework, November 12, 2026; team Pre-Thursday Discussion matrix; Accounting_M3_Feature_Decision_Matrix.pdf (separate written candidate decisions). Original files retained in read-only/."
+  }
+]

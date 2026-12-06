@@ -1,0 +1,46 @@
+{
+  "scope": "Transport and execution provenance; not a new model-selection result",
+  "client_date": "2026-12-01",
+  "completed_utc_verbatim": "2026-12-02T05:05:52.361718+00:00",
+  "completed_pst": "2026-12-01T21:05:52.361718-08:00",
+  "vm": "instance-20261124-210821",
+  "zone": "us-central1-c",
+  "vm_last_observed_state": "Stopped",
+  "archive_bytes": 457184,
+  "archive_sha256": "8b55e5796da0b2691018b706b0335ccf0d0f99bb16fe054990b01301d76fabb6",
+  "transport": "SSH terminal capture of 102 marked base64 segments, saved through VS Code, decoded locally; complete archive SHA matches VM",
+  "anomalies": [
+    "Initial VM start failed with generic console error; refreshed retry succeeded.",
+    "SSH upload/download authorization failed; no result inferred from those attempts.",
+    "TextEdit clipboard added blank lines to source; normalized nonblank lines matched before execution; exact executed source downloaded and preserved.",
+    "Large TextEdit capture stalled; successful capture saved via VS Code instead."
+  ],
+  "same_input_parity": {
+    "vm_native_vs_export_all_training_rows": 0.0,
+    "rows": 1309,
+    "local_vs_vm_interface_rows": 30,
+    "local_vs_vm_tolerance": 1e-12
+  },
+  "not_submitted": true,
+  "frozen_models_changed": false,
+  "files": {
+    "development_diagnostics/cloud_trials_20261201/parameter_tuning_C/run.log": "158c13ddb7b28aeaa79cb0988d091603b2a756be2a92464231a964200484f71b",
+    "development_diagnostics/cloud_trials_20261201/parameter_tuning_C/tune_C.py": "56d6ee34d89605f5ad09dd6fe96023222b6462bba51584a1d1982525a5b13721",
+    "development_diagnostics/cloud_trials_20261201/parameter_tuning_C/evidence/model.json": "a157b556b2fb16bb9e38385ea949318bbefa7bf762c60d2ad0c24a6f0fdb7903",
+    "development_diagnostics/cloud_trials_20261201/parameter_tuning_C/evidence/summary.csv": "1feaca45e16b832ddd6de1f82fcc220b4ddd702a01476618be9e4d84e8dddb8f",
+    "development_diagnostics/cloud_trials_20261201/parameter_tuning_C/evidence/nested_predictions.csv": "90d54e50b82230798d7c304ada1b35c9ed4a7867a4f93718c78b4f2666026f13",
+    "development_diagnostics/cloud_trials_20261201/parameter_tuning_C/evidence/interface_probes.csv": "133d4a3ca9cf9bd0bc5740d2ca3d272af07fe2cb9f78eab8f6cd4f3ccc6c81e8",
+    "development_diagnostics/cloud_trials_20261201/parameter_tuning_C/evidence/nested_inner.csv": "bfd78e1f0d77657e4f46f1e6b990383bc0f1e382b26d8a882cc57324b35755e0",
+    "development_diagnostics/cloud_trials_20261201/parameter_tuning_C/evidence/oof_predictions.csv": "6d43ca942a9203fc79062f59092d96a81f1fa91578bf7610d4c76d45c63ee1e1",
+    "development_diagnostics/cloud_trials_20261201/parameter_tuning_C/evidence/export_parity.csv": "433fc93cafe827691daae8451fe91ab25d31c75e766056d9a34a9224e0e53eb5",
+    "development_diagnostics/cloud_trials_20261201/parameter_tuning_C/evidence/nested_splits.csv": "7f2453d9f08952f861f20ec64680ffd87ea9939c7a8500767994c189fb8de7c2",
+    "development_diagnostics/cloud_trials_20261201/parameter_tuning_C/evidence/nested_summary.csv": "bbb514d4ced5d7ac7a673ff0254ecc7ef50bc66706a494b7f4ec94316ed92c7c",
+    "development_diagnostics/cloud_trials_20261201/parameter_tuning_C/evidence/protocol.json": "3eae7ea5497fa3aa1cfae85e9081f40a021f234d786466a371561632c178e2a5",
+    "development_diagnostics/cloud_trials_20261201/parameter_tuning_C/evidence/conditional_intervals.csv": "04788b8b725224b3135ce11948624a5564b2c8f4bf8ba9b5afe940c7576863f4",
+    "development_diagnostics/cloud_trials_20261201/parameter_tuning_C/evidence/interface_predictions.csv": "9a6e697fb9e94554d764572a99e9dbff60f0d36cb0e170bcefc336b18ce5cca8",
+    "development_diagnostics/cloud_trials_20261201/parameter_tuning_C/evidence/nested_choices.csv": "dba713101df169f503c25f619bb25b37ccb8ca129226b25b3b6fc5719a5aaa61",
+    "development_diagnostics/cloud_trials_20261201/parameter_tuning_C/evidence/fold_metrics.csv": "7c07d1d0e38e4b75d75fbf6a0857b752afffa50fd68a7964df94ba77ac5aa945",
+    "development_diagnostics/cloud_trials_20261201/parameter_tuning_C/evidence/Team5_C_Candidate.zip": "144c2e36e821823f75c02cef83e2a54ba3ca3a76b853db6dd3877df39f0b5c05",
+    "development_diagnostics/cloud_trials_20261201/parameter_tuning_C/evidence/receipt.json": "f432f5bc6a6afb11397e55a77a233475131f0d324921f90851ccd08ebfcc890b"
+  }
+}

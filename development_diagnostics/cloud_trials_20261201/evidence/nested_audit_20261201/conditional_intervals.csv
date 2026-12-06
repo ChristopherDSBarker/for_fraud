@@ -1,0 +1,3 @@
+arm,comparator,conditional_low,conditional_high,replicates
+nested_rank_ensemble,reference_forest,-0.03551499786361651,0.047471126424352306,500
+nested_winner,reference_forest,-0.06144293400924885,0.03665278027249191,500

@@ -1,0 +1,5 @@
+{
+  "kind": "Same-runtime deterministic reconstruction of the exact committed folds; compared with saved outer execution counts",
+  "sklearn": "1.7.2",
+  "model_fitting": false
+}

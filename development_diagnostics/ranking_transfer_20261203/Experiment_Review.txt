@@ -1,0 +1,77 @@
+Ranking and temporal-transfer experiment — December 3, 2026 local date
+
+Purpose and status
+This isolated experiment tests attainable development improvements without a
+leaderboard upload, without opening blind inputs, and without changing frozen
+models or predictions. A finite search cannot certify a maximum achievable AP.
+Results are pending until the VM archive is downloaded and independently checked.
+
+What the existing diagnostics establish
+The historical learning-curve endpoint gains from 20% to 100% of fitting firms
+are +0.007732 forest AP and +0.019127 logistic AP, using five reused held-out
+company folds. Intermediate means are uneven, so the data do not establish
+saturation or a stable saturating-curve asymptote. The forest observed pooled
+OOF AP is 0.309926 versus company-shuffle maximum 0.309152 over just 20 draws.
+The plus-one tail fraction is 1/21, not zero. Logistic has 2/20 company-shuffle
+exceedances (plus-one fraction 3/21). These diagnostics do not prove no leakage,
+measure label noise, establish a Bayes limit, or justify a 0.50 ceiling. Apparent
+confident model disagreements are not independently authenticated label errors.
+
+Temporal boundary
+The only labeled development files cover 2009–2018. The declared temporal arms
+fit before 2017 and test 2017, then fit before 2018 and test 2018, removing every
+test company from fitting data. A labeled 2019 test is unavailable. The year mix
+of all competition inputs cannot identify the unreleased public subset's mix,
+and differences between development and public AP cannot be attributed mostly
+to time from those aggregate numbers. No blind feature shift inspection or
+hidden-label tuning enters this experiment.
+
+Fixed comparison
+The pool has 21 base configurations and 23 recipes. It compares the exact P5_10
+seven-field representation and the five-whole-company bootstrap blend against
+XGBoost binary, MAP and pairwise objectives, LightGBM binary and LambdaRank,
+three-year recency weighting, ratio inputs, fitting-only industry indicators,
+peer median deltas, and two fixed blends. Global-query ranking targets one
+fitting-population list. Industry-year query variants optimize within-query
+ordering and need not improve global AP. LambdaRank is not an AP objective.
+Missing financial values remain NaN, with missing indicators. No t-1 feature is
+fabricated, no missing history is zero-filled, and supplied fields stay unchanged.
+All transformations and empirical blend references are learned on fitting rows.
+
+Selection and gate
+Two repetitions of five company-separated outer folds evaluate the fixed inner
+selection procedure. Three inner grouped folds choose by mean fold AP. Primary
+mean outer-fold AP avoids comparing arbitrary raw rank/probability scales across
+folds. The saved pooled score AP is only descriptive and can mix incompatible
+selector score scales. Individual-arm results are exploratory best-of-search
+comparisons. Promotion requires the nested selector's one-sided adjusted lower
+paired whole-company bootstrap bound above zero against both P5_10 and prob_bag,
+with no mean outer-fold AUROC or mean temporal AP decline against either. Each
+comparison uses alpha .025, familywise .05 across two declared comparisons.
+Intervals condition on fitted scores and omit retraining uncertainty and all
+historical adaptation. Four thousand bootstrap draws offer limited tail precision.
+A separate five-fold development selection chooses a final exploratory recipe;
+it does not make that recipe independently validated by the selector's result.
+
+Compute boundaries
+Google Cloud displayed $48.35 available credits before startup. The same stopped
+4-vCPU e2-standard-4 VM retained its one-hour maximum duration with Stop action.
+A guest shutdown was scheduled for December 4 at 07:52:33 UTC. The search launched
+at 07:12:35 UTC with a 1,500-second job budget and 1,560-second external timeout.
+The conservative session allowance is $1; actual billing can lag usage. A new
+Python environment isolates XGBoost CPU and LightGBM. The first synthetic dry
+run exposed a missing OpenMP loader name. System package installation was not
+available; the existing runtime bundled by the official XGBoost CPU wheel was
+resolved within the user's experiment directory, without changing privileges or
+system package policy. All 21 model-family dry runs then passed. A source patch
+before any real-data search preserved raw individual rankings and bounded ranking
+truncation cost; both pre/post hashes are retained. No substantive settings are
+changed in response to outer or temporal results.
+
+Deliverables
+The completed archive will include executed source, prelaunch changes, exact
+library versions, grouped fit/test identifiers, per-row OOF arrays, temporal
+scores, selection records, bootstrap receipts and locally reusable estimators.
+Native-library exploratory estimators are not official competition adapters.
+Scoring outputs ranking_score, which may be unbounded for a ranker. No new public
+score, statistical improvement, calibrated probability or ceiling is asserted.

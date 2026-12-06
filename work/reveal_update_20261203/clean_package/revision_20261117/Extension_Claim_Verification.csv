@@ -1,0 +1,11 @@
+claim_area,statement_or_question,verified_location,verified,remaining_limit
+Architecture,Temporal MD&A embeddings with LSTM plus word-frequency trajectories and financial ratios,Publisher abstract and first-page preview,YES,Detailed implementation remains outside accessible preview
+Period,1995–2024,Publisher abstract,YES,Sample counts and split counts not established
+Text,MD&A sections of corporate disclosures,Publisher abstract,YES,Exact form selection and versioning not established
+Embedding families,"FinBERT, FinLlama, FinGPT",Publisher abstract,YES,Exact variants/training details not established
+Benchmark families,"ML methods, deep time-series models, word-frequency approaches",Publisher abstract,SOURCE_LIMITED,Named complete benchmark set not verified
+Claimed improvement,Average improvement reported,Publisher abstract,SOURCE_LIMITED,"No exact metric, amount or per-benchmark comparison verified"
+Metrics and tables,AUC/accuracy/F1 values and exact comparison table,"Publisher access-options view through PLU library route, public Wiley abstract and ResearchGate publisher first-page preview; checked 2026-12-01",NO,No experimental-results section or metric-specific comparison obtained in these checks. Institutional route displayed access options. Catalogue open-access metadata and a preview are not proof of full-text retrieval; no metric or magnitude inferred.
+Label source,Exact enforcement/outcome construction,Not established by accessible preview,NO,Do not assume it matches AAER_related
+Sample and separation,Sample counts and train/validation/test protocol,Not established by accessible preview,NO,Full-paper check remains incomplete
+Joint extension judgment,Retain numerical models; narrative/LLM analysis remains future work,User confirmation 2026-12-03; content_revision_20261118/joint_extension_judgment_20261203.json,USER_CONFIRMED,User attests team decision because submission is tied to leaderboard; original decision date and individual participants unspecified. No new meeting inferred.

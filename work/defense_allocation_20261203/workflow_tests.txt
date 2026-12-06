@@ -1,0 +1,8 @@
+................
+----------------------------------------------------------------------
+Ran 16 tests in 0.493s
+
+OK
+Created frozen artifact set; never modify it after blind submission.
+Predictions preserved with local hash/timestamp; external submission is not asserted.
+Reveal evaluated using preserved predictions. No fitting or tuning executed.

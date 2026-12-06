@@ -1,0 +1,9 @@
+{
+  "criteria": 72,
+  "accounting_rows": 35,
+  "cs_rows": 37,
+  "score_assigned": false,
+  "grade_estimate_assigned": false,
+  "source_arithmetic_note": "Accounting Feature section printed total is 25, while listed line points sum to 23. Do not silently change rubric or infer a final grade.",
+  "completion_rule": "Written/code evidence is distinct from source verification, actual submission, genuine reveal and final defense. No full-project completion asserted."
+}

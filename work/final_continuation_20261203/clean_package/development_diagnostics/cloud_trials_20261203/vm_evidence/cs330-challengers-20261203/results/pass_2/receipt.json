@@ -1,0 +1,56 @@
+{
+  "batch": 2,
+  "trials_completed": 30,
+  "fold_fits": 750,
+  "best": {
+    "trial": "P2_16",
+    "ap": 0.333582520555651,
+    "auroc": 0.5809961145578744,
+    "seconds": 2.793881634999991
+  },
+  "comparisons": {
+    "B29": {
+      "baseline_ap": 0.3551689267806645,
+      "baseline_auroc": 0.5931249608322366,
+      "ap_gain": -0.021586406225013455,
+      "adjusted_lower": null,
+      "upper_975": null,
+      "gate": false
+    },
+    "frozen_forest": {
+      "baseline_ap": 0.3194444938825896,
+      "baseline_auroc": 0.554074074074074,
+      "ap_gain": 0.01413802667306141,
+      "adjusted_lower": -0.02861330847282836,
+      "upper_975": 0.03999670219835733,
+      "gate": false
+    }
+  },
+  "eligible_for_submission": false,
+  "specification": {
+    "trial": "P2_16",
+    "batch": 2,
+    "fields": [
+      "accounts_receivable",
+      "asset_growth",
+      "roa",
+      "accruals"
+    ],
+    "mode": "raw",
+    "indicators": true,
+    "params": {
+      "learning_rate": 0.08,
+      "max_iter": 150,
+      "max_leaf_nodes": 15,
+      "max_depth": 2,
+      "min_samples_leaf": 60,
+      "l2_regularization": 10.0,
+      "class_weight": null,
+      "early_stopping": false,
+      "random_state": 42
+    }
+  },
+  "frozen_models_changed": false,
+  "blind_data_opened": false,
+  "completed_utc": "2026-12-03T10:14:04.675554+00:00"
+}

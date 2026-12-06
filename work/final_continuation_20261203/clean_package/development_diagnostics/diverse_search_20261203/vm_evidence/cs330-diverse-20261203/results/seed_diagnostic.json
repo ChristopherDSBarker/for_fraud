@@ -1,0 +1,4 @@
+{
+  "max_abs_difference": 0.0,
+  "meaning": "Seed-only fitting is not assumed to diversify the HGB. Company bootstrap supplies actual sample variation."
+}

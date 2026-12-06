@@ -1,0 +1,441 @@
+{
+  "source": "/Users/songsidiya/Documents/CS330/collab_research_ais_x_ai_ml/Account_CS_data/train.csv",
+  "source_sha256": "75a6c92670ec336dc8509e81e670daebeebbe6d7d06c2ce9920a3843fd611441",
+  "n_rows": 1309,
+  "n_columns": 39,
+  "positive_labels": 324,
+  "positive_share": 0.2475171886936593,
+  "feature_vector_shape": [
+    31,
+    1309
+  ],
+  "chosen_k": 3,
+  "seed": 16,
+  "n_init": 30,
+  "features": [
+    "revenue",
+    "accounts_receivable",
+    "inventory",
+    "total_assets",
+    "current_assets",
+    "current_liabilities",
+    "total_liabilities",
+    "equity",
+    "net_income",
+    "operating_cash_flow",
+    "gross_profit",
+    "cost_of_revenue",
+    "cash",
+    "long_term_debt",
+    "total_debt",
+    "revenue_growth",
+    "asset_growth",
+    "receivables_growth",
+    "inventory_growth",
+    "receivables_to_revenue",
+    "inventory_to_sales",
+    "cfo_to_net_income",
+    "gross_margin",
+    "roa",
+    "leverage",
+    "current_ratio",
+    "gross_margin_change",
+    "roa_change",
+    "leverage_change",
+    "current_ratio_change",
+    "accruals"
+  ],
+  "constant_features": [],
+  "cluster_summary": [
+    {
+      "cluster": 1,
+      "n_features": 12,
+      "features": "revenue, accounts_receivable, inventory, total_assets, current_assets, current_liabilities, equity, gross_profit, cost_of_revenue, cash, long_term_debt, total_debt"
+    },
+    {
+      "cluster": 2,
+      "n_features": 16,
+      "features": "total_liabilities, net_income, operating_cash_flow, revenue_growth, asset_growth, receivables_growth, inventory_growth, cfo_to_net_income, roa, leverage, current_ratio, gross_margin_change, roa_change, leverage_change, current_ratio_change, accruals"
+    },
+    {
+      "cluster": 3,
+      "n_features": 3,
+      "features": "receivables_to_revenue, inventory_to_sales, gross_margin"
+    }
+  ],
+  "k_comparison": [
+    {
+      "K": 2,
+      "silhouette": 0.32746324635512847,
+      "inertia": 24293.699554773797,
+      "cluster_sizes": "19, 12"
+    },
+    {
+      "K": 3,
+      "silhouette": 0.3854833353726561,
+      "inertia": 20497.926884118962,
+      "cluster_sizes": "16, 12, 3"
+    },
+    {
+      "K": 4,
+      "silhouette": 0.3905629474666171,
+      "inertia": 18835.477864605004,
+      "cluster_sizes": "12, 10, 6, 3"
+    },
+    {
+      "K": 5,
+      "silhouette": 0.39813105933844795,
+      "inertia": 17175.73237069754,
+      "cluster_sizes": "12, 8, 4, 4, 3"
+    },
+    {
+      "K": 6,
+      "silhouette": 0.40386696775949765,
+      "inertia": 15660.43992011855,
+      "cluster_sizes": "12, 7, 4, 3, 3, 2"
+    },
+    {
+      "K": 7,
+      "silhouette": 0.4059751425786712,
+      "inertia": 14239.409883939265,
+      "cluster_sizes": "12, 6, 4, 3, 3, 2, 1"
+    },
+    {
+      "K": 8,
+      "silhouette": 0.41071249530613896,
+      "inertia": 12701.223279578671,
+      "cluster_sizes": "12, 4, 3, 3, 3, 2, 2, 2"
+    }
+  ],
+  "stability": [
+    {
+      "seed": 7,
+      "adjusted_rand_index_vs_seed_16": 0.8456265744917687
+    },
+    {
+      "seed": 42,
+      "adjusted_rand_index_vs_seed_16": 1.0
+    }
+  ],
+  "shortlist": [
+    {
+      "feature": "total_assets",
+      "cluster": 1,
+      "pearson_r": 0.09164563358454501,
+      "abs_r": 0.09164563358454501,
+      "n_pairs": 1305,
+      "n_missing": 4,
+      "missing_pct": 0.30557677616501144,
+      "reason_or_accounting_question": "Very low missingness; useful size measure. Ask: size proxy or reporting-risk signal?",
+      "status": "Preliminary; discuss with Accounting"
+    },
+    {
+      "feature": "operating_cash_flow",
+      "cluster": 2,
+      "pearson_r": 0.07816415553724244,
+      "abs_r": 0.07816415553724244,
+      "n_pairs": 1290,
+      "n_missing": 19,
+      "missing_pct": 1.4514896867838043,
+      "reason_or_accounting_question": "Low missingness; cash-generation measure. Ask: size/industry effect and relation to earnings?",
+      "status": "Preliminary; discuss with Accounting"
+    },
+    {
+      "feature": "gross_margin",
+      "cluster": 3,
+      "pearson_r": -0.02488812127581072,
+      "abs_r": 0.02488812127581072,
+      "n_pairs": 773,
+      "n_missing": 536,
+      "missing_pct": 40.947288006111535,
+      "reason_or_accounting_question": "Largest |r| in this cluster but weak and highly incomplete. Verify definition, outliers and industry effects.",
+      "status": "Preliminary; discuss with Accounting"
+    }
+  ],
+  "correlations": [
+    {
+      "feature": "long_term_debt",
+      "cluster": 1,
+      "pearson_r": 0.1090372214464554,
+      "abs_r": 0.1090372214464554,
+      "n_pairs": 739,
+      "n_missing": 570,
+      "missing_pct": 43.544690603514134
+    },
+    {
+      "feature": "total_debt",
+      "cluster": 1,
+      "pearson_r": 0.09204908095791456,
+      "abs_r": 0.09204908095791456,
+      "n_pairs": 801,
+      "n_missing": 508,
+      "missing_pct": 38.80825057295645
+    },
+    {
+      "feature": "total_assets",
+      "cluster": 1,
+      "pearson_r": 0.09164563358454501,
+      "abs_r": 0.09164563358454501,
+      "n_pairs": 1305,
+      "n_missing": 4,
+      "missing_pct": 0.30557677616501144
+    },
+    {
+      "feature": "equity",
+      "cluster": 1,
+      "pearson_r": 0.07481431245953829,
+      "abs_r": 0.07481431245953829,
+      "n_pairs": 1273,
+      "n_missing": 36,
+      "missing_pct": 2.750190985485103
+    },
+    {
+      "feature": "cost_of_revenue",
+      "cluster": 1,
+      "pearson_r": 0.07149817978734373,
+      "abs_r": 0.07149817978734373,
+      "n_pairs": 794,
+      "n_missing": 515,
+      "missing_pct": 39.34300993124523
+    },
+    {
+      "feature": "revenue",
+      "cluster": 1,
+      "pearson_r": 0.06506271896107053,
+      "abs_r": 0.06506271896107053,
+      "n_pairs": 1192,
+      "n_missing": 117,
+      "missing_pct": 8.938120702826586
+    },
+    {
+      "feature": "gross_profit",
+      "cluster": 1,
+      "pearson_r": 0.064894159435731,
+      "abs_r": 0.064894159435731,
+      "n_pairs": 824,
+      "n_missing": 485,
+      "missing_pct": 37.05118411000764
+    },
+    {
+      "feature": "inventory",
+      "cluster": 1,
+      "pearson_r": 0.06481288581173818,
+      "abs_r": 0.06481288581173818,
+      "n_pairs": 707,
+      "n_missing": 602,
+      "missing_pct": 45.98930481283423
+    },
+    {
+      "feature": "cash",
+      "cluster": 1,
+      "pearson_r": 0.06455832531785329,
+      "abs_r": 0.06455832531785329,
+      "n_pairs": 1196,
+      "n_missing": 113,
+      "missing_pct": 8.632543926661572
+    },
+    {
+      "feature": "current_assets",
+      "cluster": 1,
+      "pearson_r": 0.06241439451563105,
+      "abs_r": 0.06241439451563105,
+      "n_pairs": 1096,
+      "n_missing": 213,
+      "missing_pct": 16.27196333078686
+    },
+    {
+      "feature": "current_liabilities",
+      "cluster": 1,
+      "pearson_r": 0.06170767075270046,
+      "abs_r": 0.06170767075270046,
+      "n_pairs": 1091,
+      "n_missing": 218,
+      "missing_pct": 16.653934300993125
+    },
+    {
+      "feature": "accounts_receivable",
+      "cluster": 1,
+      "pearson_r": 0.060006931314165284,
+      "abs_r": 0.060006931314165284,
+      "n_pairs": 891,
+      "n_missing": 418,
+      "missing_pct": 31.932773109243694
+    },
+    {
+      "feature": "total_liabilities",
+      "cluster": 2,
+      "pearson_r": 0.09485808693627792,
+      "abs_r": 0.09485808693627792,
+      "n_pairs": 1002,
+      "n_missing": 307,
+      "missing_pct": 23.45301757066463
+    },
+    {
+      "feature": "operating_cash_flow",
+      "cluster": 2,
+      "pearson_r": 0.07816415553724244,
+      "abs_r": 0.07816415553724244,
+      "n_pairs": 1290,
+      "n_missing": 19,
+      "missing_pct": 1.4514896867838043
+    },
+    {
+      "feature": "inventory_growth",
+      "cluster": 2,
+      "pearson_r": 0.07258799544075975,
+      "abs_r": 0.07258799544075975,
+      "n_pairs": 629,
+      "n_missing": 680,
+      "missing_pct": 51.94805194805194
+    },
+    {
+      "feature": "roa",
+      "cluster": 2,
+      "pearson_r": -0.06982816561236088,
+      "abs_r": 0.06982816561236088,
+      "n_pairs": 1260,
+      "n_missing": 49,
+      "missing_pct": 3.7433155080213902
+    },
+    {
+      "feature": "asset_growth",
+      "cluster": 2,
+      "pearson_r": 0.05876312597294017,
+      "abs_r": 0.05876312597294017,
+      "n_pairs": 1159,
+      "n_missing": 150,
+      "missing_pct": 11.459129106187929
+    },
+    {
+      "feature": "current_ratio",
+      "cluster": 2,
+      "pearson_r": -0.05707060644867909,
+      "abs_r": 0.05707060644867909,
+      "n_pairs": 1078,
+      "n_missing": 231,
+      "missing_pct": 17.647058823529413
+    },
+    {
+      "feature": "roa_change",
+      "cluster": 2,
+      "pearson_r": 0.05163247469819757,
+      "abs_r": 0.05163247469819757,
+      "n_pairs": 1111,
+      "n_missing": 198,
+      "missing_pct": 15.126050420168067
+    },
+    {
+      "feature": "receivables_growth",
+      "cluster": 2,
+      "pearson_r": 0.050932848543420534,
+      "abs_r": 0.050932848543420534,
+      "n_pairs": 787,
+      "n_missing": 522,
+      "missing_pct": 39.877769289533994
+    },
+    {
+      "feature": "net_income",
+      "cluster": 2,
+      "pearson_r": -0.04267775100111582,
+      "abs_r": 0.04267775100111582,
+      "n_pairs": 1265,
+      "n_missing": 44,
+      "missing_pct": 3.361344537815126
+    },
+    {
+      "feature": "accruals",
+      "cluster": 2,
+      "pearson_r": 0.0378001142336029,
+      "abs_r": 0.0378001142336029,
+      "n_pairs": 1248,
+      "n_missing": 61,
+      "missing_pct": 4.660045836516425
+    },
+    {
+      "feature": "gross_margin_change",
+      "cluster": 2,
+      "pearson_r": 0.033396268391582634,
+      "abs_r": 0.033396268391582634,
+      "n_pairs": 732,
+      "n_missing": 577,
+      "missing_pct": 44.0794499618029
+    },
+    {
+      "feature": "leverage",
+      "cluster": 2,
+      "pearson_r": -0.03262814170272431,
+      "abs_r": 0.03262814170272431,
+      "n_pairs": 800,
+      "n_missing": 509,
+      "missing_pct": 38.8846447669977
+    },
+    {
+      "feature": "leverage_change",
+      "cluster": 2,
+      "pearson_r": 0.029670817758344393,
+      "abs_r": 0.029670817758344393,
+      "n_pairs": 702,
+      "n_missing": 607,
+      "missing_pct": 46.37127578304049
+    },
+    {
+      "feature": "revenue_growth",
+      "cluster": 2,
+      "pearson_r": -0.021475027435814573,
+      "abs_r": 0.021475027435814573,
+      "n_pairs": 1009,
+      "n_missing": 300,
+      "missing_pct": 22.918258212375857
+    },
+    {
+      "feature": "cfo_to_net_income",
+      "cluster": 2,
+      "pearson_r": 0.020029377472174998,
+      "abs_r": 0.020029377472174998,
+      "n_pairs": 1252,
+      "n_missing": 57,
+      "missing_pct": 4.354469060351414
+    },
+    {
+      "feature": "current_ratio_change",
+      "cluster": 2,
+      "pearson_r": -0.010976969690753305,
+      "abs_r": 0.010976969690753305,
+      "n_pairs": 960,
+      "n_missing": 349,
+      "missing_pct": 26.661573720397254
+    },
+    {
+      "feature": "gross_margin",
+      "cluster": 3,
+      "pearson_r": -0.02488812127581072,
+      "abs_r": 0.02488812127581072,
+      "n_pairs": 773,
+      "n_missing": 536,
+      "missing_pct": 40.947288006111535
+    },
+    {
+      "feature": "receivables_to_revenue",
+      "cluster": 3,
+      "pearson_r": -0.021300828535456364,
+      "abs_r": 0.021300828535456364,
+      "n_pairs": 818,
+      "n_missing": 491,
+      "missing_pct": 37.50954927425516
+    },
+    {
+      "feature": "inventory_to_sales",
+      "cluster": 3,
+      "pearson_r": -0.001066266454154988,
+      "abs_r": 0.001066266454154988,
+      "n_pairs": 668,
+      "n_missing": 641,
+      "missing_pct": 48.96867838044309
+    }
+  ],
+  "versions": {
+    "numpy": "2.4.2",
+    "pandas": "3.0.3",
+    "scikit_learn": "1.9.1"
+  }
+}

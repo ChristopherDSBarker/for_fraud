@@ -1,0 +1,22 @@
+test_block_shuffle_preserves_whole_equal_length_sequences (test_diagnose_performance.DiagnosticDesignTests) ... ok
+test_saved_run_has_declared_repeats_and_company_learning_design (test_diagnose_performance.DiagnosticDesignTests) ... ok
+test_both_releases_write_traceable_results_without_loading_or_fitting_models (test_evaluate_preserved_blind.PreservedBlindEvaluationTests) ... ok
+test_changed_scores_and_binary_flags_are_rejected (test_evaluate_preserved_blind.PreservedBlindEvaluationTests) ... ok
+test_missing_duplicate_and_invalid_outcomes_are_rejected (test_evaluate_preserved_blind.PreservedBlindEvaluationTests) ... ok
+test_no_alert_precision_is_undefined (test_evaluate_preserved_blind.PreservedBlindEvaluationTests) ... ok
+test_shuffled_broader_release_preserves_fixed_population_and_counts (test_evaluate_preserved_blind.PreservedBlindEvaluationTests) ... ok
+test_single_class_results_report_undefined_metrics_without_inventing_cases (test_evaluate_preserved_blind.PreservedBlindEvaluationTests) ... ok
+test_blind_comparison_rejects_different_populations_and_development_overlap (test_verify_saved_work.PreservedEvidenceTests) ... ok
+test_challenger_export_rejects_corruption_and_path_escape (test_verify_saved_work.PreservedEvidenceTests) ... ok
+test_changed_model_and_changed_cutoff_are_rejected (test_verify_saved_work.PreservedEvidenceTests) ... ok
+test_later_vm_inventory_rejects_changed_evidence_and_path_escape (test_verify_saved_work.PreservedEvidenceTests) ... ok
+test_public_receipt_rejects_a_changed_candidate (test_verify_saved_work.PreservedEvidenceTests) ... ok
+test_rubric_map_rejects_missing_rows_and_broken_evidence_links (test_verify_saved_work.PreservedEvidenceTests) ... ok
+test_slide_order_and_namespace_uris_support_nonstandard_parts (test_verify_saved_work.PreservedEvidenceTests) ... ok
+test_valid_zip_cannot_hide_blank_notes_or_inconsistent_slide_content (test_verify_saved_work.PreservedEvidenceTests) ... ok
+test_vm_inventory_rejects_path_escape (test_verify_saved_work.PreservedEvidenceTests) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.208s
+
+OK

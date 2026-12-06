@@ -1,0 +1,24 @@
+test_all_missing_fit_feature_rejected (test_risk_workflow.RiskWorkflowTests) ... ok
+test_duplicates_rejected (test_risk_workflow.RiskWorkflowTests) ... ok
+test_exact_lag_skips_nonconsecutive_years_and_never_copies_Y (test_risk_workflow.RiskWorkflowTests) ... ok
+test_extra_outcome_and_reordered_columns_cannot_change_X (test_risk_workflow.RiskWorkflowTests) ... ok
+test_freeze_requires_explicit_evidence_for_all_decisions (test_risk_workflow.RiskWorkflowTests) ... ok
+test_group_folds_are_disjoint_cover_every_row_once (test_risk_workflow.RiskWorkflowTests) ... ok
+test_heldout_transform_cannot_change_training_statistics (test_risk_workflow.RiskWorkflowTests) ... ok
+test_infinite_values_become_missing_not_extreme_finite (test_risk_workflow.RiskWorkflowTests) ... ok
+test_isolated_synthetic_freeze_predict_reveal_preserves_models (test_risk_workflow.RiskWorkflowTests) ... ok
+test_metrics_counts_and_threshold_rule (test_risk_workflow.RiskWorkflowTests) ... ok
+test_name_selection_rejects_missing (test_risk_workflow.RiskWorkflowTests) ... ok
+test_no_blind_read_before_freeze (test_risk_workflow.RiskWorkflowTests) ... ok
+test_numeric_strings_rejected (test_risk_workflow.RiskWorkflowTests) ... ok
+test_protected_output_rejected (test_risk_workflow.RiskWorkflowTests) ... ok
+test_serialized_pipeline_and_column_order (test_risk_workflow.RiskWorkflowTests) ... ok
+test_unconfirmed_override_retains_timing_check (test_risk_workflow.RiskWorkflowTests) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.688s
+
+OK
+Created frozen artifact set; never modify it after blind submission.
+Predictions preserved with local hash/timestamp; external submission is not asserted.
+Reveal evaluated using preserved predictions. No fitting or tuning executed.

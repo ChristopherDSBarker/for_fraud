@@ -1,0 +1,4 @@
+feature,cluster,pearson_r,abs_r,n_pairs,n_missing,missing_pct,reason_or_accounting_question,status
+total_assets,1,0.09164563358454501,0.09164563358454501,1305,4,0.30557677616501144,Very low missingness; useful size measure. Ask: size proxy or reporting-risk signal?,Preliminary; discuss with Accounting
+operating_cash_flow,2,0.07816415553724244,0.07816415553724244,1290,19,1.4514896867838043,Low missingness; cash-generation measure. Ask: size/industry effect and relation to earnings?,Preliminary; discuss with Accounting
+gross_margin,3,-0.02488812127581072,0.02488812127581072,773,536,40.947288006111535,"Largest |r| in this cluster but weak and highly incomplete. Verify definition, outliers and industry effects.",Preliminary; discuss with Accounting

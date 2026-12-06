@@ -1,0 +1,81 @@
+# Financial reporting risk project
+
+For the final defense, open [Final_Presentation.pptx](submission/Final_Presentation.pptx). Its visible slides explain the study, results, definitions and limitations without requiring Notes view. Speaker notes add the complete MEAL speaking script for rehearsal. The same script, rehearsal sequence and 16 Q&A answers are inside [Milestone_7_Integrated_Defense.ipynb](write_up/Milestone_7_Integrated_Defense.ipynb). No separate script file is needed.
+
+Start the supporting study overview with [milestone_all.ipynb](write_up/milestone_all.ipynb). It contains the study's findings, full candidate-decision table, validation metrics and confusion counts, worked validation cases, contribution record, confirmed team recommendation and embedded figures. Reading it does not require opening another notebook or evidence file.
+
+The faculty handout at reference/CS_Accounting_Project_Handoutv2.pdf is the requirements authority. It specifies one integrated report package and one joint presentation. The seven detailed milestone notebooks retain the underlying work; they are checkpoints and supporting analysis, not seven additional final submissions.
+
+## Current scope
+
+M1–M4 contain the supplied-data analyses with documented provenance/timing limits. M5 has verified models and thresholds plus a participant-confirmed recommendation to retain the numerical submission and reserve narrative/LLM analysis for future work; exact extension benchmark/metric findings remain unverified. M6A preserves predictions for 339 observations per release. M6B has a genuine aggregate competition reveal; frozen-pair evaluation and row-level blind cases await labels. current labeled error analysis is explicitly EVIDENCED — substituted (validation), without claiming a faculty waiver or predicting grades.
+
+Existing collaboration is recorded. No new meeting, second graded collaboration artifact or replacement release is required by this review. The refreshed deck has 28 populated slides. The integrated report and slides include the December 1 A/B/C batches and the December 3 150-trial search. All 150 candidates failed the predeclared promotion gate. The best AP was 0.3622 against matched B29 0.3552. The later exploratory five-candidate evaluation gave P5_10 public AP 0.3515 versus B29 0.3474 on 302 rows (+0.0041). The December 3 morning dashboard showed rank 1 of 11 teams; the leaderboard checked at 5:26 PM PST shows rank 2 of 12 behind Team 7 at 0.3633. This dated public result does not overturn the failed development uncertainty gate. The frozen project pair remains unchanged. Exact Ergun–Sefer benchmark numbers remain unverified; reproducibility/Ergun_Sefer_Source_Status.json records the primary-source access limit.
+
+## Where things belong
+
+| Location | Role |
+| --- | --- |
+| write_up/ | One overview, seven detailed notebooks and existing report/deck working exports |
+| submission/ | Existing final-export copies and generated support ZIPs |
+| Account_CS_data/, read-only/, reference/ | Supplied inputs, collaboration/bonus records and authority; preserve their contents |
+| artifacts/, completion_m4_m7/, revision_20261117/, development_diagnostics/, reproducibility/ | Existing executable support, preserved releases, results and verification; stable paths support reproducibility |
+| archive/ | Superseded work and the five older optional root profiling exports; retained, not deleted |
+
+The unchanged support layout avoids breaking fitted-artifact and notebook references. Extra analysis remains available, but the reader's entry point is the overview. Source_Code.zip and Supporting_Artifacts.zip are generated snapshots; extract them together and edit working files, not ZIP members.
+
+## Verify the saved work
+
+Run from the project root in the pinned environment:
+
+```sh
+/usr/bin/python3 -B reproducibility/check_environment.py --strict
+/usr/bin/python3 -B reproducibility/verify_saved_work.py
+```
+
+After notebook-only edits, refresh supporting packages while preserving the report/deck:
+
+```sh
+/usr/bin/python3 -B reproducibility/refresh_submission.py --preserve-final-exports
+```
+
+If genuine outcomes are released, the existing complete_reveal.py workflow remains unchanged, and M6 documents the saved-score evaluator. Keep the original release primary and the capacity sensitivity secondary; do not select or alter either using revealed outcomes. Conditional continuation is part of the same project.
+
+## Read or verify the latest VM result locally
+
+The overview, M5 and integrated M7 manuscript contain the full methods, pass table and decision inline. The 150 trials used only training data. Their raw OOF arrays, folds, logs and executed source are preserved under development_diagnostics/cloud_trials_20261203/vm_evidence/. The readable score export has 994,840 rows and exact raw-score parity.
+
+```sh
+/usr/bin/python3 -B development_diagnostics/cloud_trials_20261203/verify_vm_results.py --evidence development_diagnostics/cloud_trials_20261203/vm_evidence/cs330-challengers-20261203
+/usr/bin/python3 -B reproducibility/verify_saved_work.py
+```
+
+After reviewed report/deck exports change, run reproducibility/refresh_submission.py without --preserve-final-exports to refresh both final copies and ZIPs. Extract Source_Code.zip and Supporting_Artifacts.zip together. VM search source and tests belong in Source_Code.zip; raw arrays, score export and receipts belong in Supporting_Artifacts.zip. The VM was verified stopped after transfer, and this documentation refresh requires no cloud compute.
+
+## Keep the active handoff small
+
+The two handout deliverables are the integrated report package and the joint deck. Use submission/ for the handoff and write_up/ for editable working sources. Milestones are supporting checkpoints. archive/, work/ and tmp/ contain historical or build material, not additional deliverables; they are excluded from the handoff. They remain preserved under the no-deletion instruction. Do not duplicate the script into another guide or create a replacement model for the defense.
+
+The older completion_m4_m7/Financial_Reporting_Risk_Defense_Draft.pptx is historical preparation. The current handoff deck is submission/Final_Presentation.pptx. Use its Notes view for the complete script rather than opening older draft decks found by a broad filename search.
+
+## Latest competition result and construction comparison
+
+The overview, M5 and integrated report explain how P5_10 differs from December 1 B29 and the frozen pair. B29 and P5_10 both use histogram gradient boosting. P5_10 changes the additional inputs to revenue, leverage and gross-margin change, uses training-derived percentile ranks and native missing-value branches, and changes the tree settings. Missing-value flags already existed in the frozen models. The observed public AP gain belongs to the complete configuration; individual changes were not isolated. All five actual results and hash checks are saved in competition_submission/top5_20261203/Submission_Results.json. No VM was started for the final local fits or this documentation update.
+
+## One error explanation per student
+
+The opening group-members blocks in write_up define Student 1–4. The overview, M6 and M7 now assign each student a distinct actual false-positive or false-negative validation case, with the fixed score/cutoff, accounting explanation, legitimate alternative and evidence limits stated inline. Slides 14–17 carry case-preparation coverage; slide 22 summarizes it. Speaking roles remain unassigned and do not prevent continued work. Correct TP/TN examples remain supplementary. This is preparation, not evidence of completed speaking or genuine blind-case analysis. Group names are confined to the opening attribution blocks of the write-up documents; body assignments use student labels.
+
+## Aggregate reveal and Day 23 update
+
+The leaderboard provides a genuine aggregate blind reveal for the competition candidate P5_10. Its completed December 3 evaluation reports AP 0.3515, AUROC 0.6425, precision 0.2692, recall 0.0921 and F1 0.1373 on 302 hidden public rows, using the service cutoff 0.5 for classification metrics. The execution processed 606 inputs. The supplied blind files contain 339 and 267 rows, which sum to 606; matching counts alone do not establish the server's exact row membership. This external result supports aggregate evaluation while row identities and private-subset outcomes remain unavailable.
+
+M6 now contains the completed blind scoring and its aggregate leaderboard reveal, with explicit model and population limits. P5_10 is a separate boosted-tree candidate, so these metrics cannot be assigned to the sealed logistic/forest pair or its 339 preserved predictions. Row-level blind TP/FP/FN/TN examples and a direct blind comparison of those two frozen classifiers remain unverified. The four assigned validation errors remain labeled validation illustrations. The aggregate reveal therefore supplies partial M6B evidence without inventing row labels, claiming full rubric completion or changing any frozen model after reveal.
+
+The later December 3 diversified VM experiment compared 12 fixed model configurations and six fixed blends on the combined 1,586-row train/validation population (400 positives, 1,028 companies). Two repeats of five outer company-separated folds evaluated selection using three inner folds. Every transform learned from fitting rows only. The best fixed outer arm, prob_bag, averaged P5_10 with five whole-company bootstrap HGB fits and achieved mean pooled AP 0.4177 versus matched P5_10 0.4089. Its post-hoc paired interval for the +0.0089 difference was [-0.0013, 0.0180], so improvement remains unestablished. This development AP is not a public score and this blend has not been submitted or adopted.
+
+Day 23 reinforces the handout's evidence-based defense: keep companies separate, fit preprocessing only on fitting rows, compare candidates on the same folds, retain unsuccessful experiments, and distinguish AP from trapezoidal PR-AUC. Its neural-network notebook is an optional project resource, not a requirement to replace the frozen models or claim an unrun neural network. The presentation guidance allocates 12 minutes to the talk and 3 minutes to Q&A, with every member participating. The prepared route uses slides 1, 2, 5, 8, 10, 14, 15, 16, 17, 21, 22 and 23; the other slides support Q&A. Speaker allocation and live rehearsal remain team actions, not prerequisites for preparing the work. The competition freeze is December 7, 2026 at 11:59 PM PST, distinct from the handout's provisional milestone schedule.
+
+The public metric derivation is recorded in competition_submission/top5_20261203/Aggregate_Reveal_Verification.json. The complete confusion table and interpretation appear in M6, the overview, and the report. Run python3 -B reproducibility/verify_saved_work.py to verify saved evidence.
+
+The protected artifacts/milestone_status.json remains a historical preservation snapshot. Read the current aggregate-reveal section above and its verification receipt for the updated interpretation.

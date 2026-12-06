@@ -1,0 +1,165 @@
+December 3, 2026 integrated package refresh
+
+What changed and why
+The existing report and deck now expose the completed VM research to a reader
+without requiring them to discover an experiment folder. The report is 14 pages.
+The deck is 28 slides: December 1 results on slides 24–25, December 3 results on
+slides 26–27, and the shared defense close on slide 28. Original study slides,
+fitted models, operating cutoffs and pre-reveal predictions remain preserved.
+
+The overview, M5 and M7 explain the protocol, pass results, score aggregation,
+negative promotion result, uncertainty limits and source locations inline. They
+also provide AI prompts and common-mistake explanations. M7's five original
+saved-evidence cells were actually executed in an isolated IPython namespace;
+they display current checks and never fit a model. A separate network-kernel
+attempt could not bind a local port, so it was not used as execution evidence.
+
+December 1
+A/B: 60 configurations and 300 fits combined. A22/B29 mean-fold development AP:
+0.3849/0.3823. Pooled AP: 0.3605/0.3596. Recorded public AP: 0.3317/0.3474,
+302 public rows from 606 inputs. The observed public difference has no paired
+uncertainty estimate. C: 30 configurations, 616 fits including nested evaluation.
+Nested pooled AP 0.3590 versus A22 0.3719 and B29 0.3711, no adoption/submission.
+
+December 3
+150 fixed configurations, 25 fits each, plus 50 reference fits. Mean of five
+per-repeat pooled OOF APs: best P5_10 0.3622008090, matched B29 0.3551689268,
+forest specification refit 0.3194444939. This aggregation differs from the older
+0.3151 AP obtained by concatenating repeated predictions. Best AP gain versus
+B29 +0.0070318822 failed the one-sided multiple-comparison-adjusted company
+bootstrap lower bound (-0.0583198504). All five passes failed the promotion
+rule. Zero new submissions. No final full-training challenger was adopted.
+The last verified VM state after score transfer was Stopped. This refresh did
+not restart it.
+
+Verification
+62 tests passed: root 16, reproducibility 18, completion helpers 3, revision 21,
+challenger 4. All 150 saved AP/AUROC pairs and two references recomputed within
+1e-12. Every challenger has 25 fold records. All 994,840 readable score rows
+match raw OOF arrays exactly, including training IDs, companies and labels.
+All 65 protected file hashes match the pre-run baseline. Seven canonical
+notebooks plus overview pass the saved-structure/error check. Final report
+pages and changed slides were rendered and visually inspected. Deck package,
+layout, font and native-table checks passed, with 28 slide/notes bodies.
+Package/member hashes and clean extraction are checked by verify_saved_work.py.
+These are engineering checks, not a grade, live defense or blind-performance
+claim. No model fitting occurs in the saved-score integrity verifier.
+
+Changed working deliverables and code
+README.md
+write_up/milestone_all.ipynb
+write_up/Milestone_5_Model_Development.ipynb
+write_up/Milestone_7_Integrated_Defense.ipynb
+write_up/Integrated_Project_Report.docx
+write_up/Integrated_Project_Report.pdf
+write_up/Final_Presentation.pptx
+reproducibility/Ergun_Sefer_Source_Status.json (new)
+reproducibility/Package_Refresh_20261203.txt (this record, new)
+reproducibility/refresh_submission.py
+reproducibility/verify_saved_work.py
+reproducibility/test_verify_saved_work.py
+submission/Integrated_Project_Report.pdf
+submission/Final_Presentation.pptx
+submission/Source_Code.zip
+submission/Supporting_Artifacts.zip
+submission/Repository_Manifest.json
+
+Earlier evidence retained
+The December 3 full-archive metric verifier refreshed its existing deterministic
+recomputed_metrics.csv and verification_receipt.json from the same raw evidence.
+Original working deliverables were copied under archive/before_package_refresh_20261203.
+No deletion or restart occurred. Read-only collaboration files, references,
+supplied data, frozen releases and prediction receipts are unchanged.
+
+Remaining evidence limits
+Ergun & Sefer (2025), DOI 10.1002/isaf.70021: publisher abstract and author listing
+verified, exact numerical benchmark tables unavailable. No numbers from another
+paper or a secondary summary were substituted. Exact source status is saved in
+Ergun_Sefer_Source_Status.json. Genuine blind labels for the preserved 339-row
+pair remain unavailable. Speaker assignment and actual joint defense remain
+future actions. Public competition receipts do not satisfy those blind outcomes.
+
+Participant-directed report scope correction
+The canonical report and Word/PDF exports omit competition submission-status
+statements. The handout remains authority. Leaderboard AP/AUPRC (average
+precision) on the hidden public test subset is explicitly extra/bonus analysis,
+separate from development OOF metrics and the preserved project blind pair.
+Both ZIPs and the submission report copy were refreshed after this correction.
+
+Defense readiness refinement
+The existing 28-slide deck now embeds a complete MEAL speaking paragraph on
+every slide. The same 28 paragraphs, a rehearsal procedure and 16 four-sentence
+Q&A answers are in the existing M7 notebook. No separate speaker-guide file was
+created. The README identifies the current deck/report and distinguishes working
+sources from historical build files. The overview points to the same defense.
+
+Slide 8 contains a native editable validation-AP chart and retains the required
+classification-metric table. The embedded chart workbook contains the rounded
+four-decimal values, population and source note. The original exact scores and
+all frozen artifacts remain unchanged. Slides 24–27 explicitly identify the
+extra/bonus analysis; the handout remains authority. Competition AP/AUPRC uses
+the hidden public subset, while development OOF and validation stay separate.
+
+Generic speaker prompts and unnecessary submission-status wording were removed
+from the defense. The report replaces bureaucratic validation-case labels with
+plain scope explanations, and its frozen-configuration table stays on one page.
+The saved verifier now rejects a mismatch between an M7 speaking paragraph and
+the deck notes. Its new corruption test passes with the 61 earlier tests.
+
+The CS330 Day 20 ensemble slides and Documentation Discovery Lab informed clear
+explanations of overfitting, common evaluation data and qualified conclusions.
+They are teaching aids, not additional project requirements. Existing overview
+graphs and saved notebook images remain intact. Intermediate builds and renders
+for this refinement are in the system temporary folder, outside the repo.
+
+Additional changed source: revision_20261117/content_revision_20261118/render_report.py.
+All original evidence, data, models, cutoffs and pre-reveal predictions remain
+preserved. Exact Ergun–Sefer numerical tables, aligned genuine blind outcomes,
+speaker assignment and the actual joint defense remain outstanding. No grade or
+completed speaking event is inferred from prepared documents.
+
+Standalone readability check
+The visible slides now define AAER, ROA, OOF, AP, AUROC, precision, recall, F1,
+confusion-count abbreviations and Brier score where they are introduced. Slide 8
+contains a visible metric legend. Later bonus slides explain held-out scores,
+missing-value flags and the adjusted lower-bound interpretation in plain words.
+The current report and visible deck do not require a speaker or another file to
+explain their main findings. Notes supply additional rehearsal wording only.
+No extra deliverable file was created.
+
+December 3 competition and construction update
+P5_10 public AP 0.3515 versus December 1 B29 0.3474 (+0.0041), directly observed on 302 public-scored rows. All five selected candidates completed. The overview, M5, integrated report and defense distinguish public scores from matched development AP and compare features, preprocessing and learner settings. Missing flags already existed; B29 already used histogram boosting. No ablation isolates a cause and the earlier development gate remains failed. The frozen project pair and predictions remain unchanged. New local candidate ZIPs and their score/hash receipt are included as supporting evidence; no group names were added to this record.
+
+Error-case preparation correction
+Four distinct original-forest validation errors are assigned using Student 1–4, with names only in opening write-up roster blocks. Slides 14–17 and 22, M6, M7, the overview and report agree. FP/FN classifications are checked against saved labels, scores and the unchanged 0.17 cutoff; correct examples remain supplementary. Assignments do not establish completed individual speaking or genuine blind outcomes.
+
+Aggregate reveal and Day 23 refresh, December 3, 2026
+The current report is 18 pages. The existing 28-slide deck retains its editable
+chart/tables and four validation error assignments. M6, M7, M5 and the overview
+now explain the real aggregate leaderboard reveal, the later diversified search
+and the proposed twelve-minute presentation route with three-minute Q&A.
+README, the criterion ledger, saved-evidence verifier and source/support ZIPs
+are refreshed. Full names stay in the opening write_up roster blocks.
+
+Public P5_10: AP .3515, AUROC .6425, precision .2692, recall .0921, F1 .1373.
+Rounded precision/recall permit three count solutions; adding balanced accuracy
+.5040 leaves TP7 FP19 FN69 TN207 under conventional unweighted metrics. The
+verification receipt records assumptions and provenance. Training prevalence
+was not used to rule out alternatives. No individual row labels were inferred.
+
+Leaderboard checked December 3 at 5:26 PM PST: rank 2 of 12, leader .3633. The
+morning rank 1 of 11 remains explicitly historical. Development prob_bag AP
+.4177 versus matched P5_10 .4089 has an interval including zero; it remains
+unsubmitted and unadopted. The primary nested-selector gate failed.
+
+Nineteen targeted preservation/evaluation tests pass, including rejection of
+invented aggregate counts. All 65 protected files remain unchanged. The locked
+milestone_status.json remains a historical snapshot, with current scope in the
+notebooks and aggregate receipt. No model fitting, VM startup or upload occurred
+in this documentation refresh. The previous VM run was verified stopped.
+
+Remaining: exact extension benchmarks, individual blind cases and the frozen-pair
+blind comparison lack evidence. Actual team review, live defense and external
+course hand-in are not asserted. Speaker allocation is a team action and did not
+block preparation. The final exam guide was consulted as context only; no exam
+answers or exam work were generated.

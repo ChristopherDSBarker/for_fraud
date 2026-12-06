@@ -1,0 +1,20 @@
+{
+  "completed": true,
+  "selected_final_recipe": "rank_trees",
+  "nested_selector_mean_pooled_ap": 0.3289954979595284,
+  "matched_P5_10_mean_pooled_ap": 0.4088538076839816,
+  "nested_ap_gain": -0.07985830972445318,
+  "nested_auroc": 0.6062362984822934,
+  "baseline_auroc": 0.6585776770657674,
+  "paired_interval": {
+    "draws": 3000,
+    "lower_025": -0.11727476541937229,
+    "upper_975": -0.041302459340873454,
+    "scope": "Paired whole-company bootstrap conditional on fixed nested OOF scores; historical adaptation and refitting uncertainty excluded"
+  },
+  "conditional_improvement_gate_passed": false,
+  "seed_only_max_abs_difference": 0.0,
+  "elapsed_seconds": 685.7558221500001,
+  "submission_status": "Local preparation only; no website submission authorized for this run",
+  "interpretation": "Conditional nested evidence for a fixed finite selection procedure. No unknown AP ceiling, public-score forecast, private gain or proof of absence of leakage from all historical work is inferred."
+}

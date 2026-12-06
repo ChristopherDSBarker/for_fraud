@@ -1,0 +1,136 @@
+{
+  "removed_verified_duplicate_copies": [
+    {
+      "removed": "submission/report_content.json",
+      "retained": "revision_20261117/report_content.json",
+      "sha256": "92978a2cdb3c0255afea9595503f6099dcf42069f8749979fb5aaabaeb8d66c4"
+    },
+    {
+      "removed": "submission/Integrated_Project_Report.md",
+      "retained": "write_up/Integrated_Project_Report.md",
+      "sha256": "f92ebe265fdd1c8b93f80389b4a5a13d139c6f7c552ab37d0c5a0341183b7388"
+    },
+    {
+      "removed": "submission/WORK_COMPLETED.md",
+      "retained": "revision_20261117/content_revision_20261118/WORK_COMPLETED.md",
+      "sha256": "951620aa1b19bb44e731f5c89fc81becbb4dbc0a9adf280509cd45ba0675b250"
+    },
+    {
+      "removed": "submission/Team_Extension_Judgment_Draft.md",
+      "retained": "revision_20261117/content_revision_20261118/Team_Extension_Judgment_Draft.md",
+      "sha256": "7de63c70307d319be3b2256b595f129399a9c91ff82b8f3affa6a1e75d234128"
+    },
+    {
+      "removed": "submission/Rehearsal_Agenda_and_Record.md",
+      "retained": "revision_20261117/content_revision_20261118/Rehearsal_Agenda_and_Record.md",
+      "sha256": "57709ede908269f9401111f91981b279758dfe80a76057ab6760aee89a8262ef"
+    },
+    {
+      "removed": "submission/analyze_validation_cases.py",
+      "retained": "revision_20261117/content_revision_20261118/analyze_validation_cases.py",
+      "sha256": "8725257a2e6322a0d43a25ba54bf3d3cc2fcc28a401a25f40e4dab4449c3f1af"
+    },
+    {
+      "removed": "submission/Blind_Alert_Overlap.csv",
+      "retained": "revision_20261117/content_revision_20261118/Blind_Alert_Overlap.csv",
+      "sha256": "15d911f86f24739ca913b740e43738f833bf29199fdf8eba318433ecbc725a57"
+    },
+    {
+      "removed": "submission/GIT_SCOPE.md",
+      "retained": "revision_20261117/content_revision_20261118/GIT_SCOPE.md",
+      "sha256": "654ef5906367961d6dad0d7246a0dcfecdf358de7ec5ebe6e18db88e6154b3f5"
+    },
+    {
+      "removed": "submission/Integrated_Project_Report.docx",
+      "retained": "write_up/Integrated_Project_Report.docx",
+      "sha256": "8b901f6bb7253b72eff573800c6b216f0461b4fd59b0e4702387540038dafc69"
+    },
+    {
+      "removed": "submission/Validation_Case_Evidence.csv",
+      "retained": "revision_20261117/content_revision_20261118/Validation_Case_Evidence.csv",
+      "sha256": "144a94679577c020c96b1e38b949de2ebaea185e6399ae50a3b200b0046de326"
+    },
+    {
+      "removed": "submission/Repository_Manifest.json",
+      "retained": "revision_20261117/Repository_Manifest.json",
+      "sha256": "f6eac34663ac1827107f35bf13e7d83cb603eb9b75127c4c56f25d176a6c6bb4"
+    },
+    {
+      "removed": "submission/Validation_Tree_Path_Attributions.csv",
+      "retained": "revision_20261117/content_revision_20261118/Validation_Tree_Path_Attributions.csv",
+      "sha256": "c10dc993ab6114827890f2fb429eda5253a0600fcac2366801f8da49b5e5fa03"
+    },
+    {
+      "removed": "submission/render_report.py",
+      "retained": "revision_20261117/render_report.py",
+      "sha256": "e249662ee071ed1c5dd4276d94a8b5699249c4d90ec869d6a82ed3ecb50573ab"
+    },
+    {
+      "removed": "submission/Blind_Behaviour_Verified.json",
+      "retained": "revision_20261117/content_revision_20261118/Blind_Behaviour_Verified.json",
+      "sha256": "5cd0ab654c543fb57ee23261e56ad0ee1a18063695747b8deaaf2a0d571c47da"
+    }
+  ],
+  "moved_historical_notes": [
+    {
+      "from": "submission/Content_Verification.json",
+      "to": "revision_20261117/history/readability_cleanup_20261118/submission_metadata/Content_Verification.json"
+    },
+    {
+      "from": "revision_20261117/AUDIT_UPDATE_README.md",
+      "to": "revision_20261117/history/readability_cleanup_20261118/AUDIT_UPDATE_README.md"
+    },
+    {
+      "from": "revision_20261117/Audit_Update_Verification.json",
+      "to": "revision_20261117/history/readability_cleanup_20261118/Audit_Update_Verification.json"
+    },
+    {
+      "from": "revision_20261117/Handoff_Verification_20261118.json",
+      "to": "revision_20261117/history/readability_cleanup_20261118/Handoff_Verification_20261118.json"
+    },
+    {
+      "from": "revision_20261117/Implementation_Verification.json",
+      "to": "revision_20261117/history/readability_cleanup_20261118/Implementation_Verification.json"
+    },
+    {
+      "from": "revision_20261117/Protected_File_Verification.json",
+      "to": "revision_20261117/history/readability_cleanup_20261118/Protected_File_Verification.json"
+    },
+    {
+      "from": "revision_20261117/IMPLEMENTATION_CHANGELOG.md",
+      "to": "revision_20261117/history/readability_cleanup_20261118/IMPLEMENTATION_CHANGELOG.md"
+    },
+    {
+      "from": "revision_20261117/COMPLETION_HANDOFF_20261118.md",
+      "to": "revision_20261117/history/readability_cleanup_20261118/COMPLETION_HANDOFF_20261118.md"
+    },
+    {
+      "from": "revision_20261117/Rubric_Audit_Notes.json",
+      "to": "revision_20261117/history/readability_cleanup_20261118/Rubric_Audit_Notes.json"
+    }
+  ],
+  "code_documentation": [
+    {
+      "path": "risk_workflow.py",
+      "executable_AST_unchanged": true
+    },
+    {
+      "path": "revision_20261117/business_models.py",
+      "executable_AST_unchanged": true
+    },
+    {
+      "path": "revision_20261117/finish_results.py",
+      "executable_AST_unchanged": true
+    },
+    {
+      "path": "revision_20261117/complete_reveal.py",
+      "executable_AST_unchanged": true
+    },
+    {
+      "path": "revision_20261117/content_revision_20261118/analyze_validation_cases.py",
+      "executable_AST_unchanged": true
+    }
+  ],
+  "protected_files_unchanged": 39,
+  "existing_tests_passed": 36
+}

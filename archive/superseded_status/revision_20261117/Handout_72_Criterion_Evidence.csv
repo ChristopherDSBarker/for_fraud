@@ -1,0 +1,73 @@
+course,category,requirement,points,status,evidence,remaining
+Accounting,Research,Beneish reading brief,3,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §1,Final team review not inferred
+Accounting,Research,Dechow reading brief,3,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §1,Final team review not inferred
+Accounting,Research,Bao ML reading brief,4,WRITTEN_WORK_PRESENT,write_up/Milestone_1.ipynb; corrected table verified,Remaining repository-setting differences documented
+Accounting,Research,Shared Ergun Sefer extension,2,PARTIAL,Integrated_Project_Report.md §1,Full-text benchmark/metric verification and actual recorded joint judgment remain unverified
+Accounting,Research,Cross-paper synthesis and feature extraction,5,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §1 synthesis table,Exact published-variable replicas are not claimed
+Accounting,Research,Accounting to CS concept exchange,3,USER_CONFIRMED_WITH_RECORD,Workshop photos; team homework; user collaboration confirmation,No new exchange invented
+Accounting,Outcome,Define outcome and AAER evidence,2,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §2,
+Accounting,Outcome,Distinguish error restatement misstatement fraud enforcement,2,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §2,
+Accounting,Outcome,Affected firm-year and inclusion exclusion rules,3,PARTIAL,Team homework; M2 memo,Detailed faculty rules remain unspecified
+Accounting,Outcome,Label limitations uncertainty and documentation,3,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §2 matched-control and prevalence caveat,
+Accounting,Features,Connect candidate variables to literature and accounting concepts,4,PARTIAL,Integrated_Project_Report.md §1/3; Feature_Decision_Matrix.csv,Broad construct mapping exists; not every field has verified exact paper membership
+Accounting,Features,Justify Keep Drop Transform using dataset and dictionary,5,PARTIAL,31-field matrix; 7-row workshop transcription,Source/value discrepancies remain unresolved
+Accounting,Features,Expected relationship of retained variables,4,PARTIAL,Integrated_Project_Report.md §3,Some supplied definitions prevent a defensible fixed direction
+Accounting,Features,Plausible legitimate explanations for red flags,3,WRITTEN_WORK_PRESENT,Feature_Decision_Matrix.csv; report §3,
+Accounting,Features,Justify lags changes trends or multi-year variables,4,PARTIAL,Integrated_Project_Report.md §4 exact-year sensitivity,Actual historical availability unverified
+Accounting,Features,Recommend and document final feature set,3,PARTIAL,Four-feature locked baseline and six-feature candidate experiment,No claim all formula/source questions resolved
+Accounting,Model understanding,Explain how X predicts Y,2,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §2–4,
+Accounting,Model understanding,Explain training validation blind process and future-information exclusion,3,PARTIAL,Integrated_Project_Report.md §4–5,PIT verification and genuine label reveal incomplete
+Accounting,Model understanding,Explain two models and meaningful comparison,2,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §4,
+Accounting,Model understanding,Interpret development result with accounting and CS reasoning,3,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §3–4 failed ratio experiment and workload tradeoff,
+Accounting,Collaboration,Preparation and milestone participation,3,USER_CONFIRMED_WITH_RECORD,Team workshop/homework and explicit user confirmation,No new meeting or individual mastery test inferred
+Accounting,Collaboration,Substantive discipline contribution,3,USER_CONFIRMED_WITH_RECORD,Team workshop/homework and explicit user confirmation,No new meeting or individual mastery test inferred
+Accounting,Collaboration,Accounting to CS transfer,3,USER_CONFIRMED_WITH_RECORD,Team workshop/homework and explicit user confirmation,No new meeting or individual mastery test inferred
+Accounting,Collaboration,CS to Accounting learning,3,USER_CONFIRMED_WITH_RECORD,Team workshop/homework and explicit user confirmation,No new meeting or individual mastery test inferred
+Accounting,Collaboration,Log responsiveness and accountability,3,USER_CONFIRMED_WITH_RECORD,Team workshop/homework and explicit user confirmation,No new meeting or individual mastery test inferred
+CS330,Collaboration,Preparation and milestone participation,3,USER_CONFIRMED_WITH_RECORD,Team workshop/homework and explicit user confirmation,No new meeting or individual mastery test inferred
+CS330,Collaboration,Substantive discipline contribution,3,USER_CONFIRMED_WITH_RECORD,Team workshop/homework and explicit user confirmation,No new meeting or individual mastery test inferred
+CS330,Collaboration,Accounting to CS transfer,3,USER_CONFIRMED_WITH_RECORD,Team workshop/homework and explicit user confirmation,No new meeting or individual mastery test inferred
+CS330,Collaboration,CS to Accounting learning,3,USER_CONFIRMED_WITH_RECORD,Team workshop/homework and explicit user confirmation,No new meeting or individual mastery test inferred
+CS330,Collaboration,Log responsiveness and accountability,3,USER_CONFIRMED_WITH_RECORD,Team workshop/homework and explicit user confirmation,No new meeting or individual mastery test inferred
+Accounting,Blind evaluation,Correct TP FP FN TN interpretation,2,PARTIAL,Integrated_Project_Report.md §5 development examples,No genuine blind classifications
+Accounting,Blind evaluation,Accounting interpretation of blind TP and TN,2,NOT_DONE,No genuine reveal labels,Real cases and source-backed interpretation
+Accounting,Blind evaluation,Accounting interpretation of blind FP and FN,3,NOT_DONE,No genuine reveal labels,Real cases and source-backed interpretation
+Accounting,Blind evaluation,Feature-level blind interpretation and legitimate alternatives,2,NOT_DONE,No genuine blind cases,Real case evidence
+Accounting,Blind evaluation,Prediction is not a verdict,1,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §2/7,
+Accounting,Final report and presentation,Reproducible methodology,2,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §4 and appendix,
+Accounting,Final report and presentation,Correct validation and blind results,2,PARTIAL,Validation tables and preserved predictions,Genuine blind metrics unavailable
+Accounting,Final report and presentation,Integrate ML and accounting interpretation,2,PARTIAL,Integrated_Project_Report.md §1–4,Real blind case interpretation pending
+Accounting,Final report and presentation,Limitations and generalizability,2,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §2/7,
+Accounting,Final report and presentation,Substantive speaking role and Q and A readiness,2,NOT_INDEPENDENTLY_OBSERVED,Presentation draft and concept checks,Actual final defense not established
+CS330,Final report and presentation,Reproducible methodology,2,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §4 and appendix,
+CS330,Final report and presentation,Correct validation and blind results,2,PARTIAL,Validation tables and preserved predictions,Genuine blind metrics unavailable
+CS330,Final report and presentation,Integrate ML and accounting interpretation,2,PARTIAL,Integrated_Project_Report.md §1–4,Real blind case interpretation pending
+CS330,Final report and presentation,Limitations and generalizability,2,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §2/7,
+CS330,Final report and presentation,Substantive speaking role and Q and A readiness,2,NOT_INDEPENDENTLY_OBSERVED,Presentation draft and concept checks,Actual final defense not established
+CS330,Research,Bao CS ML brief,4,WRITTEN_WORK_PRESENT,M1 notebook and report §1,
+CS330,Research,Selected peer-reviewed methodology brief,4,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §1 Breiman,Reference selected for this implementation; no prior team vote invented
+CS330,Research,Modeling and evaluation lessons,3,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §1/4,
+CS330,Research,CS to Accounting concept exchange,2,USER_CONFIRMED_WITH_RECORD,Workshop and user confirmation,
+CS330,Research,Accounting to CS domain learning,2,USER_CONFIRMED_WITH_RECORD,Workshop/homework and user confirmation,
+CS330,Outcome,Valid ML target,2,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §2; M2 code,
+CS330,Outcome,Unit and class definition,2,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §2; unique firm-year checks,
+CS330,Outcome,Implement affected-year and inclusion exclusion rules,2,PARTIAL,Supplied labels preserved; M2,Independent faculty rule verification unavailable
+CS330,Outcome,Label noise uncertainty and implications,2,WRITTEN_WORK_PRESENT,Integrated_Project_Report.md §2,
+CS330,Outcome,Verify label construction without leakage,2,PARTIAL,Allowlist and structural tests,No case-year reconstruction or historical discovery dates
+CS330,Features,Translate accounting features to model-ready variables,2,WRITTEN_AND_CODE_PRESENT,business_models.BusinessFeatures; original named feature pipeline,
+CS330,Features,Type scale missingness computability,2,WRITTEN_AND_CODE_PRESENT,Training profiles and source schema guards,
+CS330,Features,Redundancy correlations problematic inputs,2,WRITTEN_AND_CODE_PRESENT,M3 profile; formula checks,
+CS330,Features,Evaluate transformations or engineered features,2,WRITTEN_AND_CODE_PRESENT,development/validation_metrics.csv; failed candidate retained,
+CS330,Features,Final model inputs and rationale,2,PARTIAL,Integrated_Project_Report.md §3; release manifests,Source-definition conflicts remain
+CS330,Data time model,Preprocessing imbalance PIT and leakage prevention,5,PARTIAL,Fold-safe pipelines and tests,Source availability not verified
+CS330,Data time model,Interpretable baseline,4,WRITTEN_AND_CODE_PRESENT,Original logistic; revised threshold scenario; coefficients,Weak discrimination is disclosed
+CS330,Data time model,Alternative model,4,WRITTEN_AND_CODE_PRESENT,Original forest; candidate forest and comparisons,
+CS330,Data time model,Meaningful hyperparameter tuning,5,WRITTEN_AND_CODE_PRESENT,Original and nested training search records,
+CS330,Data time model,Controlled validation and threshold logic,5,WRITTEN_AND_CODE_PRESENT,Shared grouped folds; fixed training-derived thresholds,Retrospective scope and OOF limitations disclosed
+CS330,Data time model,Reproducible code configuration,2,WRITTEN_AND_CODE_PRESENT,Source code manifests dependencies tests appendix,
+CS330,Blind evaluation,Frozen pipeline execution on same blind observations,3,LOCAL_EXECUTION_PRESENT,Original and separately preserved revised 339-row predictions,No external submission evidence
+CS330,Blind evaluation,Precision recall F1 AUROC and justified metrics,3,NOT_DONE,No genuine blind outcome labels,Actual reveal metrics
+CS330,Blind evaluation,Confusion counts and practical meaning,3,PARTIAL,Meaning explained; actual blind counts absent,Genuine labels
+CS330,Blind evaluation,Controlled blind model comparison,2,NOT_DONE,No genuine blind outcomes,Same-row real performance comparison
+CS330,Blind evaluation,Accounting case-level FP FN analysis,3,NOT_DONE,Development examples only,Actual blind errors and accounting evidence
+CS330,Blind evaluation,Blind limitations and generalization judgment,1,PARTIAL,Integrated_Project_Report.md §5/7,Observed blind outcomes still unavailable

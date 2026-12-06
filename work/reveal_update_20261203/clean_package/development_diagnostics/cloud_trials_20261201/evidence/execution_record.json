@@ -1,0 +1,158 @@
+{
+  "scope": "VM research evidence inventory; not a handout-completion certificate",
+  "recorded_utc": "2026-12-01T11:55:29.081283+00:00",
+  "batch_A_completed_utc": "2026-12-01T11:42:52.190527+00:00",
+  "executed_configurations": 60,
+  "executed_fold_fits": 300,
+  "batch_B_executed": true,
+  "vm_last_observed_state": "Stopped",
+  "files": [
+    {
+      "path": "development_diagnostics/cloud_trials_20261201/evidence/prior_lab3/train_lab3.py",
+      "sha256": "ba7951aad70f45cd1ebfb076c8833a11fefada5124ec8bba8191a5bd4a503535",
+      "bytes": 8343,
+      "source_modified_utc": "2026-11-24T21:37:21+00:00",
+      "timestamp_meaning": "Original local file modification time; not proof of VM execution time"
+    },
+    {
+      "path": "development_diagnostics/cloud_trials_20261201/evidence/prior_lab3/cloud_saved_results.png",
+      "sha256": "6d5311df607cb5c2d10bfb21cc83e486325f4185b60069b5a5ca37b1d675a9da",
+      "bytes": 457463,
+      "source_modified_utc": "2026-11-24T22:32:36.995813+00:00",
+      "timestamp_meaning": "Original local file modification time; not proof of VM execution time"
+    },
+    {
+      "path": "development_diagnostics/cloud_trials_20261201/evidence/prior_lab3/lab3_results/svm_summary.json",
+      "sha256": "41342ece227dfc024e70ce9d49dc20c09380bdcb413e16a2e6380113b5ba34ce",
+      "bytes": 1927,
+      "source_modified_utc": "2026-11-24T21:39:58+00:00",
+      "timestamp_meaning": "Original local file modification time; not proof of VM execution time"
+    },
+    {
+      "path": "development_diagnostics/cloud_trials_20261201/evidence/prior_lab3/lab3_results/svm_cv_results.csv",
+      "sha256": "6c3aec9d6c7fcd955a4bed47302586feba19eb33b75b99d8edbd5a1bb59a9ce4",
+      "bytes": 2245,
+      "source_modified_utc": "2026-11-24T21:39:58+00:00",
+      "timestamp_meaning": "Original local file modification time; not proof of VM execution time"
+    },
+    {
+      "path": "development_diagnostics/cloud_trials_20261201/evidence/prior_lab3/lab3_results/svm_pipeline.joblib",
+      "sha256": "7928ee086bc3bfd79c6af35fa2340760dad42b94700e52fb2ee50f73950920c9",
+      "bytes": 68605,
+      "source_modified_utc": "2026-11-24T21:39:58+00:00",
+      "timestamp_meaning": "Original local file modification time; not proof of VM execution time"
+    },
+    {
+      "path": "development_diagnostics/cloud_trials_20261201/evidence/prior_lab3/lab3_results/svm_timing.csv",
+      "sha256": "b78c407dfca92c7030eee795a9d0a0dc62fe1a4386b46ba65ab74b24ed167ec0",
+      "bytes": 102,
+      "source_modified_utc": "2026-11-24T21:39:58+00:00",
+      "timestamp_meaning": "Original local file modification time; not proof of VM execution time"
+    },
+    {
+      "path": "development_diagnostics/cloud_trials_20261201/evidence/batch_A/.DS_Store",
+      "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+      "bytes": 6148
+    },
+    {
+      "path": "development_diagnostics/cloud_trials_20261201/evidence/batch_A/fold_metrics.csv",
+      "sha256": "ed257ba437134fc356372886891c6b5be6543ed937a642e435a8db0ba1886668",
+      "bytes": 8341
+    },
+    {
+      "path": "development_diagnostics/cloud_trials_20261201/evidence/batch_A/model.json",
+      "sha256": "17ca9286e714655e00dcc9b411b67ba32ceb6859d065a12a47fbf1362a9db0f8",
+      "bytes": 78149
+    },
+    {
+      "path": "development_diagnostics/cloud_trials_20261201/evidence/batch_A/receipt.json",
+      "sha256": "7a07585f5770eda233cbc33b6cf7d55bc80cd726bbe3b12aaeeb4afa74ab1aec",
+      "bytes": 1427
+    },
+    {
+      "path": "development_diagnostics/cloud_trials_20261201/evidence/batch_A/summary.csv",
+      "sha256": "1642b7efdd13b3d64dc6d348e3a7e2011c96e17f4672ddf085d359cffe6f7bbd",
+      "bytes": 6017
+    }
+  ],
+  "not_yet_local": [],
+  "anomalies": [
+    {
+      "event": "Compressed source transfer rejected for incorrect base64 padding",
+      "impact": "No source executed from that transfer; readable sources were then pasted and all three hashes matched local files"
+    },
+    {
+      "event": "SSH authentication failures and reconnects",
+      "impact": "Completed batch and files persisted; no implication of model failure"
+    },
+    {
+      "event": "Browser download reported transfer success without exposing a local file",
+      "impact": "Selected model and compact metrics retrieved by terminal text transfer and SHA-256 verified; full OOF transfer not completed"
+    },
+    {
+      "event": "Team 5 file picker showed filename but no file bytes",
+      "impact": "Automatic approval review rejected upload with missing payload; leaderboard submission not established"
+    },
+    {
+      "event": "Archived early dry run before source transfer",
+      "impact": "run_trials.py was missing; Python prefix warnings also recorded. This log is not a successful trial."
+    }
+  ],
+  "interpretation": "Candidate improvement is train-only development evidence. No change to frozen models; no blind label or leaderboard-based selection. Earlier Lab 3 uses a different sample and native SVC decision boundary, not a 0.5 probability threshold.",
+  "vm_archive_sha256": "248144666d1ed0016b61ef4efb8b6d8c6d71d5933dca871dc6970819e6250771",
+  "downloaded_vm_files": 41,
+  "remote_to_local": {
+    "ap_comparison_nde_cb_1/AP_selected_sigmoid.joblib": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/ap_comparison_nde_cb_1/AP_selected_sigmoid.joblib",
+    "ap_comparison_nde_cb_1/F1_selected_sigmoid.joblib": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/ap_comparison_nde_cb_1/F1_selected_sigmoid.joblib",
+    "ap_comparison_nde_cb_1/ap_cv_results.csv": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/ap_comparison_nde_cb_1/ap_cv_results.csv",
+    "ap_comparison_nde_cb_1/baseline_sigmoid.joblib": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/ap_comparison_nde_cb_1/baseline_sigmoid.joblib",
+    "ap_comparison_nde_cb_1/comparison_metrics.csv": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/ap_comparison_nde_cb_1/comparison_metrics.csv",
+    "ap_comparison_nde_cb_1/comparison_run.py": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/ap_comparison_nde_cb_1/comparison_run.py",
+    "ap_comparison_nde_cb_1/experiment_proof.json": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/ap_comparison_nde_cb_1/experiment_proof.json",
+    "ap_comparison_nde_cb_1/holdout_scores.csv": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/ap_comparison_nde_cb_1/holdout_scores.csv",
+    "ap_comparison_nde_cb_1/lab_f1_run/lab3_report.md": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/ap_comparison_nde_cb_1/lab_f1_run/lab3_report.md",
+    "ap_comparison_nde_cb_1/lab_f1_run/svm_cv_results.csv": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/ap_comparison_nde_cb_1/lab_f1_run/svm_cv_results.csv",
+    "ap_comparison_nde_cb_1/lab_f1_run/svm_pipeline.joblib": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/ap_comparison_nde_cb_1/lab_f1_run/svm_pipeline.joblib",
+    "ap_comparison_nde_cb_1/lab_f1_run/svm_summary.json": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/ap_comparison_nde_cb_1/lab_f1_run/svm_summary.json",
+    "ap_comparison_nde_cb_1/lab_f1_run/svm_timing.csv": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/ap_comparison_nde_cb_1/lab_f1_run/svm_timing.csv",
+    "ap_comparison_nde_cb_1/training_log.txt": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/ap_comparison_nde_cb_1/training_log.txt",
+    "cloud_trials_20261201/batch_A_run.log": "development_diagnostics/cloud_trials_20261201/batch_A_run.log",
+    "cloud_trials_20261201/batch_B_run.log": "development_diagnostics/cloud_trials_20261201/batch_B_run.log",
+    "cloud_trials_20261201/dry_run.log": "development_diagnostics/cloud_trials_20261201/dry_run.log",
+    "cloud_trials_20261201/evidence/batch_A/fold_metrics.csv": "development_diagnostics/cloud_trials_20261201/evidence/batch_A/fold_metrics.csv",
+    "cloud_trials_20261201/evidence/batch_A/interface_predictions.csv": "development_diagnostics/cloud_trials_20261201/evidence/batch_A/interface_predictions.csv",
+    "cloud_trials_20261201/evidence/batch_A/interface_probes.csv": "development_diagnostics/cloud_trials_20261201/evidence/batch_A/interface_probes.csv",
+    "cloud_trials_20261201/evidence/batch_A/model.json": "development_diagnostics/cloud_trials_20261201/evidence/batch_A/model.json",
+    "cloud_trials_20261201/evidence/batch_A/oof_predictions.csv": "development_diagnostics/cloud_trials_20261201/evidence/batch_A/oof_predictions.csv",
+    "cloud_trials_20261201/evidence/batch_A/receipt.json": "development_diagnostics/cloud_trials_20261201/evidence/batch_A/receipt.json",
+    "cloud_trials_20261201/evidence/batch_A/summary.csv": "development_diagnostics/cloud_trials_20261201/evidence/batch_A/summary.csv",
+    "cloud_trials_20261201/evidence/batch_B/fold_metrics.csv": "development_diagnostics/cloud_trials_20261201/evidence/batch_B/fold_metrics.csv",
+    "cloud_trials_20261201/evidence/batch_B/interface_predictions.csv": "development_diagnostics/cloud_trials_20261201/evidence/batch_B/interface_predictions.csv",
+    "cloud_trials_20261201/evidence/batch_B/interface_probes.csv": "development_diagnostics/cloud_trials_20261201/evidence/batch_B/interface_probes.csv",
+    "cloud_trials_20261201/evidence/batch_B/model.json": "development_diagnostics/cloud_trials_20261201/evidence/batch_B/model.json",
+    "cloud_trials_20261201/evidence/batch_B/oof_predictions.csv": "development_diagnostics/cloud_trials_20261201/evidence/batch_B/oof_predictions.csv",
+    "cloud_trials_20261201/evidence/batch_B/receipt.json": "development_diagnostics/cloud_trials_20261201/evidence/batch_B/receipt.json",
+    "cloud_trials_20261201/evidence/batch_B/summary.csv": "development_diagnostics/cloud_trials_20261201/evidence/batch_B/summary.csv",
+    "cloud_trials_20261201/evidence/protocol.json": "development_diagnostics/cloud_trials_20261201/evidence/protocol.json",
+    "cloud_trials_20261201/predict.py": "development_diagnostics/cloud_trials_20261201/predict.py",
+    "cloud_trials_20261201/preprocessing.py": "development_diagnostics/cloud_trials_20261201/preprocessing.py",
+    "cloud_trials_20261201/run_trials.py": "development_diagnostics/cloud_trials_20261201/run_trials.py",
+    "lab3_results/lab3_report.md": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/lab3_results/lab3_report.md",
+    "lab3_results/svm_cv_results.csv": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/lab3_results/svm_cv_results.csv",
+    "lab3_results/svm_pipeline.joblib": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/lab3_results/svm_pipeline.joblib",
+    "lab3_results/svm_summary.json": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/lab3_results/svm_summary.json",
+    "lab3_results/svm_timing.csv": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/lab3_results/svm_timing.csv",
+    "train_lab3.py": "development_diagnostics/cloud_trials_20261201/evidence/vm_history/train_lab3.py"
+  },
+  "batch_B_completed_utc": "2026-12-01T12:00:58.893912+00:00",
+  "team5_evaluation_receipt": "evidence/team5_evaluation_receipt.json",
+  "historical_anomalies_note": "Earlier transfer failures were resolved by complete archive retrieval; initial failed upload was followed by user upload and verified completed evaluation.",
+  "verification": {
+    "raw_score_records": 78540,
+    "fold_metrics_recomputed": 300,
+    "pooled_AP_values_recomputed": 60,
+    "SVM_metric_rows_recomputed": 6,
+    "metric_absolute_tolerance": 1e-12,
+    "archive_member_hashes_verified": 41
+  }
+}

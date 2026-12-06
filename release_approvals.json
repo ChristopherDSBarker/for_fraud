@@ -1,0 +1,71 @@
+{
+  "_record_scope": {
+    "status": "SUPERSEDED_AS_RELEASE_STATUS",
+    "applies_to": "Existing original retrospective snapshot",
+    "authoritative_release_record": "completion_m4_m7/snapshot_release_v2/snapshot_lock.json",
+    "snapshot_state": "LOCKED_RETROSPECTIVE_SNAPSHOT",
+    "note": "The snapshot lock records the frozen models and thresholds. The flags below preserve the legacy approval checklist for the separate freeze workflow. A false flag means that the corresponding team confirmation is undocumented. Individual confirmations retain their stated scope."
+  },
+  "feature_strategy": {
+    "confirmed": true,
+    "decision": "Team workshop kept candidates #10, #25, #32 and #39.",
+    "evidence_file": "read-only/unnamed-2.webp",
+    "status": "TEAM_WORKSHOP_DECISION",
+    "recorded_date_pst": "2026-12-04",
+    "decision_date_pst": "2026-11-05",
+    "contribution_log": "revision_20261117/Contribution_Log.csv"
+  },
+  "label_and_affected_year_rules": {
+    "confirmed": false,
+    "decision": "",
+    "evidence_file": "",
+    "status": "LEGACY_CONFIRMATION_NOT_REQUIRED_TO_DOCUMENT_EXISTING_SNAPSHOT",
+    "recorded_date_pst": "2026-12-04"
+  },
+  "prediction_cutoff_and_horizon": {
+    "confirmed": false,
+    "decision": "",
+    "evidence_file": "",
+    "status": "LEGACY_CONFIRMATION_NOT_REQUIRED_TO_DOCUMENT_EXISTING_SNAPSHOT",
+    "recorded_date_pst": "2026-12-04"
+  },
+  "source_versions_and_definitions": {
+    "confirmed": false,
+    "decision": "",
+    "evidence_file": "",
+    "status": "LEGACY_CONFIRMATION_NOT_REQUIRED_TO_DOCUMENT_EXISTING_SNAPSHOT",
+    "recorded_date_pst": "2026-12-04"
+  },
+  "validation_interpretation": {
+    "confirmed": false,
+    "decision": "Christopher Barker confirmed selection of OBS000266, OBS000581, OBS000632 and OBS000023 as worked validation examples.",
+    "evidence_file": "revision_20261117/content_revision_20261118/Validation_Case_Evidence.csv",
+    "status": "INDIVIDUAL_CONFIRMATION_CASE_SELECTION_ONLY",
+    "recorded_date_pst": "2026-12-04",
+    "decision_date_pst": "2026-11-18",
+    "contribution_log": "revision_20261117/Contribution_Log.csv"
+  },
+  "threshold_policy": {
+    "confirmed": false,
+    "decision": "Christopher Barker confirmed the separate training-OOF 90th-percentile capacity sensitivity. Original project cutoffs remain 0.19 and 0.17.",
+    "evidence_file": "revision_20261117/capacity_release/snapshot_lock.json",
+    "status": "INDIVIDUAL_CONFIRMATION_CAPACITY_ONLY",
+    "recorded_date_pst": "2026-12-04",
+    "decision_date_pst": "2026-11-17",
+    "contribution_log": "revision_20261117/Contribution_Log.csv"
+  },
+  "research_and_extension_readings": {
+    "confirmed": false,
+    "decision": "The legacy approval flag does not govern the existing artifact lock. The fourth reading is omitted from the project scope per User.md.",
+    "evidence_file": "",
+    "status": "LEGACY_CONFIRMATION_NOT_REQUIRED_TO_DOCUMENT_EXISTING_SNAPSHOT",
+    "recorded_date_pst": "2026-12-04"
+  },
+  "team_authorization": {
+    "confirmed": false,
+    "decision": "",
+    "evidence_file": "",
+    "status": "LEGACY_CONFIRMATION_NOT_REQUIRED_TO_DOCUMENT_EXISTING_SNAPSHOT",
+    "recorded_date_pst": "2026-12-04"
+  }
+}

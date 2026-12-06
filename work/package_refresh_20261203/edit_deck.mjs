@@ -1,0 +1,32 @@
+// Reuse the existing deck. Only the December 1 title, new December 3
+// exhibits and final scope cue change; frozen-model slides stay intact.
+import fs from 'node:fs/promises';
+import {PresentationFile,FileBlob} from '@oai/artifact-tool';
+import {makeSpeakerNotesParagraphs} from '/Users/songsidiya/.codex/plugins/cache/openai-primary-runtime/presentations/26.1130.10127/skills/presentations/container_tools/artifact_tool_utils.mjs';
+const root=process.cwd(),out=root+'/work/package_refresh_20261203';
+const p=await PresentationFile.importPptx(await FileBlob.load(root+'/archive/before_package_refresh_20261203/write_up/Final_Presentation.pptx'));
+const changes=[];
+function replace(i,name,text){let s=p.slides.items[i-1].shapes.items.find(x=>x.name===name);if(!s)throw Error(name);s.text=text;changes.push({slide:i,name,text});}
+replace(24,'Title','December 1 nested search found no gain');
+replace(24,'Subtitle','Batch C: 30 configurations, 616 fits, no submission');
+// Existing slides 24–25 retain the complete December 1 evidence. The closing
+// slide follows two added exhibits in the final ZIP merge.
+replace(26,'Explanation','December 1 public results and the December 3 search supplement the frozen study. None of 150 challengers qualified. Genuine blind outcomes and exact Ergun–Sefer benchmark tables remain unavailable. Speaker roles and the live defense remain future work.');
+const W=1280,H=720,navy='#183B50',ink='#132B3B',muted='#526A7B';
+function text(s,name,txt,left,top,width,height,size,color=ink,bold=false){let x=s.shapes.add({name,geometry:'textbox',position:{left,top,width,height},fill:'none',line:{fill:'none',width:0}});x.text=txt;x.text.style={fontFamily:'Arial',fontSize:`${size}pt`,color,bold,verticalAlignment:'top',wrap:true};return x;}
+function slide(title,subtitle,num){let s=p.slides.add();s.background.fill='#FFFFFF';text(s,'Segment heading','Segment 4 of 4: Conclusions and shared contribution',70,18,1100,30,12,muted);text(s,'Title',title,60,53,1160,58,30,ink,true);text(s,'Subtitle',subtitle,60,146,1160,55,18,muted);text(s,'Page number',`${num} / 28`,60,662,120,25,11,muted);return s;}
+function table(s,values,widths,top=220,height=300){let t=s.tables.add({rows:values.length,columns:values[0].length,left:60,top,width:1160,height,columnWidths:widths,values});t.borders.assign({fill:'#D6E1E8',width:0.7,style:'solid'});for(let r=0;r<values.length;r++)for(let c=0;c<values[0].length;c++){let x=t.getCell(r,c);x.fill=r===0?navy:(r%2?'#F0F4F7':'#FFFFFF');x.text.style={fontFamily:'Arial',fontSize:'16pt',color:r===0?'#FFFFFF':ink,bold:r===0,alignment:c?'right':'left'};}return t;}
+const a=JSON.parse(await fs.readFile(root+'/development_diagnostics/cloud_trials_20261203/vm_metric_audit.json','utf8'));
+let s=slide('150 trials produced no qualifying replacement','December 3: 3,750 challenger fits plus 50 reference fits',26);
+let values=[['Same-fold comparison','Mean pooled AP','Mean AUROC'],['Fixed B29 reference','0.3552','0.5931'],['Frozen-spec forest refit','0.3194','0.5541']];let names=['Native NaN','NaN plus indicators','Industry percentiles','One accounting addition','Broader quantile features'];for(let i=0;i<5;i++){let b=a.receipts[i].best;values.push([`${names[i]} (${b.trial})`,b.ap.toFixed(4),b.auroc.toFixed(4)]);}table(s,values,[650,255,255],211,326);
+text(s,'Explanation','Five company-grouped folds across five seeds use training data only. AP averages five pooled 1,309-row rankings. P5_10 leads on the point estimate, but every pass fails the promotion rule. The sealed forest artifact remains unchanged.',70,557,1140,85,17);
+s.speakerNotes.text=makeSpeakerNotesParagraphs({cues:['Each pass contains 30 fixed HGB configurations. All candidates use the same company-separated folds. The table shows the best in each pass, not independent confirmations.','The older forest AP 0.3151 concatenates repeated predictions and is a different aggregation. Missing indicators already exist in the frozen preprocessing.'],sources:['December 3 VM results/protocol.json, pass_1 through pass_5/receipt.json and baselines.npz. All 150 metrics recomputed locally from raw OOF arrays within 1e-12.','development_diagnostics/cloud_trials_20261203/verification_receipt.json and Experiment_Review.txt. Mean AP and AUROC use five repeats; 25 fits per candidate.']});
+s=slide('The small AP gain failed the uncertainty rule','P5_10 versus matched B29: +0.0070 AP, zero new submissions',27);
+table(s,[['P5_10 compared with','AP gain','Adjusted lower bound'],['Fixed B29','+0.0070','−0.0583'],['Frozen-spec forest','+0.0428','−0.0116']],[590,235,335],227,170);
+text(s,'Explanation','Promotion required positive adjusted lower bounds against both references and no AUROC decline. Both bounds are negative. We retained B29 and preserved all project models, cutoffs and 339-row predictions. The VM was verified stopped.',70,432,1140,110,18);
+text(s,'Scope','6,000 paired company-bootstrap draws, one-sided alpha 0.05/150. Bounds condition on fitted OOF scores and omit retraining uncertainty and historical adaptation. Hidden-public improvement remains unestablished.',70,565,1140,75,15,muted);
+s.speakerNotes.text=makeSpeakerNotesParagraphs({cues:['P5_10 uses four original inputs plus revenue, leverage and gross-margin change, training-fitted global quantile ranks and missing flags. HGB: learning rate .03, 400 iterations, 3 leaves, depth 2, minimum leaf 25, L2 .3, no class weighting, no early stopping.','The B29 97.5th percentile is +.0440. Combining that with the adjusted lower bound does not create an ordinary 95% interval. No qualifying full-training challenger or new submission ZIP was produced.','Local verification covers all 150 trial metrics, two baselines and 25 fold records per trial. The readable export has 994,840 rows and exact raw-score parity.'],sources:['development_diagnostics/cloud_trials_20261203/vm_evidence/cs330-challengers-20261203/results/pass_5/receipt.json.','verification_receipt.json, score_export_verification.json, protected_baseline.json and execution_result.json in the December 3 evidence folder.']});
+await fs.writeFile(out+'/text_changes.json',JSON.stringify(changes,null,2));
+await(await PresentationFile.exportPptx(p)).save(out+'/artifact-edited.pptx');
+for(let i=26;i<28;i++)await fs.writeFile(`${out}/new-${i+1}.png`,new Uint8Array(await(await p.slides.items[i].export({format:'png',scale:1})).arrayBuffer()));
+console.log('Exported scoped edits and two new slides; original parts will be retained during merge.');

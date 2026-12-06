@@ -1,0 +1,21 @@
+{
+  "created_utc": "2026-12-03T10:47:46.122287+00:00",
+  "transport": "Native Safari Google SSH Download file; Show in Finder verified local location",
+  "source_download": "/Users/songsidiya/Downloads/CS330_Challenger_Results_20261203.tar.gz",
+  "project_archive": "/Users/songsidiya/Documents/CS330/collab_research_ais_x_ai_ml/development_diagnostics/cloud_trials_20261203/CS330_Challenger_Results_20261203.tar.gz",
+  "archive_bytes": 7059458,
+  "sha256": "65ac04e3d74ecaa05cc17200f609183b0e9b102d4838bb8fea0d68129fdcf4f6",
+  "matches_VM_archive": true,
+  "extracted_directory": "/Users/songsidiya/Documents/CS330/collab_research_ais_x_ai_ml/development_diagnostics/cloud_trials_20261203/vm_evidence/cs330-challengers-20261203",
+  "trial_score_arrays": 150,
+  "baseline_arrays": 2,
+  "raw_metric_verification": "/Users/songsidiya/Documents/CS330/collab_research_ais_x_ai_ml/development_diagnostics/cloud_trials_20261203/verification_receipt.json",
+  "readable_score_export": "/Users/songsidiya/Documents/CS330/collab_research_ais_x_ai_ml/development_diagnostics/cloud_trials_20261203/all_oof_scores.csv.gz",
+  "score_export_rows": 994840,
+  "source_population": "Official 1309-row training population; five OOF repeats per arm; no blind outcomes",
+  "frozen_files_modified": false,
+  "VM_stop_requested": true,
+  "VM_last_observed_state": "Stopped",
+  "VM_stop_verified": true,
+  "score_export_max_abs_difference": 0.0
+}

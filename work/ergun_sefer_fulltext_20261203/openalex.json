@@ -1,0 +1,1355 @@
+{
+  "id": "https://openalex.org/W4416839748",
+  "doi": "https://doi.org/10.1002/isaf.70021",
+  "title": "Financial Statement Fraud Detection via Large Language Models",
+  "display_name": "Financial Statement Fraud Detection via Large Language Models",
+  "alternate_titles": [],
+  "publication_year": 2025,
+  "publication_date": "2025-11-30",
+  "publication_date_precision": "day",
+  "ids": {
+    "openalex": "https://openalex.org/W4416839748",
+    "doi": "https://doi.org/10.1002/isaf.70021"
+  },
+  "language": "en",
+  "primary_location": {
+    "id": "doi:10.1002/isaf.70021",
+    "doi": "https://doi.org/10.1002/isaf.70021",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1002/isaf.70021",
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/isaf.70021",
+    "source": {
+      "id": "https://openalex.org/S4394735491",
+      "display_name": "Intelligent systems in accounting, finance and management/Intelligent systems in accounting, finance & management",
+      "issn_l": "1055-615X",
+      "issn": [
+        "1055-615X",
+        "1099-1174",
+        "1550-1949",
+        "2160-0074"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "listed_in": [
+        "abdc-b",
+        "anvur-class-a",
+        "anvur-scientific",
+        "cwts-core",
+        "jufo-1",
+        "norway-1",
+        "poland-70",
+        "russia-white-list-1",
+        "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320595",
+      "host_organization_name": "Wiley",
+      "host_organization_lineage": [
+        "https://openalex.org/P4310320595"
+      ],
+      "host_organization_lineage_names": [
+        "Wiley"
+      ],
+      "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Intelligent Systems in Accounting, Finance and Management",
+    "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+    "https://openalex.org/W4416839748"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+    "crossref"
+  ],
+  "open_access": {
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/isaf.70021",
+    "any_repository_has_fulltext": false
+  },
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": "https://openalex.org/A5119601865",
+        "display_name": "Zehra Erva Ergun",
+        "type": null,
+        "orcid": null,
+        "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+        {
+          "id": "https://openalex.org/I44925452",
+          "display_name": "\u00d6zye\u011fin University",
+          "ror": "https://ror.org/01jjhfr75",
+          "country_code": "TR",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I44925452"
+          ]
+        }
+      ],
+      "countries": [
+        "TR"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Zehra Erva\u00a0Ergun",
+      "raw_affiliation_strings": [
+        "Ozyegin University Artificial Intelligence and Data Engineering Department, Istanbul, Turkey"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Ozyegin University Artificial Intelligence and Data Engineering Department, Istanbul, Turkey",
+          "institution_ids": [
+            "https://openalex.org/I44925452"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "last",
+      "author": {
+        "id": "https://openalex.org/A5005523015",
+        "display_name": "Emre Sefer",
+        "type": null,
+        "orcid": "https://orcid.org/0000-0002-9186-0270",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-9186-0270"
+        ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+        {
+          "id": "https://openalex.org/I44925452",
+          "display_name": "\u00d6zye\u011fin University",
+          "ror": "https://ror.org/01jjhfr75",
+          "country_code": "TR",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I44925452"
+          ]
+        }
+      ],
+      "countries": [
+        "TR"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Emre Sefer",
+      "raw_affiliation_strings": [
+        "Ozyegin University Artificial Intelligence and Data Engineering Department, Istanbul, Turkey"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-9186-0270",
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Ozyegin University Artificial Intelligence and Data Engineering Department, Istanbul, Turkey",
+          "institution_ids": [
+            "https://openalex.org/I44925452"
+          ]
+        }
+      ]
+    }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [
+    "https://openalex.org/A5005523015"
+  ],
+  "corresponding_institution_ids": [
+    "https://openalex.org/I44925452"
+  ],
+  "apc_list": {
+    "value": 2900,
+    "currency": "USD",
+    "value_usd": 2900
+  },
+  "apc_paid": null,
+  "fwci": 11.5206,
+  "has_fulltext": true,
+  "cited_by_count": 21,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+    "value": 0.98994938,
+    "is_in_top_1_percent": false,
+    "is_in_top_10_percent": true
+  },
+  "cited_by_percentile_year": {
+    "min": 98,
+    "max": 99
+  },
+  "biblio": {
+    "volume": "32",
+    "issue": "4",
+    "first_page": "e70021",
+    "last_page": null
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+    "id": "https://openalex.org/T10081",
+    "display_name": "Auditing, Earnings Management, Governance",
+    "score": 0.3959999978542328,
+    "subfield": {
+      "id": "https://openalex.org/subfields/1402",
+      "display_name": "Accounting"
+    },
+    "field": {
+      "id": "https://openalex.org/fields/14",
+      "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+    }
+  },
+  "topics": [
+    {
+      "id": "https://openalex.org/T10081",
+      "display_name": "Auditing, Earnings Management, Governance",
+      "score": 0.3959999978542328,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1402",
+        "display_name": "Accounting"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/14",
+        "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11653",
+      "display_name": "Financial Distress and Bankruptcy Prediction",
+      "score": 0.1793999969959259,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1402",
+        "display_name": "Accounting"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/14",
+        "display_name": "Business, Management and Accounting"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11326",
+      "display_name": "Stock Market Forecasting Methods",
+      "score": 0.11680000275373459,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1803",
+        "display_name": "Management Science and Operations Research"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/18",
+        "display_name": "Decision Sciences"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/2",
+        "display_name": "Social Sciences"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "https://openalex.org/keywords/financial-statement-fraud-detection",
+      "display_name": "financial statement fraud detection",
+      "score": 0.9980000257492065
+    },
+    {
+      "id": "https://openalex.org/keywords/large-language-models",
+      "display_name": "large language models",
+      "score": 0.949999988079071
+    },
+    {
+      "id": "https://openalex.org/keywords/management-s-discussion-and-analysis",
+      "display_name": "management discussion and analysis",
+      "score": 0.8930000066757202
+    },
+    {
+      "id": "https://openalex.org/keywords/llm-embeddings",
+      "display_name": "LLM embeddings",
+      "score": 0.8009999990463257
+    },
+    {
+      "id": "https://openalex.org/keywords/finbert",
+      "display_name": "FinBERT",
+      "score": 0.9070000052452087
+    },
+    {
+      "id": "https://openalex.org/keywords/word-frequency-analysis",
+      "display_name": "word frequency analysis",
+      "score": 0.5839999914169312
+    },
+    {
+      "id": "https://openalex.org/keywords/financial-ratios",
+      "display_name": "financial ratios",
+      "score": 0.8970000147819519
+    }
+  ],
+  "concepts": [
+    {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.7069000005722046
+    },
+    {
+      "id": "https://openalex.org/C154945302",
+      "wikidata": "https://www.wikidata.org/wiki/Q11660",
+      "display_name": "Artificial intelligence",
+      "level": 1,
+      "score": 0.6014000177383423
+    },
+    {
+      "id": "https://openalex.org/C2781027943",
+      "wikidata": "https://www.wikidata.org/wiki/Q192907",
+      "display_name": "Financial statement",
+      "level": 3,
+      "score": 0.5422999858856201
+    },
+    {
+      "id": "https://openalex.org/C119857082",
+      "wikidata": "https://www.wikidata.org/wiki/Q2539",
+      "display_name": "Machine learning",
+      "level": 1,
+      "score": 0.49309998750686646
+    },
+    {
+      "id": "https://openalex.org/C2776359362",
+      "wikidata": "https://www.wikidata.org/wiki/Q2145286",
+      "display_name": "Representation (politics)",
+      "level": 3,
+      "score": 0.45570001006126404
+    },
+    {
+      "id": "https://openalex.org/C2780801425",
+      "wikidata": "https://www.wikidata.org/wiki/Q5164392",
+      "display_name": "Construct (python library)",
+      "level": 2,
+      "score": 0.4440999925136566
+    },
+    {
+      "id": "https://openalex.org/C108583219",
+      "wikidata": "https://www.wikidata.org/wiki/Q197536",
+      "display_name": "Deep learning",
+      "level": 2,
+      "score": 0.429500013589859
+    },
+    {
+      "id": "https://openalex.org/C204321447",
+      "wikidata": "https://www.wikidata.org/wiki/Q30642",
+      "display_name": "Natural language processing",
+      "level": 1,
+      "score": 0.4156999886035919
+    },
+    {
+      "id": "https://openalex.org/C2776401178",
+      "wikidata": "https://www.wikidata.org/wiki/Q12050496",
+      "display_name": "Feature (linguistics)",
+      "level": 2,
+      "score": 0.41190001368522644
+    },
+    {
+      "id": "https://openalex.org/C139043278",
+      "wikidata": "https://www.wikidata.org/wiki/Q837171",
+      "display_name": "Financial services",
+      "level": 2,
+      "score": 0.40299999713897705
+    },
+    {
+      "id": "https://openalex.org/C9652623",
+      "wikidata": "https://www.wikidata.org/wiki/Q190109",
+      "display_name": "Field (mathematics)",
+      "level": 2,
+      "score": 0.40059998631477356
+    },
+    {
+      "id": "https://openalex.org/C540431452",
+      "wikidata": "https://www.wikidata.org/wiki/Q16319025",
+      "display_name": "FinTech",
+      "level": 3,
+      "score": 0.39820000529289246
+    },
+    {
+      "id": "https://openalex.org/C2778827112",
+      "wikidata": "https://www.wikidata.org/wiki/Q22245680",
+      "display_name": "Feature engineering",
+      "level": 3,
+      "score": 0.39660000801086426
+    },
+    {
+      "id": "https://openalex.org/C90805587",
+      "wikidata": "https://www.wikidata.org/wiki/Q10944557",
+      "display_name": "Word (group theory)",
+      "level": 2,
+      "score": 0.39559999108314514
+    },
+    {
+      "id": "https://openalex.org/C2778757428",
+      "wikidata": "https://www.wikidata.org/wiki/Q1250464",
+      "display_name": "Realm",
+      "level": 2,
+      "score": 0.3901999890804291
+    },
+    {
+      "id": "https://openalex.org/C137293760",
+      "wikidata": "https://www.wikidata.org/wiki/Q3621696",
+      "display_name": "Language model",
+      "level": 2,
+      "score": 0.3734000027179718
+    },
+    {
+      "id": "https://openalex.org/C195324797",
+      "wikidata": "https://www.wikidata.org/wiki/Q33742",
+      "display_name": "Natural language",
+      "level": 2,
+      "score": 0.367000013589859
+    },
+    {
+      "id": "https://openalex.org/C98014903",
+      "wikidata": "https://www.wikidata.org/wiki/Q832161",
+      "display_name": "Financial ratio",
+      "level": 2,
+      "score": 0.3625999987125397
+    },
+    {
+      "id": "https://openalex.org/C10138342",
+      "wikidata": "https://www.wikidata.org/wiki/Q43015",
+      "display_name": "Finance",
+      "level": 1,
+      "score": 0.3443000018596649
+    },
+    {
+      "id": "https://openalex.org/C148524875",
+      "wikidata": "https://www.wikidata.org/wiki/Q6975395",
+      "display_name": "F1 score",
+      "level": 2,
+      "score": 0.3199000060558319
+    },
+    {
+      "id": "https://openalex.org/C130731218",
+      "wikidata": "https://www.wikidata.org/wiki/Q1363554",
+      "display_name": "Financial analysis",
+      "level": 2,
+      "score": 0.2921999990940094
+    },
+    {
+      "id": "https://openalex.org/C191654821",
+      "wikidata": "https://www.wikidata.org/wiki/Q247506",
+      "display_name": "Financial instrument",
+      "level": 2,
+      "score": 0.2773999869823456
+    },
+    {
+      "id": "https://openalex.org/C19244329",
+      "wikidata": "https://www.wikidata.org/wiki/Q208697",
+      "display_name": "Financial market",
+      "level": 2,
+      "score": 0.275299996137619
+    },
+    {
+      "id": "https://openalex.org/C52622490",
+      "wikidata": "https://www.wikidata.org/wiki/Q1026626",
+      "display_name": "Feature extraction",
+      "level": 2,
+      "score": 0.2635999917984009
+    },
+    {
+      "id": "https://openalex.org/C76073288",
+      "wikidata": "https://www.wikidata.org/wiki/Q1337875",
+      "display_name": "Financial risk",
+      "level": 2,
+      "score": 0.2635999917984009
+    },
+    {
+      "id": "https://openalex.org/C59404180",
+      "wikidata": "https://www.wikidata.org/wiki/Q17013334",
+      "display_name": "Feature learning",
+      "level": 2,
+      "score": 0.26080000400543213
+    },
+    {
+      "id": "https://openalex.org/C121955636",
+      "wikidata": "https://www.wikidata.org/wiki/Q4116214",
+      "display_name": "Accounting",
+      "level": 1,
+      "score": 0.25609999895095825
+    },
+    {
+      "id": "https://openalex.org/C136389625",
+      "wikidata": "https://www.wikidata.org/wiki/Q334384",
+      "display_name": "Supervised learning",
+      "level": 3,
+      "score": 0.2556000053882599
+    },
+    {
+      "id": "https://openalex.org/C71199308",
+      "wikidata": "https://www.wikidata.org/wiki/Q2990807",
+      "display_name": "Accounting management",
+      "level": 3,
+      "score": 0.25270000100135803
+    }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+    {
+      "id": "doi:10.1002/isaf.70021",
+      "doi": "https://doi.org/10.1002/isaf.70021",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1002/isaf.70021",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/isaf.70021",
+      "source": {
+        "id": "https://openalex.org/S4394735491",
+        "display_name": "Intelligent systems in accounting, finance and management/Intelligent systems in accounting, finance & management",
+        "issn_l": "1055-615X",
+        "issn": [
+          "1055-615X",
+          "1099-1174",
+          "1550-1949",
+          "2160-0074"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": true,
+        "listed_in": [
+          "abdc-b",
+          "anvur-class-a",
+          "anvur-scientific",
+          "cwts-core",
+          "jufo-1",
+          "norway-1",
+          "poland-70",
+          "russia-white-list-1",
+          "vabb-shw"
+        ],
+        "host_organization": "https://openalex.org/P4310320595",
+        "host_organization_name": "Wiley",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310320595"
+        ],
+        "host_organization_lineage_names": [
+          "Wiley"
+        ],
+        "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Intelligent Systems in Accounting, Finance and Management",
+      "raw_type": "journal-article"
+    }
+  ],
+  "best_oa_location": {
+    "id": "doi:10.1002/isaf.70021",
+    "doi": "https://doi.org/10.1002/isaf.70021",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1002/isaf.70021",
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/isaf.70021",
+    "source": {
+      "id": "https://openalex.org/S4394735491",
+      "display_name": "Intelligent systems in accounting, finance and management/Intelligent systems in accounting, finance & management",
+      "issn_l": "1055-615X",
+      "issn": [
+        "1055-615X",
+        "1099-1174",
+        "1550-1949",
+        "2160-0074"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "listed_in": [
+        "abdc-b",
+        "anvur-class-a",
+        "anvur-scientific",
+        "cwts-core",
+        "jufo-1",
+        "norway-1",
+        "poland-70",
+        "russia-white-list-1",
+        "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320595",
+      "host_organization_name": "Wiley",
+      "host_organization_lineage": [
+        "https://openalex.org/P4310320595"
+      ],
+      "host_organization_lineage_names": [
+        "Wiley"
+      ],
+      "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Intelligent Systems in Accounting, Finance and Management",
+    "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [],
+  "study_designs": [],
+  "awards": [
+    {
+      "id": "https://openalex.org/G658645660",
+      "display_name": "Deringenom: Genomun \u00dc\u00e7 Boyutlu \u015eekli ve Bu \u015eeklin Dinamiklerinin Birden \u00c7ok T\u00fcr ve H\u00fccre Tipi Aras\u0131nda Derin \u00d6\u011frenmeyle Ortaya \u00c7\u0131kar\u0131lmas\u0131 ve Analizi",
+      "funder_award_id": "122E706",
+      "funder_id": "https://openalex.org/F4320322626",
+      "funder_display_name": "T\u00fcrkiye Bilimsel ve Teknolojik Ara\u015ft\u0131rma Kurumu"
+    }
+  ],
+  "funders": [
+    {
+      "id": "https://openalex.org/F4320322626",
+      "display_name": "T\u00fcrkiye Bilimsel ve Teknolojik Ara\u015ft\u0131rma Kurumu",
+      "ror": "https://ror.org/04w9kkr77"
+    }
+  ],
+  "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+  },
+  "content_urls": {
+    "pdf": "https://content.openalex.org/works/W4416839748.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W4416839748.grobid-xml"
+  },
+  "referenced_works_count": 81,
+  "referenced_works": [
+    "https://openalex.org/W1501960888",
+    "https://openalex.org/W1532289425",
+    "https://openalex.org/W1589714167",
+    "https://openalex.org/W1986584632",
+    "https://openalex.org/W2001723049",
+    "https://openalex.org/W2012379070",
+    "https://openalex.org/W2035896792",
+    "https://openalex.org/W2048366037",
+    "https://openalex.org/W2061305331",
+    "https://openalex.org/W2064675550",
+    "https://openalex.org/W2140910804",
+    "https://openalex.org/W2147824299",
+    "https://openalex.org/W2148143831",
+    "https://openalex.org/W2149535930",
+    "https://openalex.org/W2152136804",
+    "https://openalex.org/W2158339117",
+    "https://openalex.org/W2167332641",
+    "https://openalex.org/W2174252885",
+    "https://openalex.org/W2177569465",
+    "https://openalex.org/W2255466643",
+    "https://openalex.org/W2282821441",
+    "https://openalex.org/W2315678552",
+    "https://openalex.org/W2414539072",
+    "https://openalex.org/W2490971013",
+    "https://openalex.org/W2601866417",
+    "https://openalex.org/W2610250061",
+    "https://openalex.org/W2618851150",
+    "https://openalex.org/W2911964244",
+    "https://openalex.org/W2963341956",
+    "https://openalex.org/W2964121744",
+    "https://openalex.org/W2970636124",
+    "https://openalex.org/W2979487223",
+    "https://openalex.org/W3038445625",
+    "https://openalex.org/W3092415316",
+    "https://openalex.org/W3116035679",
+    "https://openalex.org/W3122094160",
+    "https://openalex.org/W3122556742",
+    "https://openalex.org/W3124417763",
+    "https://openalex.org/W3125660836",
+    "https://openalex.org/W3139580003",
+    "https://openalex.org/W3159916456",
+    "https://openalex.org/W3173539742",
+    "https://openalex.org/W3177318507",
+    "https://openalex.org/W3184584113",
+    "https://openalex.org/W3197759119",
+    "https://openalex.org/W3204786358",
+    "https://openalex.org/W3207377746",
+    "https://openalex.org/W4214576155",
+    "https://openalex.org/W4223578108",
+    "https://openalex.org/W4252402383",
+    "https://openalex.org/W4285225959",
+    "https://openalex.org/W4289705453",
+    "https://openalex.org/W4297492113",
+    "https://openalex.org/W4306962664",
+    "https://openalex.org/W4318148196",
+    "https://openalex.org/W4319925029",
+    "https://openalex.org/W4320070634",
+    "https://openalex.org/W4322718191",
+    "https://openalex.org/W4327810158",
+    "https://openalex.org/W4361866125",
+    "https://openalex.org/W4362576462",
+    "https://openalex.org/W4383860247",
+    "https://openalex.org/W4385019067",
+    "https://openalex.org/W4388994448",
+    "https://openalex.org/W4390963024",
+    "https://openalex.org/W4391093832",
+    "https://openalex.org/W4391093871",
+    "https://openalex.org/W4391094498",
+    "https://openalex.org/W4391095089",
+    "https://openalex.org/W4391483046",
+    "https://openalex.org/W4391529004",
+    "https://openalex.org/W4391549770",
+    "https://openalex.org/W4391549788",
+    "https://openalex.org/W4393985835",
+    "https://openalex.org/W4404351544",
+    "https://openalex.org/W4405419420",
+    "https://openalex.org/W4409585551",
+    "https://openalex.org/W4409983230",
+    "https://openalex.org/W7125637239",
+    "https://openalex.org/W7133230376",
+    "https://openalex.org/W7133233472"
+  ],
+  "related_works": [
+    "https://openalex.org/W7128544738",
+    "https://openalex.org/W7064966828",
+    "https://openalex.org/W7147374400",
+    "https://openalex.org/W4214576155",
+    "https://openalex.org/W3033523618",
+    "https://openalex.org/W7155354387",
+    "https://openalex.org/W8203456",
+    "https://openalex.org/W7223066728",
+    "https://openalex.org/W6968098689",
+    "https://openalex.org/W4225602538"
+  ],
+  "abstract_inverted_index": {
+    "With": [
+      0
+    ],
+    "the": [
+      1,
+      17,
+      47,
+      85,
+      230,
+      251
+    ],
+    "widespread": [
+      2
+    ],
+    "adoption": [
+      3
+    ],
+    "of": [
+      4,
+      19,
+      36,
+      51,
+      92,
+      125,
+      152,
+      171,
+      199,
+      224,
+      253
+    ],
+    "Internet\u2010based": [
+      5
+    ],
+    "AI": [
+      6
+    ],
+    "technologies,": [
+      7
+    ],
+    "addressing": [
+      8
+    ],
+    "financial": [
+      9,
+      42,
+      56,
+      78,
+      115,
+      168,
+      200,
+      254
+    ],
+    "fraud": [
+      10,
+      76,
+      156,
+      182,
+      218,
+      256
+    ],
+    "has": [
+      11
+    ],
+    "become": [
+      12
+    ],
+    "increasingly": [
+      13
+    ],
+    "critical,": [
+      14
+    ],
+    "particularly": [
+      15
+    ],
+    "within": [
+      16
+    ],
+    "realm": [
+      18
+    ],
+    "machine": [
+      20,
+      189
+    ],
+    "learning.": [
+      21
+    ],
+    "In": [
+      22,
+      58,
+      140
+    ],
+    "this": [
+      23,
+      59
+    ],
+    "case,": [
+      24
+    ],
+    "deep": [
+      25,
+      63,
+      193,
+      247
+    ],
+    "learning": [
+      26,
+      190
+    ],
+    "and": [
+      27,
+      49,
+      54,
+      88,
+      122,
+      127,
+      165,
+      175,
+      192,
+      226
+    ],
+    "natural": [
+      28
+    ],
+    "language": [
+      29,
+      71
+    ],
+    "processing": [
+      30
+    ],
+    "(NLP)": [
+      31
+    ],
+    "techniques": [
+      32,
+      98
+    ],
+    "offer": [
+      33
+    ],
+    "powerful": [
+      34
+    ],
+    "means": [
+      35
+    ],
+    "detecting": [
+      37
+    ],
+    "fraudulent": [
+      38
+    ],
+    "activity": [
+      39
+    ],
+    "by": [
+      40,
+      80
+    ],
+    "analyzing": [
+      41
+    ],
+    "documents,": [
+      43
+    ],
+    "thereby": [
+      44
+    ],
+    "enhancing": [
+      45
+    ],
+    "both": [
+      46
+    ],
+    "efficiency": [
+      48
+    ],
+    "precision": [
+      50
+    ],
+    "such": [
+      52,
+      118,
+      158
+    ],
+    "assessments": [
+      53
+    ],
+    "supporting": [
+      55
+    ],
+    "security.": [
+      57
+    ],
+    "study,": [
+      60
+    ],
+    "we": [
+      61,
+      106,
+      145,
+      186
+    ],
+    "introduce": [
+      62
+    ],
+    "representation": [
+      64
+    ],
+    "learning\u2010based": [
+      65
+    ],
+    "approaches": [
+      66,
+      232
+    ],
+    "relying": [
+      67
+    ],
+    "mainly": [
+      68
+    ],
+    "on": [
+      69,
+      102,
+      215,
+      227
+    ],
+    "large": [
+      70
+    ],
+    "models": [
+      72
+    ],
+    "(LLMs)": [
+      73
+    ],
+    "for": [
+      74,
+      246
+    ],
+    "identifying": [
+      75
+    ],
+    "in": [
+      77,
+      84,
+      250
+    ],
+    "statements": [
+      79
+    ],
+    "examining": [
+      81
+    ],
+    "temporal": [
+      82
+    ],
+    "changes": [
+      83
+    ],
+    "Management": [
+      86
+    ],
+    "Discussion": [
+      87
+    ],
+    "Analysis": [
+      89
+    ],
+    "(MD&A)": [
+      90
+    ],
+    "sections": [
+      91
+    ],
+    "corporate": [
+      93
+    ],
+    "disclosures.": [
+      94
+    ],
+    "Departing": [
+      95
+    ],
+    "from": [
+      96
+    ],
+    "conventional": [
+      97,
+      236
+    ],
+    "that": [
+      99,
+      112,
+      210
+    ],
+    "rely": [
+      100
+    ],
+    "only": [
+      101
+    ],
+    "word": [
+      103,
+      150,
+      237
+    ],
+    "frequency": [
+      104,
+      238
+    ],
+    "analysis,": [
+      105
+    ],
+    "propose": [
+      107
+    ],
+    "D": [
+      108,
+      211
+    ],
+    "eep": [
+      109,
+      212
+    ],
+    "F": [
+      110,
+      213
+    ],
+    "raud": [
+      111,
+      214
+    ],
+    "combines": [
+      113
+    ],
+    "time\u2010evolving": [
+      114,
+      149,
+      167
+    ],
+    "LLM": [
+      116,
+      143
+    ],
+    "embeddings,": [
+      117,
+      124,
+      144,
+      173
+    ],
+    "as": [
+      119,
+      159,
+      233,
+      235
+    ],
+    "FinBERT,": [
+      120
+    ],
+    "FinLlama,": [
+      121
+    ],
+    "FinGPT": [
+      123
+    ],
+    "paragraphs": [
+      126
+    ],
+    "uses": [
+      128
+    ],
+    "long": [
+      129
+    ],
+    "short\u2010term": [
+      130
+    ],
+    "memory": [
+      131
+    ],
+    "(LSTM)": [
+      132
+    ],
+    "to": [
+      133,
+      142,
+      155,
+      179,
+      205
+    ],
+    "predict": [
+      134
+    ],
+    "frauds": [
+      135
+    ],
+    "via": [
+      136
+    ],
+    "historical": [
+      137
+    ],
+    "textual": [
+      138
+    ],
+    "embeddings.": [
+      139
+    ],
+    "addition": [
+      141
+    ],
+    "also": [
+      146
+    ],
+    "integrate": [
+      147
+    ],
+    "(1)": [
+      148
+    ],
+    "frequencies": [
+      151
+    ],
+    "words": [
+      153
+    ],
+    "relevant": [
+      154
+    ],
+    "detection,": [
+      157
+    ],
+    "those": [
+      160
+    ],
+    "expressing": [
+      161
+    ],
+    "sentiment": [
+      162
+    ],
+    "or": [
+      163
+    ],
+    "uncertainty,": [
+      164
+    ],
+    "(2)": [
+      166
+    ],
+    "ratios.": [
+      169
+    ],
+    "Trajectories": [
+      170
+    ],
+    "paragraph\u2010level": [
+      172
+    ],
+    "frequencies,": [
+      174
+    ],
+    "ratios": [
+      176
+    ],
+    "are": [
+      177
+    ],
+    "used": [
+      178
+    ],
+    "construct": [
+      180
+    ],
+    "a": [
+      181,
+      222,
+      243
+    ],
+    "detection": [
+      183,
+      219
+    ],
+    "model,": [
+      184
+    ],
+    "which": [
+      185
+    ],
+    "evaluate": [
+      187
+    ],
+    "against": [
+      188
+    ],
+    "methods": [
+      191
+    ],
+    "time\u2010series": [
+      194
+    ],
+    "models.": [
+      195
+    ],
+    "Using": [
+      196
+    ],
+    "30": [
+      197
+    ],
+    "years": [
+      198
+    ],
+    "report": [
+      201
+    ],
+    "data": [
+      202
+    ],
+    "(from": [
+      203
+    ],
+    "1995": [
+      204
+    ],
+    "2024),": [
+      206
+    ],
+    "our": [
+      207
+    ],
+    "experiments": [
+      208
+    ],
+    "demonstrate": [
+      209
+    ],
+    "average": [
+      216,
+      228
+    ],
+    "enhances": [
+      217
+    ],
+    "performance": [
+      220
+    ],
+    "across": [
+      221
+    ],
+    "number": [
+      223
+    ],
+    "scenarios": [
+      225
+    ],
+    "outperforms": [
+      229
+    ],
+    "competing": [
+      231
+    ],
+    "well": [
+      234
+    ],
+    "approaches.": [
+      239
+    ],
+    "Our": [
+      240
+    ],
+    "framework": [
+      241
+    ],
+    "introduces": [
+      242
+    ],
+    "novel": [
+      244
+    ],
+    "direction": [
+      245
+    ],
+    "feature": [
+      248
+    ],
+    "engineering": [
+      249
+    ],
+    "field": [
+      252
+    ],
+    "statement": [
+      255
+    ],
+    "detection.": [
+      257
+    ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4416839748",
+  "counts_by_year": [
+    {
+      "year": 2026,
+      "cited_by_count": 20
+    },
+    {
+      "year": 2025,
+      "cited_by_count": 1
+    }
+  ],
+  "updated_date": "2026-12-02T15:51:56.393564",
+  "created_date": "2025-12-01T00:00:00"
+}

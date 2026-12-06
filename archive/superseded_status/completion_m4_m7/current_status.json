@@ -1,0 +1,53 @@
+{
+  "project": "/Users/songsidiya/Documents/CS330/collab_research_ais_x_ai_ml",
+  "package": "/Users/songsidiya/Documents/CS330/collab_research_ais_x_ai_ml/completion_m4_m7",
+  "checks": [
+    "Snapshot artifact lock inspected",
+    "Preserved prediction hash and associated lock inspected"
+  ],
+  "errors": [],
+  "collaboration": "Complete per user confirmation on November 17, 2026; no additional meetings inferred.",
+  "genuine_blind_performance": "NOT_EVIDENCED",
+  "external_submission": "NOT_EVIDENCED",
+  "final_defense": "NOT_EVIDENCED",
+  "blind_observations_read_by_checker": false,
+  "snapshot_lock": "LOCKED_RETROSPECTIVE_SNAPSHOT",
+  "design": "As-supplied retrospective snapshot classification; not a future forecast or verified historical deployment.",
+  "blind_prediction_rows": 339,
+  "blind_prediction_created_utc": "2026-11-18T03:58:31.459750+00:00",
+  "blind_prediction_status": "LOCAL_PREDICTIONS_PRESERVED; NOT externally submitted; performance unknown without genuine reveal labels",
+  "company_id_available": false,
+  "rubric_open_items": [
+    {
+      "CS_criterion": "Research 15",
+      "status": "PARTIAL_WRITTEN_DRAFTS_ADDED",
+      "remaining": "Remaining original Bao settings beyond verified erratum table; methodology selection evidence; full extension benchmark/metric review and joint judgment"
+    },
+    {
+      "CS_criterion": "Outcome 10",
+      "status": "PARTIAL",
+      "remaining": "Verify faculty label-year rules"
+    },
+    {
+      "CS_criterion": "Features 10",
+      "status": "PARTIAL",
+      "remaining": "Confirm definitions and final rationale"
+    },
+    {
+      "CS_criterion": "Preprocessing 5",
+      "status": "PARTIAL",
+      "remaining": "Verify information cutoff"
+    },
+    {
+      "CS_criterion": "Report/presentation 10",
+      "status": "PARTIAL",
+      "remaining": "Actual blind results and substantive roles for all"
+    }
+  ],
+  "remaining": [
+    "Submit preserved predictions through the actual instructor channel and record receipt.",
+    "Obtain genuine reveal labels; run locked reveal; explain actual blind TP/TN/FP/FN.",
+    "Finalize the report/deck with genuine blind findings and perform the actual defense."
+  ],
+  "status": "PREDICTIONS_PRESERVED_FINAL_EVENTS_PENDING"
+}

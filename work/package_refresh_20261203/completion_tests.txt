@@ -1,0 +1,8 @@
+test_prediction_cannot_read_input_without_a_lock (test_completion_helpers.CompletionHelperTests) ... ok
+test_status_detects_changed_prediction_and_does_not_claim_reveal (test_completion_helpers.CompletionHelperTests) ... ok
+test_wrong_project_path_is_explained (test_completion_helpers.CompletionHelperTests) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.510s
+
+OK

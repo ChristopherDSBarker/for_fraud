@@ -1,0 +1,61 @@
+{
+  "state": "DEVELOPMENT_CANDIDATE_NOT_FROZEN",
+  "features": [
+    "receivables_to_revenue_rebuilt",
+    "earnings_cash_gap_to_assets",
+    "gross_profit_to_revenue_rebuilt",
+    "inventory_to_revenue_rebuilt",
+    "net_income_to_ending_assets",
+    "asset_growth_supplied"
+  ],
+  "raw_inputs": [
+    "accounts_receivable",
+    "revenue",
+    "net_income",
+    "operating_cash_flow",
+    "total_assets",
+    "gross_profit",
+    "inventory",
+    "asset_growth"
+  ],
+  "models": {
+    "logistic": {
+      "best_params": {
+        "model__C": 0.01,
+        "model__class_weight": null
+      },
+      "threshold": 0.4833464107321789,
+      "threshold_rule": "90th percentile of nested training OOF scores; 10% training alert-budget scenario",
+      "model_sha256": "b194cb9942c3b13aefdf9e3657fcff027d0159d9c0f944b8074e60fc21d87c1e"
+    },
+    "forest": {
+      "best_params": {
+        "model__class_weight": null,
+        "model__max_depth": 3,
+        "model__min_samples_leaf": 15
+      },
+      "threshold": 0.4872624407230295,
+      "threshold_rule": "90th percentile of nested training OOF scores; 10% training alert-budget scenario",
+      "model_sha256": "735930cba9776ecad2079d8a62af199066574cb526d5c845bcc9ea6a6999844b"
+    }
+  },
+  "source_hashes": {
+    "train.csv": "75a6c92670ec336dc8509e81e670daebeebbe6d7d06c2ce9920a3843fd611441",
+    "validation.csv": "22be9aa3f61bb12642bb77d043e6d305141cc14588afdc62429d76c2d3b470b1"
+  },
+  "code_sha256": "f6132ed9ecc230161b339bcd7266ae3862f09d09ddc6d3953c6a2266a3a0e33a",
+  "seed": 42,
+  "cv": "Five outer company-grouped folds, three inner company-grouped folds; AP tuning",
+  "tuning_budget": "8 settings per model per search; 120 trees per forest",
+  "timing": "Retrospective snapshot only; source availability is not verified",
+  "threshold_scope": "Fixed numeric thresholds from training only; future alert share can differ from 10%",
+  "no_blind_data_read": true,
+  "previous_frozen_artifacts_modified": false,
+  "limitations": [
+    "Positive-denominator ratio policy is a documented proposal.",
+    "Conditional matched-control sampling makes validation precision population-dependent.",
+    "No claim that raw levels are useless or that these formulas reproduce published M/F scores.",
+    "No post-reveal or blind-label-driven optimization; no new blind scoring in this experiment."
+  ],
+  "serialization_note": "Stable business_models module identity; saved predictions verified unchanged; no refitting."
+}
